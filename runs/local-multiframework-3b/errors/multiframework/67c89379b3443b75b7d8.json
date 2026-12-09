@@ -1,0 +1,10 @@
+{
+  "diagnostic": "'No counts for experiment \"<qiskit.circuit.quantumcircuit.QuantumCircuit object at 0x77d3f2bc1c00>\"'",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "qiskit",
+    "19",
+    4
+  ],
+  "task_id": "19"
+}

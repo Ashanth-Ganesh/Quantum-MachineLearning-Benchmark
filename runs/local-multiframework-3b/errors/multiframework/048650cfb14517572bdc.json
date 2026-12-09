@@ -1,0 +1,10 @@
+{
+  "diagnostic": "unterminated string literal (detected at line 29) (<candidate>, line 29)",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "qiskit",
+    "43",
+    0
+  ],
+  "task_id": "43"
+}

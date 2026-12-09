@@ -1,0 +1,17 @@
+[
+  {
+    "framework": "qiskit",
+    "input_tokens_sum": null,
+    "model": "gpt-4.1",
+    "n_attempted": 30,
+    "n_errors": 0,
+    "n_output_limit": 0,
+    "n_responses": 30,
+    "n_with_usage": 0,
+    "output_tokens_sum": null,
+    "provider_models": [],
+    "source": [
+      "author_release"
+    ]
+  }
+]

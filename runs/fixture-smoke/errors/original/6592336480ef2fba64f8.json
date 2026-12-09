@@ -1,0 +1,10 @@
+{
+  "diagnostic": "Traceback (most recent call last):\n  File \"<string>\", line 29, in test_functional_equality\nAssertionError: False is not true\n\nTraceback (most recent call last):\n  File \"<string>\", line 32, in test_statical_assert\n  File \"/opt/quanbench/Quanbench_eval/test_matrix.py\", line 80, in check_phase\n    amp = Statevector.from_instruction(qc).data[index]\nIndexError: index 4 is out of bounds for axis 0 with size 2\n",
+  "identity": [
+    "handwritten fixture",
+    "qiskit",
+    "02",
+    4
+  ],
+  "task_id": "02"
+}

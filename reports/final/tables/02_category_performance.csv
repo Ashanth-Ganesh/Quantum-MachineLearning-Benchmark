@@ -1,0 +1,5 @@
+model,framework,category,pass_at_1,pass_at_5,n_tasks_expected,n_tasks_attempted,n_tasks_complete,n_samples_attempted,n_samples_scored,n_samples_excluded,n_samples_planned,n_tasks_solved_within_five,n_tasks_at_1,pass_at_1_ci_low,pass_at_1_ci_high,n_tasks_at_5,pass_at_5_ci_low,pass_at_5_ci_high
+gpt-4.1,qiskit,gate_decomposition,0.4,0.4,5,5,5,25,25,0,25,2,5,0.0,0.8,5,0.0,0.8
+gpt-4.1,qiskit,quantum_algorithm,0.36875,0.46875,32,32,32,160,160,0,160,15,32,0.22499999999999998,0.5249999999999999,32,0.28125,0.625
+gpt-4.1,qiskit,quantum_machine_learning,0.0,0.0,1,1,1,5,5,0,5,0,1,0.0,0.0,1,0.0,0.0
+gpt-4.1,qiskit,quantum_state_preparation,0.5333333333333333,0.6666666666666666,6,6,6,30,30,0,30,4,6,0.16666666666666666,0.8666666666666667,6,0.3333333333333333,1.0

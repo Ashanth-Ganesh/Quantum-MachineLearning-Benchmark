@@ -1,0 +1,66 @@
+{
+  "benchmark_prompt_sha256": "fcecbd8f30b6098e509b8b9e9fc84dd751cc4b4e3f924fc5ee625bdf3a9a40a9",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister\n\ndef Bell_State() ->QuantumCircuit: \n    \"\"\"\n        Implement a quantum circuit with Bell State, return the QuantumCircuit after measure all qubits.\n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:05:39+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "import cirq\n\ndef Bell_State() -> cirq.Circuit:\n    n = 2\n    q0, q1 = cirq.LineQubit.range(n)\n\n    # Prepare the Bell state\n    circuit = cirq.Circuit()\n    circuit.append(cirq.H(q0))\n    circuit.append(cirq.H(q1))\n    circuit.append(cirq.CNOT(q0, q1))\n\n    # Display the Bell state\n    circuit.append(cirq.measure(q0, q1, circuit=circuit))\n\n    return circuit",
+  "finish_reason": "stop",
+  "framework": "cirq",
+  "generation_status": "ok",
+  "input_tokens": 173,
+  "latency_seconds": 2.1931,
+  "messages_sha256": "2574ef737fc9aa1054760809c9daee37c1febb2f06943d25d8ce5bd17b590fdc",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 113,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "42ff106ab2f56cb3a3b9ed3fe99352ac91f376966e40992ab5f93bdcf79232d2",
+  "prompt_text": "import cirq\n\ndef Bell_State() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 2 qubits.\n    Prepare the Bell state (|00⟩ + |11⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-A182vgpGTNg5KrC5cd422mzFvjrpqzPP",
+  "provider_snapshot": {
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nimport cirq\n\ndef Bell_State() -> cirq.Circuit:\n    n = 2\n    q0, q1 = cirq.LineQubit.range(n)\n\n    # Prepare the Bell state\n    circuit = cirq.Circuit()\n    circuit.append(cirq.H(q0))\n    circuit.append(cirq.H(q1))\n    circuit.append(cirq.CNOT(q0, q1))\n\n    # Display the Bell state\n    circuit.append(cirq.measure(q0, q1, circuit=circuit))\n\n    return circuit\n```",
+  "run_id": "local-multiframework",
+  "sample_index": 2,
+  "seed": 1644,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "import cirq\n\ndef Bell_State() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 2 qubits.\n    Prepare the Bell state (|00⟩ + |11⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "seed": 1644,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "16",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

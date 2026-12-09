@@ -1,0 +1,19 @@
+model,framework,category,error_category,confidence,count,n_samples
+handwritten fixture,cirq,gate_decomposition,api_or_syntax,direct,3,15
+handwritten fixture,cirq,gate_decomposition,incorrect_semantics,direct,5,15
+handwritten fixture,cirq,gate_decomposition,runtime_error,heuristic,3,15
+handwritten fixture,cirq,quantum_state_preparation,api_or_syntax,direct,6,30
+handwritten fixture,cirq,quantum_state_preparation,incorrect_semantics,direct,8,30
+handwritten fixture,cirq,quantum_state_preparation,runtime_error,heuristic,6,30
+handwritten fixture,pennylane,gate_decomposition,api_or_syntax,direct,3,15
+handwritten fixture,pennylane,gate_decomposition,incorrect_semantics,direct,5,15
+handwritten fixture,pennylane,gate_decomposition,runtime_error,heuristic,3,15
+handwritten fixture,pennylane,quantum_state_preparation,api_or_syntax,direct,6,30
+handwritten fixture,pennylane,quantum_state_preparation,incorrect_semantics,direct,8,30
+handwritten fixture,pennylane,quantum_state_preparation,runtime_error,heuristic,6,30
+handwritten fixture,qiskit,gate_decomposition,api_or_syntax,direct,3,15
+handwritten fixture,qiskit,gate_decomposition,incorrect_semantics,direct,5,15
+handwritten fixture,qiskit,gate_decomposition,runtime_error,heuristic,3,15
+handwritten fixture,qiskit,quantum_state_preparation,api_or_syntax,direct,6,30
+handwritten fixture,qiskit,quantum_state_preparation,incorrect_semantics,direct,8,30
+handwritten fixture,qiskit,quantum_state_preparation,runtime_error,heuristic,6,30

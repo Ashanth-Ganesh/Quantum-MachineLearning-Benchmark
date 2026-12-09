@@ -1,0 +1,43 @@
+{
+  "category": "quantum_algorithm",
+  "comparable": true,
+  "compile_status": "ok",
+  "container_elapsed_seconds": 4.0295,
+  "elapsed_seconds": 2.36,
+  "error_category": null,
+  "error_confidence": null,
+  "estimated_cost_usd": null,
+  "evaluator_version": "qbext-1.0.0+upstream-execution-562b6ee",
+  "exception_type": null,
+  "framework": "qiskit",
+  "generation_status": "ok",
+  "latency_seconds": null,
+  "matched_semantic_pass": null,
+  "model": "canonical",
+  "original_functional_pass": true,
+  "process_cases": 1,
+  "process_fidelity": 0.9999999999999987,
+  "process_status": "ok_unitary_core",
+  "reference_version": "1feb9d632c8a5cbb0a0f7802f544163a897800cd40af7c1d4ef8fe49ef1fe9cd",
+  "run_id": "canonical-historical",
+  "runtime_status": "passed",
+  "sample_index": 0,
+  "seed": 842,
+  "shot_settings": [
+    {
+      "backend": "aer_simulator",
+      "calls": 4,
+      "explicit_seed": null,
+      "seed_kind": "derived",
+      "shots": 10000,
+      "test": "test_functional_equality"
+    }
+  ],
+  "shots": [
+    10000
+  ],
+  "source": "canonical",
+  "state_fidelity": null,
+  "state_status": "not_evaluated",
+  "task_id": "08"
+}

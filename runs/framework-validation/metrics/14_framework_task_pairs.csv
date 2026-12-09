@@ -1,0 +1,10 @@
+task_id,model,cirq_n_scored,cirq_n_correct,cirq_pass_at_1,cirq_pass_at_5,cirq_solved_within_five,pennylane_n_scored,pennylane_n_correct,pennylane_pass_at_1,pennylane_pass_at_5,pennylane_solved_within_five,qiskit_n_scored,qiskit_n_correct,qiskit_pass_at_1,qiskit_pass_at_5,qiskit_solved_within_five
+02,canonical references,1,1,1.0,,,1,1,1.0,,,1,1,1.0,,
+16,canonical references,1,1,1.0,,,1,1,1.0,,,1,1,1.0,,
+17,canonical references,1,1,1.0,,,1,1,1.0,,,1,1,1.0,,
+19,canonical references,1,1,1.0,,,1,1,1.0,,,1,1,1.0,,
+24,canonical references,1,1,1.0,,,1,1,1.0,,,1,1,1.0,,
+27,canonical references,1,1,1.0,,,1,1,1.0,,,1,1,1.0,,
+36,canonical references,1,1,1.0,,,1,1,1.0,,,1,1,1.0,,
+42,canonical references,1,1,1.0,,,1,1,1.0,,,1,1,1.0,,
+43,canonical references,1,1,1.0,,,1,1,1.0,,,1,1,1.0,,

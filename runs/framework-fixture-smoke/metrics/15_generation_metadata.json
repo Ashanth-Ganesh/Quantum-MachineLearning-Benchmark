@@ -1,0 +1,47 @@
+[
+  {
+    "framework": "cirq",
+    "input_tokens_sum": null,
+    "model": "handwritten fixture",
+    "n_attempted": 45,
+    "n_errors": 0,
+    "n_output_limit": 0,
+    "n_responses": 45,
+    "n_with_usage": 0,
+    "output_tokens_sum": null,
+    "provider_models": [],
+    "source": [
+      "fixture"
+    ]
+  },
+  {
+    "framework": "pennylane",
+    "input_tokens_sum": null,
+    "model": "handwritten fixture",
+    "n_attempted": 45,
+    "n_errors": 0,
+    "n_output_limit": 0,
+    "n_responses": 45,
+    "n_with_usage": 0,
+    "output_tokens_sum": null,
+    "provider_models": [],
+    "source": [
+      "fixture"
+    ]
+  },
+  {
+    "framework": "qiskit",
+    "input_tokens_sum": null,
+    "model": "handwritten fixture",
+    "n_attempted": 45,
+    "n_errors": 0,
+    "n_output_limit": 0,
+    "n_responses": 45,
+    "n_with_usage": 0,
+    "output_tokens_sum": null,
+    "provider_models": [],
+    "source": [
+      "fixture"
+    ]
+  }
+]

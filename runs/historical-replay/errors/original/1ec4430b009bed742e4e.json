@@ -1,0 +1,11 @@
+{
+  "diagnostic": "Traceback (most recent call last):\n  File \"/opt/quanbench/Quanbench_eval/execution.py\", line 101, in unsafe_execute\n    exec(check_program, mod.__dict__)\n  File \"<string>\", line 103, in <module>\nAssertionError: [(<__quanbench_eval__.TestKLDivergence testMethod=test_functional_equality>, 'Traceback (most recent call last):\\n  File \"<string>\", line 89, in setUp\\n  File \"<string>\", line 70, in qpe_grover00_gate\\n  File \"/usr/local/lib/python3.10/site-packages/qiskit/circuit/quantumcircuit.py\", line 1290, in append\\n    for qarg, carg in operation.broadcast_arguments(expanded_qargs, expanded_cargs):\\n  File \"/usr/local/lib/python3.10/site-packages/qiskit/circuit/gate.py\", line 210, in broadcast_arguments\\n    raise CircuitError(\\nqiskit.circuit.exceptions.CircuitError: \\'The amount of qubit(6)/clbit(0) arguments does not match the gate expectation (3).\\'\\n'), (<__quanbench_eval__.TestKLDivergence testMethod=test_statical_assert>, 'Traceback (most recent call last):\\n  File \"<string>\", line 89, in setUp\\n  File \"<string>\", line 70, in qpe_grover00_gate\\n  File \"/usr/local/lib/python3.10/site-packages/qiskit/circuit/quantumcircuit.py\", line 1290, in append\\n    for qarg, carg in operation.broadcast_arguments(expanded_qargs, expanded_cargs):\\n  File \"/usr/local/lib/python3.10/site-packages/qiskit/circuit/gate.py\", line 210, in broadcast_arguments\\n    raise CircuitError(\\nqiskit.circuit.exceptions.CircuitError: \\'The amount of qubit(6)/clbit(0) arguments does not match the gate expectation (3).\\'\\n')]\n",
+  "identity": [
+    "gpt-4.1",
+    "qiskit",
+    "25",
+    1
+  ],
+  "process_detail": "CircuitError: 'The amount of qubit(6)/clbit(0) arguments does not match the gate expectation (3).'",
+  "task_id": "25"
+}

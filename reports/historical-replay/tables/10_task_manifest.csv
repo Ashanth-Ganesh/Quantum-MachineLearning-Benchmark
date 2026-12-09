@@ -1,0 +1,333 @@
+task_id,category,entry_point,canonical_status,canonical_elapsed_seconds,canonical_present,canonical_sha256,canonical_syntax,dataset_variant,dynamic_or_mid_circuit,explicit_shots,native_framework,prompt_sha256,prompt_text,runtime_notes,test_available,test_methods,test_sha256,test_syntax,uses_measurements,expected_in_run,matched_frameworks,verified_equivalence
+01,quantum_algorithm,grover_search_oracle_00,passed,1.9689,True,49d90ebfd3fbeee9d1a86df86440e1c5161c22bbffb1961646bd703a8e106116,ok,historical_public,False,[],qiskit,d5c6a2e9a99cd5fe163cb778e313399db0ce496a17e64fd1f3521080ccd31808,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def grover_search_oracle_00() ->QuantumCircuit:
+    """"""
+        Implement a quantum circuit using grover algorithm to find oracle |00> using qiskit, return the QuantumCircuit after measuring.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",6e2f2199adc0b8d4d8a629b7058848b95f380d4deeb7f3dcb4a535832df868a8,ok,True,True,[],
+02,quantum_state_preparation,generate_quantum_state_qubit3,passed,1.9773,True,b6b2f3a175402975bf8091e23dd5dfe2e39d835a5ee68115d0ddb0745061103d,ok,historical_public,False,[],qiskit,4d40b07cfe477b29130743cb8cb02c92a2b58fd2cad06c6b2eb68880c7ca6fa7,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def generate_quantum_state_qubit3() ->QuantumCircuit: 
+
+        """"""
+                Implementation a quantum circuit to create the state ψ = √(1/2)(|011⟩ − |100⟩) using qiskit, return the QuantumCircuit after measuring.
+        """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",da4fe06e301feaea9af70ef5472eba1754abbe64a03de085109e01c532b37044,ok,True,True,[],
+03,quantum_algorithm,grover_3SAT,runtime_error,3.3976,True,b9610a946ce34af2fb44504b3a19aa7c72837b088777aec145381f1a0b943541,ok,historical_public,False,[],qiskit,e8b26bda58df71d7779d6d81fbbe0d30c267bf16e3991ec0ce25db8374251f35,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def grover_3SAT() ->QuantumCircuit: 
+
+        """"""
+                Implement a quantum circuit using grover algorithm to solve the 3 SAT problem with 3-CNF formula {((x1) | (x2) | (x3))
+                & ((_not(x1)) | (x2) | (x3))
+                & ((_not(x1)) | (_not(x2)) | (_not(x3)))
+                & ((_not(x1)) | (_not(x2)) | (x3))
+                & ((x1) | (x2) | (_not(x3)))
+                & ((_not(x1)) | (x2) | (_not(x3)))} using qiskit, return the QuantumCircuit after measuring.
+        """"""",Tweedledum-backed Qiskit Boolean oracle.,True,"[""test_functional_equality"", ""test_statical_assert""]",0a5179242bec694e05ed0f721980a045041f1550e93dd1c46c590843ccb23fca,ok,False,True,[],
+04,quantum_algorithm,qaoa_maxcut_ansatz,passed,90.2997,True,0dbe431401f79e5f16f556ed87fb93f0aa399300d8911c66779385c0da6ffbb2,ok,historical_public,False,[10000],qiskit,1754c7ecf220ec60c801783248ebb8cdd995ffc9182dc56ce981e2417d948155,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def qaoa_maxcut_ansatz(G, beta, gamma) ->QuantumCircuit: 
+
+        """"""
+                Implement a quantum circuit using QAOA algorithm to solve the maxcut problem with the graph ([[0,3],[0,4],[1,3],[1,4],[2,3],[2,4]]), return the QuantumCircuit after measuring.
+                 Parameters:
+                        G (networkx.Graph): The input graph for MaxCut.
+                        beta (List[float]): A list of 5 parameters for the mixing unitaries (RX rotations).
+                        gamma (List[float]): A list of 5 parameters for the cost unitaries (ZZ rotations).
+                        
+        """"""","COBYLA optimization. Explicit simulator seed 10 in objective, 10,000 shots.",True,"[""test_functional_equality"", ""test_statical_assert""]",9d70f7322e0ec58acc4e9ec0f9b1dcab05f327caf05b1aa05fbf93fa2a67364d,ok,True,True,[],
+05,quantum_algorithm,qaoa_knapsack,runtime_error,10.6231,True,3c209850021230557d31c0db8e7df79f990e685c967da3b97d2d8053037aa8b3,ok,historical_public,False,[],qiskit,0d4685cfd720c6d99ad4947b28f59e6ca3df7ea23e77cd1307275ce1951d9c9b,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def qaoa_knapsack() ->QuantumCircuit: 
+
+        """"""
+                Implement a quantum circuit using QAOA algorithm to solve the knapsack problem represented items_value=[3, 3, 1, 1, 5], items_weight = [2, 4, 1, 3, 5], maxium_weight = 7. Return the QuantumCircuit after measuring.
+        """"""",Corrected acceptance checks the best feasible measured bitstring.,True,"[""test_functional_equality"", ""test_statical_assert""]",1038809693a3da856824356115190bf4632c2260b13337f6f31bc5f2413709ac,ok,False,True,[],
+06,quantum_algorithm,swaptest_zaxis,passed,2.1416,True,d3c061241e69324589594129c8b80eea76dd1307dedf8517aa7eaae0f8e213e9,ok,historical_public,False,[],qiskit,3ad22fccb67f0dae70f7793ef3f6c769b6b12a1f4d97fe2f1e77ba8bee2e5f14,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def swaptest_zaxis(unknown_state: QuantumCircuit) ->QuantumCircuit: 
+
+    """"""
+            Implement a quantum circuit using the SWAP test algorithm to estimate the angle θ (in radians) between an unknown single-qubit quantum state and the |0⟩ state (Z-axis).
+            The input is a single qubit QuantumCircuit unknown_state, and returns a QuantumCircuit after measuring the ancilla qubit
+    """"""",Takes a one-qubit |+> circuit.,True,"[""test_functional_equality"", ""test_statical_assert""]",00198af873d9f8703eb8090b199cdefd2942c83120ec0baff32b00cab9aa0c43,ok,True,True,[],
+07,quantum_algorithm,swaptest_individual,passed,2.3696,True,637839193c06dcbb7ccfbe61be0a39ad44538454bc25963cd10c57542d981324,ok,historical_public,False,[],qiskit,f2c9949c0f74307844d79dfb39283fde55fcdfd9c78c25db186b040b4e47027c,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def swaptest_individual() ->QuantumCircuit: 
+    
+    """"""
+        Implement a quantum circuit using the SWAP test with individual ancilla qubits for each qubit-to-qubit comparison between two 3-qubit quantum states: |011⟩ and |000⟩.
+        Encode |011⟩ on the first set of 3 qubits, and |000⟩ on the second set of 3 qubits. Use 3 ancilla qubits and measure ancilla qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",498b21eed6a5316cc0c09a83133747ce976bfd2dbc538fa24d7baa01843398b5,ok,True,True,[],
+08,quantum_algorithm,qft_6,passed,2.36,True,a4c451c1548b473686d0169bb08ea10383fcaa27c31b5c7aaeea01569a0f439b,ok,historical_public,False,[],qiskit,47ab64383d3f172949cdd4e30c0495833739b4873ffcdc024403ac36349b0ba7,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+from math import pi
+
+def qft_6() ->QuantumCircuit: 
+
+    """"""
+        Implement a 6 qubit quantum fourier transform circuit, and return the QuantumCircuit after measure all qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",c3f15e4dc4f50f376009421014f59cfb95eb55321a58ad4b8e829f5bbc4bed39,ok,True,True,[],
+09,quantum_algorithm,qpe_x_gate,runtime_error,2.2507,True,393db68608e54a1b88f8fac00ed7855772e370181cc76ec54ad3db4d16ec2568,ok,historical_public,False,[],qiskit,28e54840cd2b600e9073eb0bbfec0f3858e084c9447a7a0b2b1399b67ced5591,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def qpe_x_gate() ->QuantumCircuit: 
+    
+    """"""
+        Implement a quantum circuit to perform Quantum Phase Estimation using 3 counting qubits and 1 target qubit to estimate the phase of a unitary operator X (Pauli-X gate).
+        Return a QuantumCircuit and measure the counting qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",51beb63418fadf641c3407d16c86c23ce784c53f2d77b05814e11c6032c2a7ac,ok,True,True,[],
+10,quantum_algorithm,HHL_4x4,passed,10.9679,True,29b31b5049e55ebe2d8fc956a1163f86d3cadbfc6d47104af4b50f136a97eedd,ok,historical_public,False,[],qiskit,7497c58cfb8040c013cb8c8b06dd6945c724aaa15de85def8429b3839393eec2,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+import numpy as np
+from qiskit.quantum_info import Statevector
+from scipy.linalg import expm
+from qiskit.circuit.library import UnitaryGate
+from qiskit.circuit.library import QFT
+from qiskit.circuit.library import RYGate
+import math
+
+def HHL_4x4() ->QuantumCircuit: 
+    """"""
+        Implement a quantum circuit that uses the Harrow-Hassidim-Lloyd (HHL) algorithm to solve a linear system Ax = b,
+        where:
+
+            A = (1/2) * np.array([[3, 0, 0, -1],
+                                [0, 7, -1, 0],
+                                [0, -1, 7, 0],
+                                [-1, 0, 0, 3]])
+
+            b = np.array([1/√2, 1/√2, 0, 0])  # A normalized 4-dim vector
+            t = π/4                            # Evolution time
+            The clock register uses 3 qubits.
+        Return a QuantumCircuit afer measure the solution x.
+    """"""",Linear-system task uses SciPy matrix exponentials.,True,"[""test_functional_equality"", ""test_statical_assert""]",ac59e6ae95bef1534f953e3c9303e4b9e31f4d0138ef0a6bed4fac37a7bec015,ok,True,True,[],
+11,quantum_algorithm,Deutsch_Jozsa_Balance_4,passed,2.2385,True,35afe332471cf88f4d1a370884752f466e2a41bcc751edc65cfed6d89602df93,ok,historical_public,False,[],qiskit,dfab9473496eb2031fbd4867668ab76abac07c2d5a2de083ac7a09df2431cbd6,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+
+
+def Deutsch_Jozsa_Balance_4() ->QuantumCircuit: 
+    """"""
+        Implement a quantum circuit use DeutschJozsa algorithm to solve a oracle with bitstring ""1100"", return the QuantumCircuit after measure all qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",3cd022033ca93fd61e07d20a2280739180b2662841a2807fa783515627f6a1d1,ok,True,True,[],
+12,quantum_algorithm,Deutsch_Jozsa_Constant_4,passed,2.4159,True,c1ba738c1fe3d78f431ed19f1dd2037fa2a3cc4226e7d3058ec3ea99f7485e02,ok,historical_public,False,[],qiskit,0626e62c21627606463153b8894f0ac7be37101f16b188658c1c36e75b40d925,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+
+
+def Deutsch_Jozsa_Constant_4() ->QuantumCircuit: 
+    """"""
+        Implement a quantum circuit use DeutschJozsa algorithm to solve a oracle with bitstring ""0000"", return the QuantumCircuit after measure all qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",7786eea82e92f2e73e0ce1359ccd52ec94a6cf7178134c62fdef11f3a2efe072,ok,True,True,[],
+13,quantum_algorithm,Simon_11,passed,2.3461,True,e4c81a923fdacaf8f401acd639927951aaf181dd1aecae04dabd3d43168db60b,ok,historical_public,False,[],qiskit,d87ebd8b166e81f9a295374e7ebd0ffc1bbbc48412cbf914e01652f3476ee72e,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+
+def Simon_11() ->QuantumCircuit: 
+    """"""
+        Implement a quantum circuit using Simon's algorithm for the case where:
+            - The input bit length n = 2
+            - The hidden string s = '11'
+        Return a QuantumCircuit after measure the qubit about s.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",dd0aca4ccec2ecd1277f12d75ef4fa04e85444b0105a0202b008bffa24efa424,ok,True,True,[],
+14,quantum_algorithm,Simon_110,passed,2.121,True,da04323924374807e4dd47efef94210b7c2f390d53e9962da4070a581a35a8f3,ok,historical_public,False,[],qiskit,edb17045117878f6fc6fce55c323d00b18dc55d2965a8abce1dc42ed18d0634f,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+
+def Simon_110() ->QuantumCircuit: 
+    """"""
+        Implement a quantum circuit using Simon's algorithm for the case:
+            - The input bit length n = 3
+            - The hidden string s = '110'
+        Return the QuantumCircuit after measure qubits about s.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",a0aa3730a2b0162c9f646b71bbb86fce7bc17680e50ad4f4e075339ae1ff0b33,ok,True,True,[],
+15,quantum_algorithm,Hadmard_Test_h,passed,2.0682,True,5772f0db719a4341922988cd4774ac1de3d93a47e91d49b36d0c149b2844b23a,ok,historical_public,False,[],qiskit,bf864786445f58c05e7352e982daf9d32c5bc2307ff032213d9921e0af93b306,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+
+def Hadmard_Test_h() ->QuantumCircuit: 
+    """"""
+        Implement a 2 qubit Hadmard test quantum circuit for |+> state, return the QuantumCircuit after measure the ancilla qubit.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",2731bf6b08d93a5b9cc54575a71535ce1171599c8900ce5f25185a1b1fd70b93,ok,True,True,[],
+16,quantum_state_preparation,Bell_State,passed,2.4693,True,4055cd3f191b65995defed1cdb7300fce16ca2bef09ad9fe6275e65ad7fdba8c,ok,historical_public,False,[],qiskit,fcecbd8f30b6098e509b8b9e9fc84dd751cc4b4e3f924fc5ee625bdf3a9a40a9,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+
+def Bell_State() ->QuantumCircuit: 
+    """"""
+        Implement a quantum circuit with Bell State, return the QuantumCircuit after measure all qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",cb9d49472736b19ca53a5968d7f54b2eac72adb09a81a68bdbbd2a1fe656c663,ok,True,True,[],
+17,quantum_state_preparation,GHZ,passed,2.5285,True,a6c0ba38c3a86ffd8bf1f91ec0f83e8f530c921aab75a33f291d95cc82b38244,ok,historical_public,False,[],qiskit,04b5e5cff81abbf198d9df9d2f42b0edb5e12233f81e9332f80689f1e0ee4f77,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+
+def GHZ() ->QuantumCircuit: 
+    """"""
+        Implement a 3 qubits GHZ state quantum circuit, return the QuantumCircuit after measure all qubits. 
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",ce0111221782295cf6cb03c12c31b26412c7975424b4ebfe171a22aa7b3fa0d3,ok,True,True,[],
+18,quantum_algorithm,Quantum_Teleportation,runtime_error,2.4336,True,8878769a311fe4a603fe122c0fee693e6fcbda099974db4d7408223f35b8295a,ok,historical_public,False,[],qiskit,ee0c61c89331001dd4505a8d1321e0008f5d57d56b2290d73384a898ea894b19,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+from numpy import pi
+def Quantum_Teleportation() ->QuantumCircuit: 
+    """"""
+        Implement a 3 qubits Quantum_Teleportation, Alice own Qubit 0 and Qubit 1, Bob own Qubit2. Alice's initial state is rotated by angle pi/2 around the X axis. 
+        Return QuantumCircuit after just measure Bob's qubit.
+    """"""",Canonical uses deferred measurement. Submitted circuits may use classical control.,True,"[""test_functional_equality"", ""test_statical_assert""]",74194ea99d28a9cf87f8b8404969d31067905e06f2cd76b33ffd47d7bb9d919d,ok,True,True,[],
+19,quantum_state_preparation,generate_quantum_state_qubit5,passed,2.8191,True,9388c7236697c8139c9799329305db1221741785bb2184b53d83862fa2638546,ok,historical_public,False,[],qiskit,531ea5dbbadcf3b635ecc5d2e6ccb3fb6def43a2947b07f12c3081837f77a00b,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def generate_quantum_state_qubit5() ->QuantumCircuit: 
+
+        """"""
+                implementation a quantum circuit to create the state ψ = √(1/2)(|00110⟩ + |00101⟩) using qiskit, return the QuantumCircuit after measure all qubits.
+        """"""",Canonical reverses measurement mapping. See State Fidelity audit.,True,"[""test_functional_equality"", ""test_statical_assert""]",6ed081f2cf4c7b887d28d0d7ce9225e7c3bd5f91e4ffb64f0760e2f03d2f48bb,ok,True,True,[],
+20,quantum_algorithm,Bernstein_Vazirani_011,passed,2.7787,True,61d5204e67a408a1bb230fdd398cf98b97736bf9149f3ee6b120fdc9e02f37fd,ok,historical_public,False,[],qiskit,fc67d2c3d7be0cfe83ff27deae3b8da9586f63cbec2fcb32057abebdb358b789,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+
+def Bernstein_Vazirani_011() ->QuantumCircuit: 
+    """"""
+        Implement the Bernstein–Vazirani algorithm for a 3-bit hidden string a = '011'. 
+        Return the QuantumCircuit after measure all qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",698af8f58448ae293f47ff92b15b4cbcb957aadda76a340c20c99073e05bff17,ok,True,True,[],
+21,quantum_algorithm,MAJ_3,passed,2.6458,True,440b24314ba07126216773bdb920207018727f3c7d2aceb972b57c473810e42e,ok,historical_public,False,[],qiskit,81496985539ca7d1aefa44a9dfaa3f971fac9d863a4025463b02591e450d1ceb,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+
+def MAJ_3() ->QuantumCircuit: 
+    """"""
+        Implement a 3-input quantum Majority (MAJ) gate using CNOT and CCNOT (Toffoli) gates. 
+        The circuit takes as input three qubits:
+            - c_i: the carry bit from the previous stage
+            - b_i: one of the current bits to add
+            - a_i: the other current bit to add
+        The MAJ gate performs the following transformations (reversible logic only):
+            - Output 1: a_i ⊕ b_i 
+            - Output 2: a_i ⊕ c_i 
+            - Output 3: c_{i+1}, the carry-out of the majority function over a_i, b_i, and c_i
+        Return the QuantumCircuit after measure all qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",4bd13f6e888e4508d57f3d37e71f60dfecd9fe7501ce8dc0ac54d139521ed623,ok,True,True,[],
+22,quantum_algorithm,Qadd,passed,1.8884,True,fe4661a76cddd750d9ed085180e2031a1a5c6cad35348f19ad2a32a4ed900556,ok,historical_public,False,[],qiskit,c8245a53b7e8fde3865e2232f8e93178dc14007981d121757523b64031b0db41,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+
+def Qadd() ->QuantumCircuit: 
+    """"""
+        Implement a quantum Adder for a = 100, b = 001, and c0 = 1. Return the QuantumCircuit after measure the result qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",f2fc8dd09d7a2f86bddd23dbc9fdefbb7667e26d1eacdb04671c0ea2301587a3,ok,True,True,[],
+23,quantum_algorithm,QSub,passed,5.5868,True,468334409355cd804114b8fc4389357c895f9626db3c02aacdadf0b15ee3cb95,ok,historical_public,False,[],qiskit,d9f8fcd92b978549f6299bcd7ae0ad1bde4d027b6b7f4c09fa6aec377371636a,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+def QSub() ->QuantumCircuit: 
+    """"""
+        Implement a 3 qubits quantum subtractor for a = 111, b = 011. Return the QuantumCircuit after measure the result qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",552b54a77df7620df4371c63ec815161cc3c99cec9dba81e22a554644207a145,ok,True,True,[],
+24,quantum_state_preparation,W_State_4,passed,1.8792,True,4631c6beab6ff19f899e795994f0e74fa3c3b19d547633912e6108e18beb2bb9,ok,historical_public,False,[],qiskit,d09fc0a8ae757af36a4397315214f40feba6d90f4359c3d5fd920a95b94472dc,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+
+def W_State_4() ->QuantumCircuit: 
+    """"""
+        Implement a 4 qubits W state quantum circuit. Return the QuantumCircuit after measure all qubits. 
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",0bb0a79a5f2e2482e25ed338f20db76e552617dc555be5eabccb1f05766dbeb3,ok,True,True,[],
+25,quantum_algorithm,qpe_grover00_gate,passed,2.5639,True,fe02b97e62ccafd6f37ee70519ffdb14fdb4e63e375bec68f737fc929051d30c,ok,historical_public,False,[],qiskit,acf251bae8b440f10ac9dc403b4ecbcb02092b3c0dd00b75ffdf521dbb0ad3da,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def qpe_grover00_gate(n_count=3) ->QuantumCircuit: 
+    
+    """"""
+        Use Grover’s algorithm to mark state |00⟩, then apply a 3 qubits Quantum Phase Estimation using the Grover operator as the unitary.
+        Return the QuantumCircuit after measure all qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",0f71dfd52a2227ee0cc28da64687b3c90d15c085f9e7b8cb8348f730427bc221,ok,True,True,[],
+26,quantum_algorithm,GHZ3_SWAPTEST,passed,1.868,True,e4ccde4a54db6360afa6bbe6033f8fb807215f592572490cd1ad206d77bbc91b,ok,historical_public,False,[],qiskit,d6bf30e738eabf22c349ddc5e1ff9394d69433ae476bf6002c4c53fbfb8869a1,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def GHZ3_SWAPTEST() ->QuantumCircuit: 
+    
+    """"""
+        Prepare a 3-qubit GHZ state and compare it with a |+++> state using the SWAP test. Use 3 ancilla qubits and measure ancilla qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",993c13bba96b3da54f64ac735b50b69c13d23018e8378933f3361be654bb9916,ok,True,True,[],
+27,gate_decomposition,decompose_CNOT,passed,1.193,True,23e1b047da8cebb05f14d63e5bc468af0adcd879b2e8d89bf8ac8241752df574,ok,historical_public,False,[],qiskit,381496c9d7054288b5bdafcb0d126cb9e3247b86e738aed49c04f42499e960c7,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def decompose_CNOT() ->QuantumCircuit: 
+    
+    """"""
+        Decompose CNOT gate use Hadmard gate and CZ gate. Return the QuantumCircuit without measure.
+    """"""",Prompt asks for no measurements. Canonical and original test use measurements.,True,"[""test_functional_equality"", ""test_statical_assert""]",ac3f499a64df80c231d5bbe3652dd3c3370d9acafa0e3d0b6bf4ba3a28383400,ok,True,True,[],
+28,quantum_algorithm,decompose_CCCNOT,passed,1.4884,True,9cdfe0b5ab2966f89b77eb7527d1ef0f66b223b003ea6758947b2837721f7762,ok,historical_public,False,[],qiskit,ccb50e6bfdf8515e814936a8204f7c6dc195a736139b4f1ef4b452ff8fe155ac,"from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+def decompose_CCCNOT() ->QuantumCircuit: 
+    
+    """"""
+        Implement a 5 qubits quantum circuit, construct a decomposition of the CCCNOT (triple-controlled NOT) gate using CCNOT gate. qubit0, qubit1, and qubit2 act as control qubits, qubit 3 is ancilla qubit, and qubit4 is the target qubit.
+        Return the QuantumCircuit after measure control and target qubits.
+    """"""",Ancilla-based controlled operation grouped with algorithms as in QuanBench+. Prompt requests target measurement but canonical measures the ancilla.,True,"[""test_functional_equality"", ""test_statical_assert""]",bde9fca4f40304e94df46bbdfa4851a382944269a2a0342c631d15667f7b8a53,ok,True,True,[],
+29,quantum_algorithm,chsh_circuit,passed,1.5677,True,944e3c282e47dfbb3512550fb2ecb7e0431ec73498fe4c90015319fc37668406,ok,historical_public,False,[],qiskit,4d581b7d3720c2a5b600cba70f1eff779020a25d70961ab3549f84e69faf3937,"from qiskit import QuantumCircuit
+from numpy import pi
+
+def chsh_circuit(alice: int, bob: int)->QuantumCircuit:
+    """""" 
+        Design a CHSH circuit that takes bits of Alice and Bob as input and return the Quantum Circuit after measuring.
+    """"""","Original test uses inputs (1,1) and (1,0).",True,"[""test_functional_equality"", ""test_statical_assert""]",e7409f860a6e174d563ca5b378d844266098823853a6cd9b69b487948bdd3dcc,ok,True,True,[],
+30,quantum_algorithm,or_circuit,passed,2.0882,True,b625ffb1baab2b5ddcab217a9020754a4ce475cc6c3b6f47f7e5afaa1b063637,ok,historical_public,False,[],qiskit,aa13b2acbe4a5db872459fbf57e7725fd51928e35734fd5f478c3d40aabec7e4,"from qiskit import QuantumCircuit
+
+def or_circuit()->QuantumCircuit:
+    """""" 
+        Design a or circuit that takes Qubit 0 and Qubit 1 as input and Qubit 3 as result, return the Quantum Circuit after measure Qubit 2.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",0c565389dac88f9336ec6866cca2a3da2ed90846f31192af5a57b34cac3dd7dd,ok,True,True,[],
+31,quantum_algorithm,period_finding_7_15,passed,1.7059,True,2333e8dfe242f6254aee7fc6011d88e9aded556f614f98f9606a7833ec57673e,ok,historical_public,False,[],qiskit,cf6756c8b40b47a48b9626bd704f429a37dad505941ebb42c05e3ba2b2481c29,"from qiskit import QuantumCircuit
+import numpy as np
+def period_finding_7_15()->QuantumCircuit:
+    """"""
+        Design a quantum circuit to solve the Period Finding Problem (with a = 7,  N = 15), return the Quantum Circuit after measuring.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",0f71dfd52a2227ee0cc28da64687b3c90d15c085f9e7b8cb8348f730427bc221,ok,True,True,[],
+32,quantum_algorithm,shor_7mod15,passed,12.6721,True,e7d158016ee99fcaaadea449db64f5d68ecdbc7225702f73eecd35de7ebbe69d,ok,historical_public,False,[],qiskit,f5fffa77ebf3682107ba539be81b09a3e23c69ad80231313cf3782151a0c9986,"from qiskit import QuantumCircuit
+import numpy as np
+def shor_7mod15()->QuantumCircuit:
+    """"""
+        Design a quantum circuit that implentment a shor's algorithm to solve 7 mod 15, Use a 8 qubits for the phase register and 4 qubits for the modular exponentiation.
+        Return the Quantum Circuit after measuring phase register.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",4907ed2d29cada06bc876dd4f2b805f888ffb17c59cd667cbaa2f84a4db8af2c,ok,True,True,[],
+33,quantum_algorithm,ipe_s_gate,passed,2.7093,True,ae879c2882359845b27ea526dd7484f16f2186c413e09135fb436176fb1989bc,ok,historical_public,True,[],qiskit,4cd53a199eaaa0d49fbdac6bcda3b2f912770b2a41d6704f45a4a298e0e8f3a4,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+import numpy as np
+def ipe_s_gate() -> QuantumCircuit:
+    """"""
+        Implement an Iterative Phase Estimation (IPE) circuit to estimate the phase of the S gate, using 2 iterations.
+        Return the QuantumCircuit with measurements.
+    """"""",Iterative phase estimation includes intermediate measurement and classical control.,True,"[""test_functional_equality"", ""test_statical_assert""]",3fc2c66d6710e92df16c4105a2fb2a1e597e632d29a86343f26b157617808c91,ok,True,True,[],
+34,quantum_algorithm,ipe_t_gate,passed,3.0431,True,523fc6ba6774c5ed2240a186922beaf68c1ab5414f958d4ff82a987c6b70b6f3,ok,historical_public,True,[],qiskit,920627b71dd3ad11e19f55719ecc359c66031f842dd5876b4091d8a8fb604f62,"from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister
+import numpy as np
+def ipe_t_gate() -> QuantumCircuit:
+    """"""
+        Implement an Iterative Phase Estimation (IPE) circuit to estimate the phase of the T gate, using 3 iterations.
+        Return the QuantumCircuit with measurements.
+    """"""",Iterative phase estimation includes intermediate measurement and classical control.,True,"[""test_functional_equality"", ""test_statical_assert""]",7fe30443b5f1292137261af2e3a0b91fa104317cc07ccb14533f18cf523d5214,ok,True,True,[],
+35,quantum_algorithm,parity_check_3bit,test_failure,1.4363,True,09e7027d05f28751ce9f91939203569399007d94d0a9c7aa9ea636f7c7668e9b,ok,historical_public,False,[],qiskit,4bf0e13efe414bd954249b06b0bc19d36375def83fd4a1bc27b1b176f36f748f,"from qiskit import QuantumCircuit
+def parity_check_3bit() -> QuantumCircuit:
+    """"""
+        Construct a quantum circuit to check the parity of a 3-qubit input state and return quantum circuit after measure one qubit
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",652d5174672126975bf25ce896ede69ea695c056e29c65d9c1370a4cae03a395,ok,True,True,[],
+36,quantum_state_preparation,reverse_state_preparation_bell,passed,1.4623,True,b82c897702973fddf8bac011e129975e6dc7e86f20c84af3b75d2d67c2027aba,ok,historical_public,False,[],qiskit,8d75df09bc23d385db4f28c99b566b870ae89ccf41eb4ee3d82ac65a909badc8,"from qiskit import QuantumCircuit
+def reverse_state_preparation_bell() -> QuantumCircuit:
+    """"""
+        Build a circuit to uncompute the Bell state back to |00>. Return the QuantumCircuit after measurement.
+    """"""",Uncomputes a supplied Bell input. Test prepends Bell preparation.,True,"[""test_functional_equality"", ""test_statical_assert""]",fcc87b29fea90e554749646b8cb0c6917ae26d224d0d52c63db6fac4a0362d41,ok,True,True,[],
+37,gate_decomposition,controlled_hadamard,passed,1.4982,True,ca2e186e22c309f288bf728b56e0242bff4ef542d27564de6d8d22f969f8f147,ok,historical_public,False,[],qiskit,68bdbb32655d430e860183201d6844afe758d9c11ed03629591ce311b60c5891,"from qiskit import QuantumCircuit
+import numpy as np
+def controlled_hadamard() -> QuantumCircuit:
+    """"""
+        Decompose a controlled-Hadamard gate using basic gates. Return the QuantumCircuit after measure.
+    """"""",Controlled-Hadamard decomposition. Task category is inferred.,True,"[""test_functional_equality"", ""test_statical_assert""]",7403b35ae99ee0f3bf26c9d1a369ed3602810503651b33eaef061618bccdba71,ok,True,True,[],
+38,quantum_machine_learning,QCL_circuit,runtime_error,6.6739,True,dc7c5653186c5f408dc6c2ffffa9bb8cd4f92a8b3c8f6982b0ebbd893f93cfa2,ok,historical_public,False,[],pennylane,f4574b1700cf8b41fe9c127aabd24a877f178147e5f642eb2b3d91e7141f0db6,"import pennylane as qml
+def QCL_circuit(weights, n_qubits, depth):
+    """"""
+        Create a Parameterized Quantum Circuit（PQC）based model to solve the image classification task of MNIST dataset.
+    """"""","PennyLane QCL, CPU PyTorch and checksum-verified MNIST. Fixed training RNG 42.",True,"[""test_functional_equality"", ""test_statical_assert""]",12a7d065139c4ce40e532e9b38dd1f9c200f419cc682e9ae38dbb8f05bcbea50,ok,False,True,[],
+39,quantum_algorithm,quantum_state_preparation,passed,1.6075,True,a3eefd830ab8c3aef8f555bce3440bdc5511d62d6c1df289af04c10327a96251,ok,historical_public,False,[],qiskit,631182dbc47e9c2abf6a2b133d13f7cd5de6e8a0ce365fde70e4ee5d9a8376b5,"from qiskit import QuantumCircuit
+from qiskit.circuit import ParameterVector
+def quantum_state_preparation(parameters: ParameterVector) -> QuantumCircuit:
+    """"""
+        Prepares a single-qubit variational quantum state based on input parameters. This function constructs a parameterized ansatz circuit consisting of RX and RY rotationson a single qubit.
+        Return the QuantumCircuit without measure.
+    """"""",Grouped with algorithms as a variational eigensolver ansatz used in an energy test.,True,"[""test_functional_equality"", ""test_statical_assert""]",5216c086ac1e84d88ae0823cf6b3a8094e5ec475678949c8f33304034d77af04,ok,False,True,[],
+40,quantum_algorithm,VQE_2,passed,2.5134,True,0f7471ccacd804faa4ded9f6833d06f3c3bc85a9dbae935fe2daaefb3546284d,ok,historical_public,False,[],qiskit,7bcb6326fb44e511aa80b26ce5166eb8f86adee2f4c8d69a9e851ff36e3e3f84,"from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister
+from qiskit.circuit.library import U3Gate
+from qiskit.circuit import ParameterVector
+import numpy as np
+def VQE_2(parameters) -> QuantumCircuit:
+    """"""
+    Prepares a double-qubit variational quantum state based on input parameters. This function constructs a parameterized ansatz circuit to find the eigenvalue of the observable.
+    Args:
+        parameters (list or array-like): A list of 8 real-valued parameters:
+            - parameters[0–2]: RZ, RZ, RY rotations on qubit 0
+            - parameters[3]:    RZ rotation on qubit 1
+            - parameters[4–6]: RZ, RZ, RY on qubit 0
+            - parameters[7]:    RZ rotation on qubit 1
+    Return the QuantumCircuit without measure.
+    """"""",Parameterized VQE ansatz tested via SciPy COBYLA.,True,"[""test_functional_equality"", ""test_statical_assert""]",66cff1223fdc7be5356eb4cac69b53faa8ef6863b71bf47f163c5b4d57d54002,ok,False,True,[],
+41,quantum_algorithm,VQE_Z2,passed,1.8604,True,31550230dd2db346a7189caa821698b1922b8df2bff622270707ce79c790a673,ok,historical_public,False,[],qiskit,bd8bc121c0e5a45ab5e34d116075e5a5b8f556fcc7c1f32f56bfbda06e9f673e,"import numpy as np
+from qiskit.circuit import ParameterVector, QuantumCircuit
+from qiskit.primitives import Estimator, Sampler
+from qiskit.quantum_info import SparsePauliOp
+from scipy.optimize import minimize
+
+def VQE_Z2():
+    """"""
+    Implement a quantum circuit compute the minimum eigenvalue of the Z2 Hamiltonian using the Variational Quantum Eigensolver (VQE) algorithm. 
+    Return the QuantumCircuit without measure.
+    """"""",Parameterized VQE ansatz tested via SciPy COBYLA.,True,"[""test_functional_equality"", ""test_statical_assert""]",e95deb31b9563613e7f1a4afd832ae7e85a1c15523d6afde91cbbbfaf447f7e2,ok,False,True,[],
+42,gate_decomposition,U_gate_decompose,passed,1.7138,True,3a8ca4551369d2bff0182bf973bb68bf46253c4f8a82fec8f5c8647cc2a34770,ok,historical_public,False,[],qiskit,d9dd29d7c232abb80232bbdeceb5b1f69b1921917537bc7d382492764b9df217,"from qiskit import QuantumCircuit
+import numpy as np
+def U_gate_decompose(theta, phi, lam) -> QuantumCircuit:
+    """"""
+    Decompose U gate into a sequence of RZ and SX gates, ignore the goble phase, return the quantum circuit without measure.
+    """"""",Three randomized angle tuples in original test.,True,"[""test_functional_equality"", ""test_statical_assert""]",cce4d736a8a13fbef5861cf8ee6c4fb82158bd860dfc20488ebc929065a4fe28,ok,False,True,[],
+43,gate_decomposition,Toffoli_gate_decompose,test_failure,1.1575,True,8efcb18bdb5f30d621b285c87d46888768d6d2b8b8d2824b693e29d816ee03a0,ok,historical_public,False,[],qiskit,f531a0c7043aa2918648dfbc57981c4d2d7dd9558d55c178592fd2ce0f489d94,"from qiskit import QuantumCircuit
+import numpy as np
+def Toffoli_gate_decompose() -> QuantumCircuit:
+    """"""
+    Decompose Toffoli gate into a sequence of RZ, SX and CX gates, ignore the goble phase, return the quantum circuit without measure.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",82aff76dc39c19428c3d2bcb783bdd56795c20f773bcd8037b742a2ea20e965d,ok,False,True,[],
+44,gate_decomposition,CX_gate_decompose_Clifford,runtime_error,1.1042,True,61c254d1963d3902aae1d874392a0f1cfc46f327ef501ad9173035b36ebe5f0a,ok,historical_public,False,[],qiskit,9ffe7a23c705ecded54eb1faf0907d148c6b65ff38690f0f8f7f3a5cd34bde23,"from qiskit import QuantumCircuit
+import numpy as np
+def CX_gate_decompose_Clifford() -> QuantumCircuit:
+    """"""
+    Decompose CX gate into a sequence of local Clifford gates, return the quantum circuit after measure all qubits.
+    """"""",Qiskit 0.46 / Aer on CPU.,True,"[""test_functional_equality"", ""test_statical_assert""]",93bb72afd4c64148d999e0938a17e1c537b53c0f35c7f9d51886253f12ca31e8,ok,True,True,[],

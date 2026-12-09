@@ -1,0 +1,14 @@
+qiskit==0.46.0
+qiskit-terra==0.46.0
+qiskit-aer==0.14.0.1
+qiskit-algorithms==0.3.1
+qiskit-optimization==0.6.1
+numpy==1.26.4
+scipy==1.12.0
+networkx==3.4.2
+tqdm==4.66.2
+tweedledum==1.1.1
+symengine==0.14.1
+sympy==1.12
+rustworkx==0.14.2
+docplex==2.32.264

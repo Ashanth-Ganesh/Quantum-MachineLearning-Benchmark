@@ -1,0 +1,10 @@
+{
+  "diagnostic": "A quantum function must return either a single measurement, or a nonempty sequence of measurements.",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "pennylane",
+    "16",
+    2
+  ],
+  "task_id": "16"
+}

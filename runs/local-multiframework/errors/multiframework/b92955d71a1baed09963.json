@@ -1,0 +1,10 @@
+{
+  "diagnostic": "'(' was never closed (<candidate>, line 26)",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "cirq",
+    "19",
+    1
+  ],
+  "task_id": "19"
+}

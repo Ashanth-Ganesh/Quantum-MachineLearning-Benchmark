@@ -1,0 +1,10 @@
+{
+  "diagnostic": "cannot import name 'assert_circuit_satisfies_all_cirqs' from 'cirq.testing' (/usr/local/lib/python3.10/site-packages/cirq/testing/__init__.py)",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "cirq",
+    "24",
+    4
+  ],
+  "task_id": "24"
+}

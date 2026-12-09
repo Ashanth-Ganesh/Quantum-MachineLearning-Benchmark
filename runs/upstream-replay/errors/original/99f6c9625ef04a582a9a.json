@@ -1,0 +1,10 @@
+{
+  "diagnostic": "Traceback (most recent call last):\n  File \"<string>\", line 104, in test_functional_equality\nAssertionError: [] is not true : No feasible knapsack solution was sampled\n",
+  "identity": [
+    "gpt-4.1",
+    "qiskit",
+    "05",
+    2
+  ],
+  "task_id": "05"
+}

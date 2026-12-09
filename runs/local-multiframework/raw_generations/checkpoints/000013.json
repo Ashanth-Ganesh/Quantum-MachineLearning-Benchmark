@@ -1,0 +1,66 @@
+{
+  "benchmark_prompt_sha256": "4d40b07cfe477b29130743cb8cb02c92a2b58fd2cad06c6b2eb68880c7ca6fa7",
+  "benchmark_prompt_text": "from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit\ndef generate_quantum_state_qubit3() ->QuantumCircuit: \n\n        \"\"\"\n                Implementation a quantum circuit to create the state ψ = √(1/2)(|011⟩ − |100⟩) using qiskit, return the QuantumCircuit after measuring.\n        \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:05:22+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "import cirq\n\ndef generate_quantum_state_qubit3() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare (|110⟩ − |001⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 3\n    qubits = cirq.LineQubit.range(n)\n    circuit = cirq.Circuit()\n\n    # Prepare the quantum state\n    circuit.append(\n        cirq.X(qubits[1]),  # Prepare |1>\n        cirq.X(qubits[2]),  # Prepare |1>\n    )\n    circuit.append(\n        cirq.CNOT(qubits[1], qubits[2]),  # Prepare |11>\n    )\n    circuit.append(\n        cirq.CNOT(qubits[1], qubits[0]),  # Prepare |110>\n    )\n    circuit.append(\n        cirq.CNOT(qubits[2], qubits[0]),  # Prepare |1101>\n    )\n\n    # Measure the quantum state\n    circuit.append(\n        cirq.measure(*qubits, key='result')\n    )\n\n    return circuit",
+  "finish_reason": "stop",
+  "framework": "cirq",
+  "generation_status": "ok",
+  "input_tokens": 186,
+  "latency_seconds": 9.7216,
+  "messages_sha256": "3b20aceca26e6cdf826903e9f00b3a20392523c54cd730a05b7849dee837f31a",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 339,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "64e5a06f273488fe0a9070e252172a18a9bfc3545f543a6d43a776cbbccbe488",
+  "prompt_text": "import cirq\n\ndef generate_quantum_state_qubit3() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare (|110⟩ − |001⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-dFhaqhH6R3ZJGEmDQWaR1lVcNdFXA0Li",
+  "provider_snapshot": {
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nimport cirq\n\ndef generate_quantum_state_qubit3() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare (|110⟩ − |001⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 3\n    qubits = cirq.LineQubit.range(n)\n    circuit = cirq.Circuit()\n\n    # Prepare the quantum state\n    circuit.append(\n        cirq.X(qubits[1]),  # Prepare |1>\n        cirq.X(qubits[2]),  # Prepare |1>\n    )\n    circuit.append(\n        cirq.CNOT(qubits[1], qubits[2]),  # Prepare |11>\n    )\n    circuit.append(\n        cirq.CNOT(qubits[1], qubits[0]),  # Prepare |110>\n    )\n    circuit.append(\n        cirq.CNOT(qubits[2], qubits[0]),  # Prepare |1101>\n    )\n\n    # Measure the quantum state\n    circuit.append(\n        cirq.measure(*qubits, key='result')\n    )\n\n    return circuit\n```",
+  "run_id": "local-multiframework",
+  "sample_index": 4,
+  "seed": 246,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "import cirq\n\ndef generate_quantum_state_qubit3() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare (|110⟩ − |001⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "seed": 246,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "02",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

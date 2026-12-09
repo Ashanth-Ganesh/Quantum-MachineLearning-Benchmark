@@ -1,0 +1,4 @@
+model,framework,original_pass_group,n_samples,n_valid,mean,pass_metric,n_excluded,median,q25,q75,status_counts
+handwritten fixture,qiskit,all,30,12,0.8541666666666665,original_functional_pass,18,0.9999999999999996,0.9999999999999996,0.9999999999999998,"{""not_evaluated"": 6, ""ok_unitary_core"": 12, ""process_extraction_failure"": 6, ""qubit_count_mismatch"": 6}"
+handwritten fixture,qiskit,pass,12,12,0.8541666666666665,original_functional_pass,0,0.9999999999999996,0.9999999999999996,0.9999999999999998,"{""ok_unitary_core"": 12}"
+handwritten fixture,qiskit,fail,18,0,,original_functional_pass,18,,,,"{""not_evaluated"": 6, ""process_extraction_failure"": 6, ""qubit_count_mismatch"": 6}"

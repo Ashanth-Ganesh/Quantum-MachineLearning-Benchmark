@@ -1,0 +1,10 @@
+{
+  "diagnostic": "invalid syntax. Perhaps you forgot a comma? (<candidate>, line 11)",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "cirq",
+    "42",
+    0
+  ],
+  "task_id": "42"
+}

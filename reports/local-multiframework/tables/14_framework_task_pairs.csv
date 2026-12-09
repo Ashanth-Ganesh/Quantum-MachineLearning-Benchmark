@@ -1,0 +1,10 @@
+task_id,model,cirq_n_scored,cirq_n_correct,cirq_pass_at_1,cirq_pass_at_5,cirq_solved_within_five,pennylane_n_scored,pennylane_n_correct,pennylane_pass_at_1,pennylane_pass_at_5,pennylane_solved_within_five,qiskit_n_scored,qiskit_n_correct,qiskit_pass_at_1,qiskit_pass_at_5,qiskit_solved_within_five
+02,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,5,0,0.0,0.0,False,5,0,0.0,0.0,False,5,0,0.0,0.0,False
+16,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,5,0,0.0,0.0,False,5,0,0.0,0.0,False,5,0,0.0,0.0,False
+17,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,5,0,0.0,0.0,False,5,0,0.0,0.0,False,5,0,0.0,0.0,False
+19,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,5,0,0.0,0.0,False,5,0,0.0,0.0,False,5,0,0.0,0.0,False
+24,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,5,0,0.0,0.0,False,5,0,0.0,0.0,False,5,0,0.0,0.0,False
+27,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,5,0,0.0,0.0,False,5,0,0.0,0.0,False,5,0,0.0,0.0,False
+36,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,5,0,0.0,0.0,False,5,0,0.0,0.0,False,5,0,0.0,0.0,False
+42,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,5,0,0.0,0.0,False,5,0,0.0,0.0,False,5,0,0.0,0.0,False
+43,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,5,0,0.0,0.0,False,5,0,0.0,0.0,False,5,0,0.0,0.0,False

@@ -1,0 +1,4 @@
+model,framework,n_tasks_expected,pass_at_1,pass_at_5,n_tasks_attempted,n_tasks_complete,n_samples_attempted,n_samples_scored,n_samples_excluded,n_samples_planned,n_tasks_solved_within_five,n_tasks_at_1,pass_at_1_ci_low,pass_at_1_ci_high,n_tasks_at_5,pass_at_5_ci_low,pass_at_5_ci_high,n_compile_ok,compile_success_rate,n_runtime_pass_or_semantic_failure,n_runtime_failure,runtime_failure_rate,mean_state_fidelity,n_state_valid,n_state_excluded,mean_process_fidelity,n_process_valid,n_process_excluded,n_process_state_only
+canonical references,cirq,9,1.0,,9,9,9,9,0,9,0,9,1.0,1.0,0,,,9,1.0,9,0,0.0,1.0,6,0,0.9999999999999999,3,0,6
+canonical references,pennylane,9,1.0,,9,9,9,9,0,9,0,9,1.0,1.0,0,,,9,1.0,9,0,0.0,0.9999999999999997,6,0,0.9999999999999997,3,0,6
+canonical references,qiskit,9,1.0,,9,9,9,9,0,9,0,9,1.0,1.0,0,,,9,1.0,9,0,0.0,0.9999999999999997,6,0,0.9999999999999997,3,0,6

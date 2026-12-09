@@ -1,0 +1,67 @@
+{
+  "benchmark_prompt_sha256": "8d75df09bc23d385db4f28c99b566b870ae89ccf41eb4ee3d82ac65a909badc8",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit\ndef reverse_state_preparation_bell() -> QuantumCircuit:\n    \"\"\"\n        Build a circuit to uncompute the Bell state back to |00>. Return the QuantumCircuit after measurement.\n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:25:13+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "import pennylane as qml\n\ndef reverse_state_preparation_bell() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Uncompute a supplied Bell state (|00⟩ + |11⟩)/√2 to |00⟩. The evaluator supplies the initial state.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 2\n    circuit = qml.tape.QuantumScript()\n\n    # Uncompute the Bell state (|00⟩ + |11⟩)/√2 to |00⟩\n    # This involves applying the CNOT gate with qubit 0 as control and qubit 1 as target\n    circuit.append(qml.CNOT, wires=[0, 1])\n\n    # Return the circuit with exactly one terminal qml.probs measurement\n    circuit.append(qml.probs, wires=list(range(n)))\n\n    return circuit",
+  "finish_reason": "stop",
+  "framework": "pennylane",
+  "generation_status": "ok",
+  "input_tokens": 189,
+  "latency_seconds": 21.4115,
+  "messages_sha256": "74ec0c5ebe91bb88de51271b261ddc8044b498d3316fbbb70c2279cb94f881a3",
+  "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 330,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "589451ad5ea3d3c57badb7d964df99ef5bf58c303fe03291e114c8b7956cf475",
+  "prompt_text": "import pennylane as qml\n\ndef reverse_state_preparation_bell() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Uncompute a supplied Bell state (|00⟩ + |11⟩)/√2 to |00⟩. The evaluator supplies the initial state.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-qtSO4XWClRrFYARqT04vs0Qrg3oaAOp4",
+  "provider_snapshot": {
+    "license": "qwen-research",
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nimport pennylane as qml\n\ndef reverse_state_preparation_bell() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Uncompute a supplied Bell state (|00⟩ + |11⟩)/√2 to |00⟩. The evaluator supplies the initial state.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 2\n    circuit = qml.tape.QuantumScript()\n\n    # Uncompute the Bell state (|00⟩ + |11⟩)/√2 to |00⟩\n    # This involves applying the CNOT gate with qubit 0 as control and qubit 1 as target\n    circuit.append(qml.CNOT, wires=[0, 1])\n\n    # Return the circuit with exactly one terminal qml.probs measurement\n    circuit.append(qml.probs, wires=list(range(n)))\n\n    return circuit\n```\n\nThis code defines a function `reverse_state_preparation_bell` that constructs a quantum circuit to uncompute a Bell state to `|00⟩`. The circuit includes a CNOT gate to achieve the desired state transformation, and a measurement to return the probability of the initial state.",
+  "run_id": "local-multiframework-3b",
+  "sample_index": 4,
+  "seed": 3646,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "import pennylane as qml\n\ndef reverse_state_preparation_bell() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Uncompute a supplied Bell state (|00⟩ + |11⟩)/√2 to |00⟩. The evaluator supplies the initial state.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "seed": 3646,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "36",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

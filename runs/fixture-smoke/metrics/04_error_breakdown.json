@@ -1,0 +1,20 @@
+[
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 6,
+    "error_category": "api_or_syntax",
+    "framework": "qiskit",
+    "model": "handwritten fixture",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "unclassified",
+    "count": 12,
+    "error_category": "unclassified",
+    "framework": "qiskit",
+    "model": "handwritten fixture",
+    "n_samples": 30
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "benchmark_prompt_sha256": "04b5e5cff81abbf198d9df9d2f42b0edb5e12233f81e9332f80689f1e0ee4f77",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister\n\ndef GHZ() ->QuantumCircuit: \n    \"\"\"\n        Implement a 3 qubits GHZ state quantum circuit, return the QuantumCircuit after measure all qubits. \n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:18:51+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "from qiskit import QuantumCircuit, Aer, execute\nfrom qiskit.visualization import plot_histogram\n\ndef GHZ() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 3 qubits.\n    Prepare the three-qubit GHZ state (|000⟩ + |111⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 3\n    qc = QuantumCircuit(n)\n    \n    # Apply Hadamard gate to each qubit\n    for i in range(n):\n        qc.h(i)\n    \n    # Apply CNOT gates to entangle the qubits\n    qc.cx(0, 1)\n    qc.cx(1, 2)\n    \n    # Measure all qubits into classical bits\n    for i in range(n):\n        qc.measure(i, i)\n    \n    return qc\n\n# Example usage:\nqc = GHZ()\nprint(qc.draw())\n\n# You can also simulate the circuit\nsimulator = Aer.get_backend('qasm_simulator')\njob = execute(qc, simulator, shots=1024)\nresult = job.result()\ncounts = result.get_counts(qc)\nprint(\"\\nMeasurement outcomes:\", counts)",
+  "finish_reason": "length",
+  "framework": "qiskit",
+  "generation_status": "ok",
+  "input_tokens": 179,
+  "latency_seconds": 25.038,
+  "messages_sha256": "1bc29e4591e85a6cbc1d3ea99541ddf72fea863fe12fa6d95dff9dc020096eac",
+  "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 384,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "68bdff4d23d0e5bef758909809fc2d16a8b58d55ffbbcfe840b6b0ea85bfb857",
+  "prompt_text": "from qiskit import QuantumCircuit\n\ndef GHZ() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 3 qubits.\n    Prepare the three-qubit GHZ state (|000⟩ + |111⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-9S9vCIUskUzzfzhEbJR1x9Lv0U96HHSU",
+  "provider_snapshot": {
+    "license": "qwen-research",
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nfrom qiskit import QuantumCircuit, Aer, execute\nfrom qiskit.visualization import plot_histogram\n\ndef GHZ() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 3 qubits.\n    Prepare the three-qubit GHZ state (|000⟩ + |111⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 3\n    qc = QuantumCircuit(n)\n    \n    # Apply Hadamard gate to each qubit\n    for i in range(n):\n        qc.h(i)\n    \n    # Apply CNOT gates to entangle the qubits\n    qc.cx(0, 1)\n    qc.cx(1, 2)\n    \n    # Measure all qubits into classical bits\n    for i in range(n):\n        qc.measure(i, i)\n    \n    return qc\n\n# Example usage:\nqc = GHZ()\nprint(qc.draw())\n\n# You can also simulate the circuit\nsimulator = Aer.get_backend('qasm_simulator')\njob = execute(qc, simulator, shots=1024)\nresult = job.result()\ncounts = result.get_counts(qc)\nprint(\"\\nMeasurement outcomes:\", counts)\n```\n\nThis code defines a function `GHZ` that creates a quantum circuit to prepare the three-qubit GHZ state. The circuit applies Hadamard gates to each qubit to put them into superposition, then applies CNOT gates to entangle them. Finally",
+  "run_id": "local-multiframework-3b",
+  "sample_index": 0,
+  "seed": 1742,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "from qiskit import QuantumCircuit\n\ndef GHZ() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 3 qubits.\n    Prepare the three-qubit GHZ state (|000⟩ + |111⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "seed": 1742,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "17",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

@@ -1,0 +1,67 @@
+{
+  "benchmark_prompt_sha256": "d09fc0a8ae757af36a4397315214f40feba6d90f4359c3d5fd920a95b94472dc",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister\n\ndef W_State_4() ->QuantumCircuit: \n    \"\"\"\n        Implement a 4 qubits W state quantum circuit. Return the QuantumCircuit after measure all qubits. \n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:21:49+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "from qiskit import QuantumCircuit, Aer, execute, assemble\nimport numpy as np\n\ndef W_State_4() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 4 qubits.\n    Prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n    # Create a quantum circuit with 4 qubits and 4 classical bits\n    qc = QuantumCircuit(4, 4)\n    \n    # Apply the W state preparation circuit\n    qc.h(0)\n    qc.cx(0, 1)\n    qc.cx(1, 2)\n    qc.cx(2, 3)\n    qc.cx(3, 1)\n    qc.cx(1, 0)\n    \n    # Apply the Hadamard gate to the first qubit to make it a superposition\n    qc.h(0)\n    \n    # Measure the qubits\n    for i in range(4):\n        qc.measure(i, i)\n    \n    return qc\n\n# Example usage\nif __name__ == \"__main__\":\n    qc = W_State_4()\n    print(qc.draw())",
+  "finish_reason": "stop",
+  "framework": "qiskit",
+  "generation_status": "ok",
+  "input_tokens": 177,
+  "latency_seconds": 24.5515,
+  "messages_sha256": "122e68768f5f8a58b4133089d50ab75498dcf1be3a32cff9b8385b528534eaf4",
+  "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 384,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "017f78c498089cbe496b78cca9894f3bd38fbf6a4765c2ab858cded128a4d8da",
+  "prompt_text": "from qiskit import QuantumCircuit\n\ndef W_State_4() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 4 qubits.\n    Prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-BBSVpa8bhg1RodUTMlZD6mjhXNB8dYPj",
+  "provider_snapshot": {
+    "license": "qwen-research",
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nfrom qiskit import QuantumCircuit, Aer, execute, assemble\nimport numpy as np\n\ndef W_State_4() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 4 qubits.\n    Prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n    # Create a quantum circuit with 4 qubits and 4 classical bits\n    qc = QuantumCircuit(4, 4)\n    \n    # Apply the W state preparation circuit\n    qc.h(0)\n    qc.cx(0, 1)\n    qc.cx(1, 2)\n    qc.cx(2, 3)\n    qc.cx(3, 1)\n    qc.cx(1, 0)\n    \n    # Apply the Hadamard gate to the first qubit to make it a superposition\n    qc.h(0)\n    \n    # Measure the qubits\n    for i in range(4):\n        qc.measure(i, i)\n    \n    return qc\n\n# Example usage\nif __name__ == \"__main__\":\n    qc = W_State_4()\n    print(qc.draw())\n```\n\nThis code defines a `W_State_4` function that prepares the positive four-qubit W state using Qiskit. The function uses unitary operations to construct the state and measures the qubits. The circuit is returned and can be printed or used in further quantum computations.",
+  "run_id": "local-multiframework-3b",
+  "sample_index": 1,
+  "seed": 2443,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "from qiskit import QuantumCircuit\n\ndef W_State_4() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 4 qubits.\n    Prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "seed": 2443,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "24",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

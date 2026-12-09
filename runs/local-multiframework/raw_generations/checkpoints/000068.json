@@ -1,0 +1,66 @@
+{
+  "benchmark_prompt_sha256": "d09fc0a8ae757af36a4397315214f40feba6d90f4359c3d5fd920a95b94472dc",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister\n\ndef W_State_4() ->QuantumCircuit: \n    \"\"\"\n        Implement a 4 qubits W state quantum circuit. Return the QuantumCircuit after measure all qubits. \n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:06:42+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "import pennylane as qml\n\ndef W_State_4() -> qml.tape.QuantumScript:\n    \"\"\"\n    Prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n    @qml.qnode(wires=list(range(4)))\n    def circuit():\n        for i in range(4):\n            qml.Hadamard(wires=[i])\n        qml.CNOT(wires=[1, 2])\n        qml.CNOT(wires=[2, 3])\n        return qml.probs(wires=list(range(4)))\n\n    return circuit",
+  "finish_reason": "stop",
+  "framework": "pennylane",
+  "generation_status": "ok",
+  "input_tokens": 181,
+  "latency_seconds": 3.9553,
+  "messages_sha256": "0f12b87f30808c87a7f5b4a227b18f9a37aa974c9c65f1f68971a9d89bedf127",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 210,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "4dfa0b3ed560310a6ec0a924b4944ae18922815d070d6289ce28b4a190c1ea89",
+  "prompt_text": "import pennylane as qml\n\ndef W_State_4() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 4 qubits.\n    Prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-CbofpF1vSWazSo329Pt5pXqJMEWP9RuY",
+  "provider_snapshot": {
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nimport pennylane as qml\n\ndef W_State_4() -> qml.tape.QuantumScript:\n    \"\"\"\n    Prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n    @qml.qnode(wires=list(range(4)))\n    def circuit():\n        for i in range(4):\n            qml.Hadamard(wires=[i])\n        qml.CNOT(wires=[1, 2])\n        qml.CNOT(wires=[2, 3])\n        return qml.probs(wires=list(range(4)))\n\n    return circuit\n```",
+  "run_id": "local-multiframework",
+  "sample_index": 2,
+  "seed": 2444,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "import pennylane as qml\n\ndef W_State_4() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 4 qubits.\n    Prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "seed": 2444,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "24",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

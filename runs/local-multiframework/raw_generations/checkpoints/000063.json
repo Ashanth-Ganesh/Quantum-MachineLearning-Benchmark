@@ -1,0 +1,66 @@
+{
+  "benchmark_prompt_sha256": "d09fc0a8ae757af36a4397315214f40feba6d90f4359c3d5fd920a95b94472dc",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister\n\ndef W_State_4() ->QuantumCircuit: \n    \"\"\"\n        Implement a 4 qubits W state quantum circuit. Return the QuantumCircuit after measure all qubits. \n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:06:38+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "from qiskit import QuantumCircuit, ClassicalRegister, cirq\n\n# Define a function to prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings\ndef W_State_4() -> QuantumCircuit:\n    # Create a new QuantumCircuit with 4 qubits\n    circuit = QuantumCircuit(4)\n    \n    # Define the Pauli matrices\n    Pauli_x = cirq.X\n    Pauli_z = cirq.Z\n    \n    # Define the qubits\n    q0 = circuit.qubits[0]\n    q1 = circuit.qubits[1]\n    q2 = circuit.qubits[2]\n    q3 = circuit.qubits[3]\n    \n    # Prepare the positive four-qubit W state\n    circuit.x(q0)\n    circuit.x(q1)\n    circuit.z(q0)\n    circuit.z(q1)\n    circuit.x(q2)\n    circuit.x(q3)\n    circuit.z(q2)\n    circuit.z(q3)\n    \n    # Measure the qubits\n    for i in range(4):\n        circuit.measure(q[i], c[i])\n    \n    return circuit\n\n# Example usage\nif __name__ == \"__main__\":\n    circuit = W_State_4()\n    print(circuit)",
+  "finish_reason": "stop",
+  "framework": "qiskit",
+  "generation_status": "ok",
+  "input_tokens": 177,
+  "latency_seconds": 5.8893,
+  "messages_sha256": "122e68768f5f8a58b4133089d50ab75498dcf1be3a32cff9b8385b528534eaf4",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 328,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "017f78c498089cbe496b78cca9894f3bd38fbf6a4765c2ab858cded128a4d8da",
+  "prompt_text": "from qiskit import QuantumCircuit\n\ndef W_State_4() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 4 qubits.\n    Prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-K7S7OBOdd2H9ekGl8431Gip9DmrPLEBc",
+  "provider_snapshot": {
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nfrom qiskit import QuantumCircuit, ClassicalRegister, cirq\n\n# Define a function to prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings\ndef W_State_4() -> QuantumCircuit:\n    # Create a new QuantumCircuit with 4 qubits\n    circuit = QuantumCircuit(4)\n    \n    # Define the Pauli matrices\n    Pauli_x = cirq.X\n    Pauli_z = cirq.Z\n    \n    # Define the qubits\n    q0 = circuit.qubits[0]\n    q1 = circuit.qubits[1]\n    q2 = circuit.qubits[2]\n    q3 = circuit.qubits[3]\n    \n    # Prepare the positive four-qubit W state\n    circuit.x(q0)\n    circuit.x(q1)\n    circuit.z(q0)\n    circuit.z(q1)\n    circuit.x(q2)\n    circuit.x(q3)\n    circuit.z(q2)\n    circuit.z(q3)\n    \n    # Measure the qubits\n    for i in range(4):\n        circuit.measure(q[i], c[i])\n    \n    return circuit\n\n# Example usage\nif __name__ == \"__main__\":\n    circuit = W_State_4()\n    print(circuit)\n```\n\nThis Python module defines a function `W_State_4()` that returns a native `QuantumCircuit` representing the positive four-qubit W state with equal amplitudes on all one-excitation strings. The circuit is prepared using Pauli matrices and measures the qubits at the end.",
+  "run_id": "local-multiframework",
+  "sample_index": 1,
+  "seed": 2443,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "from qiskit import QuantumCircuit\n\ndef W_State_4() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 4 qubits.\n    Prepare the positive four-qubit W state with equal amplitudes on all one-excitation strings. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "seed": 2443,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "24",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

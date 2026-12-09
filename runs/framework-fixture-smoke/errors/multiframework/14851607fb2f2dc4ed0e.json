@@ -1,0 +1,10 @@
+{
+  "diagnostic": "fixture error",
+  "identity": [
+    "handwritten fixture",
+    "pennylane",
+    "16",
+    3
+  ],
+  "task_id": "16"
+}

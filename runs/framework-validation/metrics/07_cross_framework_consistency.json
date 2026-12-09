@@ -1,0 +1,20 @@
+[
+  {
+    "all_frameworks_rate": null,
+    "all_frameworks_tasks": 0,
+    "any_framework_rate": null,
+    "any_framework_tasks": 0,
+    "cirq_pennylane_intersection": 0,
+    "cirq_pennylane_jaccard": null,
+    "cirq_pennylane_union": 0,
+    "model": "canonical references",
+    "n_tasks_expected": 9,
+    "n_tasks_paired": 0,
+    "qiskit_cirq_intersection": 0,
+    "qiskit_cirq_jaccard": null,
+    "qiskit_cirq_union": 0,
+    "qiskit_pennylane_intersection": 0,
+    "qiskit_pennylane_jaccard": null,
+    "qiskit_pennylane_union": 0
+  }
+]

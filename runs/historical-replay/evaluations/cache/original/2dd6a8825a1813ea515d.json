@@ -1,0 +1,51 @@
+{
+  "category": "quantum_algorithm",
+  "comparable": true,
+  "compile_status": "ok",
+  "container_elapsed_seconds": 8.6055,
+  "diagnostic_path": "errors/original/2dd6a8825a1813ea515d.json",
+  "elapsed_seconds": 6.7568,
+  "error_category": "unclassified",
+  "error_confidence": "unclassified",
+  "estimated_cost_usd": null,
+  "evaluator_version": "qbext-1.0.0+upstream-execution-562b6ee",
+  "exception_type": "AssertionError",
+  "framework": "qiskit",
+  "generation_status": "ok",
+  "latency_seconds": null,
+  "matched_semantic_pass": null,
+  "model": "gpt-4.1",
+  "original_functional_pass": false,
+  "process_fidelity": null,
+  "process_status": "max_exact_qubits",
+  "reference_version": "1feb9d632c8a5cbb0a0f7802f544163a897800cd40af7c1d4ef8fe49ef1fe9cd",
+  "run_id": "historical-replay",
+  "runtime_status": "test_failure",
+  "sample_index": 1,
+  "seed": 3243,
+  "shot_settings": [
+    {
+      "backend": "aer_simulator",
+      "calls": 2,
+      "explicit_seed": null,
+      "seed_kind": "derived",
+      "shots": 10000,
+      "test": "test_functional_equality"
+    },
+    {
+      "backend": "aer_simulator",
+      "calls": 1,
+      "explicit_seed": null,
+      "seed_kind": "derived",
+      "shots": 10000,
+      "test": "test_statical_assert"
+    }
+  ],
+  "shots": [
+    10000
+  ],
+  "source": "author_release",
+  "state_fidelity": null,
+  "state_status": "not_evaluated",
+  "task_id": "32"
+}

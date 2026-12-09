@@ -1,0 +1,10 @@
+{
+  "diagnostic": "name 'Aer' is not defined",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "qiskit",
+    "36",
+    4
+  ],
+  "task_id": "36"
+}

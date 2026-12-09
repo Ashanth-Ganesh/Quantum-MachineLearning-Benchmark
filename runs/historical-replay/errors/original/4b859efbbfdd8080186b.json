@@ -1,0 +1,10 @@
+{
+  "diagnostic": "Traceback (most recent call last):\n  File \"/opt/quanbench/Quanbench_eval/execution.py\", line 101, in unsafe_execute\n    exec(check_program, mod.__dict__)\n  File \"<string>\", line 51, in <module>\nAssertionError: [(<__quanbench_eval__.TestKLDivergence testMethod=test_functional_equality>, 'Traceback (most recent call last):\\n  File \"<string>\", line 42, in test_functional_equality\\nAssertionError: False is not true\\n')]\n",
+  "identity": [
+    "gpt-4.1",
+    "qiskit",
+    "28",
+    1
+  ],
+  "task_id": "28"
+}

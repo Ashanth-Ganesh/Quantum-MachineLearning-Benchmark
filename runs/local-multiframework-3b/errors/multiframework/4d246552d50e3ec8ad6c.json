@@ -1,0 +1,10 @@
+{
+  "diagnostic": "cannot import name 'QuantumScript' from 'pennylane' (/usr/local/lib/python3.10/site-packages/pennylane/__init__.py)",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "pennylane",
+    "19",
+    1
+  ],
+  "task_id": "19"
+}

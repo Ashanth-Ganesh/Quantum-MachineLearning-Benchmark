@@ -1,0 +1,51 @@
+{
+  "category": "quantum_state_preparation",
+  "comparable": true,
+  "compile_status": "ok",
+  "container_elapsed_seconds": 7.6037,
+  "elapsed_seconds": 4.4137,
+  "error_category": null,
+  "error_confidence": null,
+  "estimated_cost_usd": null,
+  "evaluator_version": "qbext-1.0.0+upstream-execution-562b6ee",
+  "exception_type": null,
+  "framework": "qiskit",
+  "generation_status": "ok",
+  "latency_seconds": null,
+  "matched_semantic_pass": null,
+  "model": "gpt-4.1",
+  "original_functional_pass": true,
+  "process_cases": 1,
+  "process_fidelity": 0.9999999999999996,
+  "process_status": "ok_unitary_core",
+  "reference_version": "2f7e3d7a8232d91bdccedafdc7440e8fb4c8e00e46a3b7d97019c7ce04ef911e",
+  "run_id": "upstream-replay",
+  "runtime_status": "passed",
+  "sample_index": 4,
+  "seed": 1746,
+  "shot_settings": [
+    {
+      "backend": "aer_simulator",
+      "calls": 4,
+      "explicit_seed": null,
+      "seed_kind": "derived",
+      "shots": 10000,
+      "test": "test_functional_equality"
+    },
+    {
+      "backend": "aer_simulator",
+      "calls": 2,
+      "explicit_seed": null,
+      "seed_kind": "derived",
+      "shots": 10000,
+      "test": "test_statical_assert"
+    }
+  ],
+  "shots": [
+    10000
+  ],
+  "source": "author_release",
+  "state_fidelity": null,
+  "state_status": "not_evaluated",
+  "task_id": "17"
+}

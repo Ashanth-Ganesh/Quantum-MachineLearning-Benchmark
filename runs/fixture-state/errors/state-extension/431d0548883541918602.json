@@ -1,0 +1,10 @@
+{
+  "identity": [
+    "handwritten fixture",
+    "qiskit",
+    "19",
+    3
+  ],
+  "state_detail": "ValueError: fixture error",
+  "task_id": "19"
+}

@@ -1,0 +1,20 @@
+extends: multiframework.yaml
+generation:
+  max_api_spend_usd: 0
+  max_output_tokens: 384
+  max_parallel_generations: 4
+  models:
+    - id: Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m
+      provider: local
+      endpoint: http://127.0.0.1:8087/v1/chat/completions
+      enabled: true
+      send_seed: true
+      snapshot:
+        repository: https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF
+        revision: f86cb2c1fa58255f8052cc32aeede1b7482d4361
+        sha256: cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046
+        quantization: Q4_K_M
+        runtime: llama.cpp b12927
+        runtime_commit: 76500211950d5337bc5750df4dd98e8584ed1384
+        windows_vulkan_zip_sha256: c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8
+        server_settings: {context_size: 8192, parallel_slots: 4, threads: 8, gpu_layers: 99, device: Vulkan0}

@@ -1,0 +1,66 @@
+{
+  "benchmark_prompt_sha256": "f531a0c7043aa2918648dfbc57981c4d2d7dd9558d55c178592fd2ce0f489d94",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit\nimport numpy as np\ndef Toffoli_gate_decompose() -> QuantumCircuit:\n    \"\"\"\n    Decompose Toffoli gate into a sequence of RZ, SX and CX gates, ignore the goble phase, return the quantum circuit without measure.\n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:09:27+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "import cirq\n\ndef Toffoli_gate_decompose() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Implement Toffoli with controls q0 and q1 and target q2 using only RZ, positive square-root-of-X and controlled-NOT gates. Global phase is arbitrary. Return the unmeasured operation.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Include no measurements. Use cirq.LineQubit indices.\n    \"\"\"\n    q0, q1, q2 = cirq.LineQubit.range(3)\n\n    # Decompose Toffoli gate using controlled-NOT, RZ, and positive square-root-of-X gates\n    decomposed_circuit = cirq.Circuit()\n\n    # Controlled-NOT (controlled by q0, target on q1)\n    decomposed_circuit.append(cirq.CNOT(control=q0, target=q1))\n\n    # RZ(pi/2) (angle is 180 degrees, which is pi radians)\n    decomposed_circuit.append(cirq.RZ(cirq.pi / 2)(control=q0))\n\n    # Controlled-NOT (control on q0, target on q1)\n    decomposed_circuit.append(cirq.CNOT(control=q0, target=q1))\n\n    # Positive square-root-of-X (angle is pi/4, which is sqrt(2)/2 radians)\n    decomposed_circuit.append(cirq.ZZ(cirq.Z(q2) ** 0.5, control=q1))\n\n    # Controlled-NOT (control on q0, target on q1)\n    decomposed_circuit.append(cirq.CNOT(control=q0",
+  "finish_reason": "length",
+  "framework": "cirq",
+  "generation_status": "ok",
+  "input_tokens": 174,
+  "latency_seconds": 12.3146,
+  "messages_sha256": "430adc4e6a206bce94b590074c5f9d04391a9a22567c82e4addee1291a796abd",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 384,
+  "parser_warning": "entry_missing_or_invalid_in_code_fence",
+  "prompt_sha256": "bc88529370a5913489cb7dff50845a16e7c5cfa2cd9f622148536f7105ea8094",
+  "prompt_text": "import cirq\n\ndef Toffoli_gate_decompose() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Implement Toffoli with controls q0 and q1 and target q2 using only RZ, positive square-root-of-X and controlled-NOT gates. Global phase is arbitrary. Return the unmeasured operation.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Include no measurements. Use cirq.LineQubit indices.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-rtCwuDPMx0ccYWBwmLnMrj2lPNca7UvH",
+  "provider_snapshot": {
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nimport cirq\n\ndef Toffoli_gate_decompose() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Implement Toffoli with controls q0 and q1 and target q2 using only RZ, positive square-root-of-X and controlled-NOT gates. Global phase is arbitrary. Return the unmeasured operation.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Include no measurements. Use cirq.LineQubit indices.\n    \"\"\"\n    q0, q1, q2 = cirq.LineQubit.range(3)\n\n    # Decompose Toffoli gate using controlled-NOT, RZ, and positive square-root-of-X gates\n    decomposed_circuit = cirq.Circuit()\n\n    # Controlled-NOT (controlled by q0, target on q1)\n    decomposed_circuit.append(cirq.CNOT(control=q0, target=q1))\n\n    # RZ(pi/2) (angle is 180 degrees, which is pi radians)\n    decomposed_circuit.append(cirq.RZ(cirq.pi / 2)(control=q0))\n\n    # Controlled-NOT (control on q0, target on q1)\n    decomposed_circuit.append(cirq.CNOT(control=q0, target=q1))\n\n    # Positive square-root-of-X (angle is pi/4, which is sqrt(2)/2 radians)\n    decomposed_circuit.append(cirq.ZZ(cirq.Z(q2) ** 0.5, control=q1))\n\n    # Controlled-NOT (control on q0, target on q1)\n    decomposed_circuit.append(cirq.CNOT(control=q0",
+  "run_id": "local-multiframework",
+  "sample_index": 4,
+  "seed": 4346,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "import cirq\n\ndef Toffoli_gate_decompose() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Implement Toffoli with controls q0 and q1 and target q2 using only RZ, positive square-root-of-X and controlled-NOT gates. Global phase is arbitrary. Return the unmeasured operation.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Include no measurements. Use cirq.LineQubit indices.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "seed": 4346,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "43",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

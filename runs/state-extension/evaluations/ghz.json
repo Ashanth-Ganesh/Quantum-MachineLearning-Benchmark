@@ -1,0 +1,9 @@
+{
+  "bell_measurement_similarity": 1.0,
+  "bell_opposite_phase_state_fidelity": 0.0,
+  "container_elapsed_seconds": 2.3336,
+  "kind": "controlled_demonstration",
+  "process_fidelity": 0.062499999999999986,
+  "qubits": 4,
+  "state_fidelity": 0.9999999999999996
+}

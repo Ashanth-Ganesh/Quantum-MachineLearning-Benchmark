@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# QuanBench local artifacts and Office lock files
+.tooling/
+upstream/
+~$*

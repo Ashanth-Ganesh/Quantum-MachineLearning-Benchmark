@@ -1,0 +1,67 @@
+{
+  "benchmark_prompt_sha256": "531ea5dbbadcf3b635ecc5d2e6ccb3fb6def43a2947b07f12c3081837f77a00b",
+  "benchmark_prompt_text": "from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit\ndef generate_quantum_state_qubit5() ->QuantumCircuit: \n\n        \"\"\"\n                implementation a quantum circuit to create the state ψ = √(1/2)(|00110⟩ + |00101⟩) using qiskit, return the QuantumCircuit after measure all qubits.\n        \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:20:57+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "import pennylane as qml\n\ndef generate_quantum_state_qubit5() -> qml.tape.QuantumScript:\n    n = 5\n    qubits = list(range(n))\n    \n    # Start with all zeros\n    for i in qubits:\n        qml.Hadamard(i)\n    \n    # Apply the state preparation\n    qml.CNOT(wires=[0, 1])\n    qml.CNOT(wires=[2, 3])\n    qml.CNOT(wires=[0, 2])\n    \n    # Measure the state\n    qml.probs(wires=qubits)\n    \n    return qml.tape.QuantumScript([qml.Hadamard(i) for i in qubits] + [\n        qml.CNOT(wires=[0, 1]),\n        qml.CNOT(wires=[2, 3]),\n        qml.CNOT(wires=[0, 2])\n    ], [qml.probs(wires=qubits)])\n\n# Example usage\nif __name__ == \"__main__\":\n    circuit = generate_quantum_state_qubit5()\n    print(circuit)",
+  "finish_reason": "stop",
+  "framework": "pennylane",
+  "generation_status": "ok",
+  "input_tokens": 194,
+  "latency_seconds": 21.9984,
+  "messages_sha256": "fea83ce51c77c7a52d697f1766397e3094f2d148bb83913ed9a31904975f3aca",
+  "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 350,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "fc4b0370b0eabc1d1345c2afd28d9da1481e725f5f5b2adb5bfde5548e948d04",
+  "prompt_text": "import pennylane as qml\n\ndef generate_quantum_state_qubit5() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 5 qubits.\n    Prepare (|00110⟩ + |00101⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-XEwVwFMxSPTSqz0RDgsn9XK1c1NgHl0F",
+  "provider_snapshot": {
+    "license": "qwen-research",
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nimport pennylane as qml\n\ndef generate_quantum_state_qubit5() -> qml.tape.QuantumScript:\n    n = 5\n    qubits = list(range(n))\n    \n    # Start with all zeros\n    for i in qubits:\n        qml.Hadamard(i)\n    \n    # Apply the state preparation\n    qml.CNOT(wires=[0, 1])\n    qml.CNOT(wires=[2, 3])\n    qml.CNOT(wires=[0, 2])\n    \n    # Measure the state\n    qml.probs(wires=qubits)\n    \n    return qml.tape.QuantumScript([qml.Hadamard(i) for i in qubits] + [\n        qml.CNOT(wires=[0, 1]),\n        qml.CNOT(wires=[2, 3]),\n        qml.CNOT(wires=[0, 2])\n    ], [qml.probs(wires=qubits)])\n\n# Example usage\nif __name__ == \"__main__\":\n    circuit = generate_quantum_state_qubit5()\n    print(circuit)\n```\n\nThis code defines a function `generate_quantum_state_qubit5` that prepares the quantum state \\(\\frac{|00110⟩ + |00101⟩}{\\sqrt{2}}\\) on 5 qubits using PennyLane. The circuit starts with all qubits in the \\(|0⟩\\) state and then applies a series of CNOT gates to construct the desired state. Finally, it measures the state using a probability measurement. The function returns a `qml.tape.QuantumScript` object containing the circuit.",
+  "run_id": "local-multiframework-3b",
+  "sample_index": 2,
+  "seed": 1944,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "import pennylane as qml\n\ndef generate_quantum_state_qubit5() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 5 qubits.\n    Prepare (|00110⟩ + |00101⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "seed": 1944,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "19",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

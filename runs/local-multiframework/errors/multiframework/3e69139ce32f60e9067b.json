@@ -1,0 +1,10 @@
+{
+  "diagnostic": "\"Bit 'Clbit(ClassicalRegister(5, 'c'), 0)' is not in the circuit.\"",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "qiskit",
+    "19",
+    1
+  ],
+  "task_id": "19"
+}

@@ -1,0 +1,10 @@
+{
+  "diagnostic": "unsupported operand type(s) for &: 'SingleQubitPauliStringGateOperation' and 'SingleQubitPauliStringGateOperation'",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "cirq",
+    "17",
+    4
+  ],
+  "task_id": "17"
+}

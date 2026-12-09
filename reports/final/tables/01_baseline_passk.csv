@@ -1,0 +1,2 @@
+model,framework,pass_at_1,pass_at_5,n_tasks_expected,n_tasks_attempted,n_tasks_complete,n_samples_attempted,n_samples_scored,n_samples_excluded,n_samples_planned,n_tasks_solved_within_five,n_tasks_at_1,pass_at_1_ci_low,pass_at_1_ci_high,n_tasks_at_5,pass_at_5_ci_low,pass_at_5_ci_high
+gpt-4.1,qiskit,0.38636363636363635,0.4772727272727273,44,44,44,220,220,0,220,21,44,0.2590909090909091,0.5227272727272727,44,0.34034090909090925,0.6363636363636364

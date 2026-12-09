@@ -1,0 +1,156 @@
+[
+  {
+    "framework": "cirq",
+    "mean": 0.09375000000000004,
+    "median": 0.06250000000000003,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 41,
+    "n_samples": 45,
+    "n_valid": 4,
+    "original_pass_group": "all",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.04687500000000002,
+    "q75": 0.10937500000000006,
+    "status_counts": {
+      "extraction_failure": 8,
+      "not_evaluated": 27,
+      "ok": 4,
+      "state_only_task": 6
+    }
+  },
+  {
+    "framework": "cirq",
+    "mean": null,
+    "median": null,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 0,
+    "n_samples": 0,
+    "n_valid": 0,
+    "original_pass_group": "pass",
+    "pass_metric": "matched_semantic_pass",
+    "q25": null,
+    "q75": null,
+    "status_counts": {}
+  },
+  {
+    "framework": "cirq",
+    "mean": 0.09375000000000004,
+    "median": 0.06250000000000003,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 41,
+    "n_samples": 45,
+    "n_valid": 4,
+    "original_pass_group": "fail",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.04687500000000002,
+    "q75": 0.10937500000000006,
+    "status_counts": {
+      "extraction_failure": 8,
+      "not_evaluated": 27,
+      "ok": 4,
+      "state_only_task": 6
+    }
+  },
+  {
+    "framework": "pennylane",
+    "mean": null,
+    "median": null,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 45,
+    "n_samples": 45,
+    "n_valid": 0,
+    "original_pass_group": "all",
+    "pass_metric": "matched_semantic_pass",
+    "q25": null,
+    "q75": null,
+    "status_counts": {
+      "expected_pennylane_quantumscript": 2,
+      "extraction_failure": 11,
+      "not_evaluated": 32
+    }
+  },
+  {
+    "framework": "pennylane",
+    "mean": null,
+    "median": null,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 0,
+    "n_samples": 0,
+    "n_valid": 0,
+    "original_pass_group": "pass",
+    "pass_metric": "matched_semantic_pass",
+    "q25": null,
+    "q75": null,
+    "status_counts": {}
+  },
+  {
+    "framework": "pennylane",
+    "mean": null,
+    "median": null,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 45,
+    "n_samples": 45,
+    "n_valid": 0,
+    "original_pass_group": "fail",
+    "pass_metric": "matched_semantic_pass",
+    "q25": null,
+    "q75": null,
+    "status_counts": {
+      "expected_pennylane_quantumscript": 2,
+      "extraction_failure": 11,
+      "not_evaluated": 32
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.09374999999999997,
+    "median": 0.09374999999999997,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 43,
+    "n_samples": 45,
+    "n_valid": 2,
+    "original_pass_group": "all",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.07812499999999997,
+    "q75": 0.10937499999999997,
+    "status_counts": {
+      "extraction_failure": 11,
+      "not_evaluated": 30,
+      "ok": 2,
+      "state_only_task": 2
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": null,
+    "median": null,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 0,
+    "n_samples": 0,
+    "n_valid": 0,
+    "original_pass_group": "pass",
+    "pass_metric": "matched_semantic_pass",
+    "q25": null,
+    "q75": null,
+    "status_counts": {}
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.09374999999999997,
+    "median": 0.09374999999999997,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 43,
+    "n_samples": 45,
+    "n_valid": 2,
+    "original_pass_group": "fail",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.07812499999999997,
+    "q75": 0.10937499999999997,
+    "status_counts": {
+      "extraction_failure": 11,
+      "not_evaluated": 30,
+      "ok": 2,
+      "state_only_task": 2
+    }
+  }
+]

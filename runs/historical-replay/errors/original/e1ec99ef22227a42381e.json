@@ -1,0 +1,10 @@
+{
+  "diagnostic": "Traceback (most recent call last):\n  File \"/opt/quanbench/Quanbench_eval/execution.py\", line 101, in unsafe_execute\n    exec(check_program, mod.__dict__)\n  File \"<string>\", line 135, in <module>\nAssertionError: [(<__quanbench_eval__.TestKLDivergence testMethod=test_functional_equality>, 'Traceback (most recent call last):\\n  File \"<string>\", line 121, in test_functional_equality\\nAssertionError: False is not true\\n'), (<__quanbench_eval__.TestKLDivergence testMethod=test_statical_assert>, 'Traceback (most recent call last):\\n  File \"<string>\", line 127, in test_statical_assert\\nAssertionError: Lists differ: [\\'101\\', \\'001\\'] != [\\'010\\', \\'110\\']\\n\\nFirst differing element 0:\\n\\'101\\'\\n\\'010\\'\\n\\n- [\\'101\\', \\'001\\']\\n?     -     --\\n\\n+ [\\'010\\', \\'110\\']\\n?   +      ++\\n\\n')]\n",
+  "identity": [
+    "gpt-4.1",
+    "qiskit",
+    "03",
+    2
+  ],
+  "task_id": "03"
+}

@@ -1,0 +1,10 @@
+{
+  "diagnostic": "module 'cirq' has no attribute 'unitary_to_matrix'",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "cirq",
+    "42",
+    4
+  ],
+  "task_id": "42"
+}

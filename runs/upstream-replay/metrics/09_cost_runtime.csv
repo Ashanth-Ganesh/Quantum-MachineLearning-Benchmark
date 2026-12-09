@@ -1,0 +1,2 @@
+model,framework,n_samples,n_completed,evaluation_seconds_sum,n_tasks,n_timeouts,n_invalid,n_excluded_noncomparable,n_skipped,status_counts,agent_api_estimated_cost_usd,n_samples_with_provider_cost,generation_latency_seconds_sum,container_seconds_sum
+gpt-4.1,qiskit,220,184,1302.325,44,0,36,0,0,"{""passed"": 85, ""runtime_error"": 36, ""test_failure"": 99}",0.0,0,,1940.443

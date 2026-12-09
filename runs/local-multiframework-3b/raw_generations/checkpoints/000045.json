@@ -1,0 +1,67 @@
+{
+  "benchmark_prompt_sha256": "531ea5dbbadcf3b635ecc5d2e6ccb3fb6def43a2947b07f12c3081837f77a00b",
+  "benchmark_prompt_text": "from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit\ndef generate_quantum_state_qubit5() ->QuantumCircuit: \n\n        \"\"\"\n                implementation a quantum circuit to create the state ψ = √(1/2)(|00110⟩ + |00101⟩) using qiskit, return the QuantumCircuit after measure all qubits.\n        \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:20:14+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "from qiskit import QuantumCircuit, Aer, execute\nfrom qiskit.visualization import plot_histogram\nimport math\n\ndef generate_quantum_state_qubit5() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 5 qubits.\n    Prepare (|00110⟩ + |00101⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 5\n    qc = QuantumCircuit(n, n)\n\n    # Prepare the superposition state\n    qc.h(1)  # Hadamard gate on q1\n    qc.cx(1, 2)  # CNOT gate on q1 and q2\n    qc.cx(2, 3)  # CNOT gate on q2 and q3\n    qc.cx(3, 4)  # CNOT gate on q3 and q4\n\n    # Allocate classical bits and measure\n    for i in range(n):\n        qc.measure(i, i)\n\n    return qc\n\n# Example usage\nqc = generate_quantum_state_qubit5()\nprint(qc.draw())\n\n# Simulate the circuit\nsimulator = Aer.get_backend('qasm_simulator')\njob = execute(qc, simulator, shots=1024)\nresult = job.result()\ncounts = result.get_counts(qc)\nprint(\"\\nCounts:\", counts)",
+  "finish_reason": "stop",
+  "framework": "qiskit",
+  "generation_status": "ok",
+  "input_tokens": 190,
+  "latency_seconds": 23.9748,
+  "messages_sha256": "3dd7e99ff64380490934879e2381611f19d39f9f2e57d3dc3239f250199ccd1d",
+  "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 375,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "f1ab5c2a962cfa1429b6328c91ab44109faa3288230b50a191e732f48b14d466",
+  "prompt_text": "from qiskit import QuantumCircuit\n\ndef generate_quantum_state_qubit5() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 5 qubits.\n    Prepare (|00110⟩ + |00101⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-yzh1q3caxVWvrubYTB89RxLVSMHYECjs",
+  "provider_snapshot": {
+    "license": "qwen-research",
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nfrom qiskit import QuantumCircuit, Aer, execute\nfrom qiskit.visualization import plot_histogram\nimport math\n\ndef generate_quantum_state_qubit5() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 5 qubits.\n    Prepare (|00110⟩ + |00101⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 5\n    qc = QuantumCircuit(n, n)\n\n    # Prepare the superposition state\n    qc.h(1)  # Hadamard gate on q1\n    qc.cx(1, 2)  # CNOT gate on q1 and q2\n    qc.cx(2, 3)  # CNOT gate on q2 and q3\n    qc.cx(3, 4)  # CNOT gate on q3 and q4\n\n    # Allocate classical bits and measure\n    for i in range(n):\n        qc.measure(i, i)\n\n    return qc\n\n# Example usage\nqc = generate_quantum_state_qubit5()\nprint(qc.draw())\n\n# Simulate the circuit\nsimulator = Aer.get_backend('qasm_simulator')\njob = execute(qc, simulator, shots=1024)\nresult = job.result()\ncounts = result.get_counts(qc)\nprint(\"\\nCounts:\", counts)\n```",
+  "run_id": "local-multiframework-3b",
+  "sample_index": 0,
+  "seed": 1942,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "from qiskit import QuantumCircuit\n\ndef generate_quantum_state_qubit5() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 5 qubits.\n    Prepare (|00110⟩ + |00101⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "seed": 1942,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "19",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

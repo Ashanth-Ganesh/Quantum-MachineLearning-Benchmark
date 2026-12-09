@@ -1,0 +1,10 @@
+{
+  "diagnostic": "Traceback (most recent call last):\n  File \"<string>\", line 56, in test_statical_assert\nAttributeError: 'NoneType' object has no attribute 'issubset'\n",
+  "identity": [
+    "canonical",
+    "qiskit",
+    "09",
+    0
+  ],
+  "task_id": "09"
+}

@@ -1,0 +1,18 @@
+dataset_variant: current_corrected
+seed: 42
+temperature: 0.8
+samples_per_task: 5
+workers: 4
+timeout_seconds: 180
+max_exact_qubits: 8
+state_threshold: 0.99
+frameworks: [qiskit]
+images:
+  qiskit: qbext-qiskit:1
+  ml: qbext-ml:1
+  cirq: qbext-frameworks:1
+  pennylane: qbext-frameworks:1
+generation:
+  max_api_spend_usd: 10
+  max_output_tokens: 2048
+  models: []

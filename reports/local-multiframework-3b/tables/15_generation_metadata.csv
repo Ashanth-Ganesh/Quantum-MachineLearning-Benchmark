@@ -1,0 +1,4 @@
+model,framework,n_attempted,n_responses,n_output_limit,n_errors,n_with_usage,input_tokens_sum,output_tokens_sum,source,provider_models
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,cirq,45,45,14,0,45,8250,14861,"[""local_llm""]","[""Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m""]"
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,pennylane,45,45,14,0,45,8445,14875,"[""local_llm""]","[""Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m""]"
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,qiskit,45,45,27,0,45,8205,15899,"[""local_llm""]","[""Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m""]"

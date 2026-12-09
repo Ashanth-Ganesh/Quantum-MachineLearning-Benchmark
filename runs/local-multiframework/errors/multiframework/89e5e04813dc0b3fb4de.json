@@ -1,0 +1,10 @@
+{
+  "diagnostic": "Circuit.append() takes from 2 to 3 positional arguments but 4 were given",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "cirq",
+    "16",
+    0
+  ],
+  "task_id": "16"
+}

@@ -1,0 +1,10 @@
+{
+  "diagnostic": "Traceback (most recent call last):\n  File \"/opt/quanbench/Quanbench_eval/execution.py\", line 101, in unsafe_execute\n    exec(check_program, mod.__dict__)\n  File \"<string>\", line 73, in <module>\nAssertionError: [(<__quanbench_eval__.TestKLDivergence testMethod=test_functional_equality>, 'Traceback (most recent call last):\\n  File \"<string>\", line 56, in setUp\\n  File \"/opt/quanbench/Quanbench_eval/test_matrix.py\", line 22, in run_circuit\\n    compiled = transpile(circuit, simulator)\\n  File \"/usr/local/lib/python3.10/site-packages/qiskit/compiler/transpiler.py\", line 332, in transpile\\n    output_name = _parse_output_name(output_name, circuits)\\n  File \"/usr/local/lib/python3.10/site-packages/qiskit/compiler/transpiler.py\", line 596, in _parse_output_name\\n    return [circuit.name for circuit in circuits]\\n  File \"/usr/local/lib/python3.10/site-packages/qiskit/compiler/transpiler.py\", line 596, in <listcomp>\\n    return [circuit.name for circuit in circuits]\\nAttributeError: \\'dict\\' object has no attribute \\'name\\'\\n'), (<__quanbench_eval__.TestKLDivergence testMethod=test_statical_assert>, 'Traceback (most recent call last):\\n  File \"<string>\", line 56, in setUp\\n  File \"/opt/quanbench/Quanbench_eval/test_matrix.py\", line 22, in run_circuit\\n    compiled = transpile(circuit, simulator)\\n  File \"/usr/local/lib/python3.10/site-packages/qiskit/compiler/transpiler.py\", line 332, in transpile\\n    output_name = _parse_output_name(output_name, circuits)\\n  File \"/usr/local/lib/python3.10/site-packages/qiskit/compiler/transpiler.py\", line 596, in _parse_output_name\\n    return [circuit.name for circuit in circuits]\\n  File \"/usr/local/lib/python3.10/site-packages/qiskit/compiler/transpiler.py\", line 596, in <listcomp>\\n    return [circuit.name for circuit in circuits]\\nAttributeError: \\'dict\\' object has no attribute \\'name\\'\\n')]\n",
+  "identity": [
+    "canonical",
+    "qiskit",
+    "03",
+    0
+  ],
+  "task_id": "03"
+}

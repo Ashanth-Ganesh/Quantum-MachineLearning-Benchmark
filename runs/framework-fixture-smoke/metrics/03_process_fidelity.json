@@ -1,0 +1,167 @@
+[
+  {
+    "framework": "cirq",
+    "mean": 0.6976844520314865,
+    "median": 0.5625,
+    "model": "handwritten fixture",
+    "n_excluded": 36,
+    "n_samples": 45,
+    "n_valid": 9,
+    "original_pass_group": "all",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.5625,
+    "q75": 1.0,
+    "status_counts": {
+      "extraction_failure": 3,
+      "not_evaluated": 15,
+      "ok": 9,
+      "state_only_task": 18
+    }
+  },
+  {
+    "framework": "cirq",
+    "mean": 1.0,
+    "median": 1.0,
+    "model": "handwritten fixture",
+    "n_excluded": 10,
+    "n_samples": 14,
+    "n_valid": 4,
+    "original_pass_group": "pass",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 1.0,
+    "q75": 1.0,
+    "status_counts": {
+      "ok": 4,
+      "state_only_task": 10
+    }
+  },
+  {
+    "framework": "cirq",
+    "mean": 0.4558320136566758,
+    "median": 0.5625,
+    "model": "handwritten fixture",
+    "n_excluded": 26,
+    "n_samples": 31,
+    "n_valid": 5,
+    "original_pass_group": "fail",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.3416600682833793,
+    "q75": 0.5625,
+    "status_counts": {
+      "extraction_failure": 3,
+      "not_evaluated": 15,
+      "ok": 5,
+      "state_only_task": 8
+    }
+  },
+  {
+    "framework": "pennylane",
+    "mean": 0.628240007587042,
+    "median": 0.5625,
+    "model": "handwritten fixture",
+    "n_excluded": 36,
+    "n_samples": 45,
+    "n_valid": 9,
+    "original_pass_group": "all",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.25,
+    "q75": 0.9999999999999993,
+    "status_counts": {
+      "extraction_failure": 3,
+      "not_evaluated": 15,
+      "ok": 9,
+      "state_only_task": 18
+    }
+  },
+  {
+    "framework": "pennylane",
+    "mean": 0.9999999999999996,
+    "median": 0.9999999999999997,
+    "model": "handwritten fixture",
+    "n_excluded": 10,
+    "n_samples": 14,
+    "n_valid": 4,
+    "original_pass_group": "pass",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.9999999999999993,
+    "q75": 1.0,
+    "status_counts": {
+      "ok": 4,
+      "state_only_task": 10
+    }
+  },
+  {
+    "framework": "pennylane",
+    "mean": 0.33083201365667586,
+    "median": 0.25,
+    "model": "handwritten fixture",
+    "n_excluded": 26,
+    "n_samples": 31,
+    "n_valid": 5,
+    "original_pass_group": "fail",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.25,
+    "q75": 0.3416600682833793,
+    "status_counts": {
+      "extraction_failure": 3,
+      "not_evaluated": 15,
+      "ok": 5,
+      "state_only_task": 8
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.6486089116500151,
+    "median": 0.5625,
+    "model": "handwritten fixture",
+    "n_excluded": 36,
+    "n_samples": 45,
+    "n_valid": 9,
+    "original_pass_group": "all",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.3416600682833793,
+    "q75": 0.9999999999999996,
+    "status_counts": {
+      "extraction_failure": 3,
+      "not_evaluated": 15,
+      "ok": 9,
+      "state_only_task": 18
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.9999999999999996,
+    "median": 0.9999999999999996,
+    "model": "handwritten fixture",
+    "n_excluded": 10,
+    "n_samples": 14,
+    "n_valid": 4,
+    "original_pass_group": "pass",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.9999999999999996,
+    "q75": 0.9999999999999996,
+    "status_counts": {
+      "ok": 4,
+      "state_only_task": 10
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.3674960409700275,
+    "median": 0.3416600682833793,
+    "model": "handwritten fixture",
+    "n_excluded": 26,
+    "n_samples": 31,
+    "n_valid": 5,
+    "original_pass_group": "fail",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.3416600682833793,
+    "q75": 0.3416600682833793,
+    "status_counts": {
+      "extraction_failure": 3,
+      "not_evaluated": 15,
+      "ok": 5,
+      "state_only_task": 8
+    }
+  }
+]

@@ -1,0 +1,9 @@
+**
+!docker/
+!docker/**
+!qbext/
+!qbext/*.py
+!upstream/
+!upstream/Quanbench/
+!upstream/Quanbench/Quanbench_eval/
+!upstream/Quanbench/Quanbench_eval/*.py

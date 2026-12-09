@@ -1,0 +1,2 @@
+model,n_tasks_paired,all_frameworks_rate,any_framework_rate,n_tasks_expected,all_frameworks_tasks,any_framework_tasks,qiskit_cirq_intersection,qiskit_cirq_union,qiskit_cirq_jaccard,qiskit_pennylane_intersection,qiskit_pennylane_union,qiskit_pennylane_jaccard,cirq_pennylane_intersection,cirq_pennylane_union,cirq_pennylane_jaccard
+handwritten fixture,9,0.3333333333333333,1.0,9,3,9,5,9,0.5555555555555556,5,9,0.5555555555555556,5,9,0.5555555555555556

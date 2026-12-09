@@ -1,0 +1,4 @@
+model,framework,n_samples,n_completed,evaluation_seconds_sum,n_tasks,n_timeouts,n_invalid,n_excluded_noncomparable,n_skipped,status_counts,agent_api_estimated_cost_usd,n_samples_with_provider_cost,generation_latency_seconds_sum,container_seconds_sum
+handwritten fixture,cirq,45,27,150.778,9,0,18,0,0,"{""passed"": 14, ""runtime_error"": 9, ""syntax_error"": 9, ""test_failure"": 13}",0.0,0,,251.825
+handwritten fixture,pennylane,45,27,174.664,9,0,18,0,0,"{""passed"": 14, ""runtime_error"": 9, ""syntax_error"": 9, ""test_failure"": 13}",0.0,0,,277.971
+handwritten fixture,qiskit,45,27,56.952,9,0,18,0,0,"{""passed"": 14, ""runtime_error"": 9, ""syntax_error"": 9, ""test_failure"": 13}",0.0,0,,136.72

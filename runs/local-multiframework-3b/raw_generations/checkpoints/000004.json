@@ -1,0 +1,67 @@
+{
+  "benchmark_prompt_sha256": "4d40b07cfe477b29130743cb8cb02c92a2b58fd2cad06c6b2eb68880c7ca6fa7",
+  "benchmark_prompt_text": "from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit\ndef generate_quantum_state_qubit3() ->QuantumCircuit: \n\n        \"\"\"\n                Implementation a quantum circuit to create the state ψ = √(1/2)(|011⟩ − |100⟩) using qiskit, return the QuantumCircuit after measuring.\n        \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:16:27+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "import cirq\n\ndef generate_quantum_state_qubit3() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare (|110⟩ − |001⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n    q0, q1, q2 = cirq.LineQubit.range(3)\n    \n    # Create a Hadamard gate\n    hadamard = cirq.H(q0)\n    \n    # Apply Hadamard to q0 and q2\n    circuit = cirq.Circuit(hadamard, hadamard.on(q2))\n    \n    # Apply CNOT gates to create the superposition\n    circuit.append(cirq.CNOT(q0, q1))\n    circuit.append(cirq.CNOT(q2, q1))\n    \n    # Apply a phase gate to the q2 qubit\n    circuit.append(cirq.Z(q2))\n    \n    # Measure all qubits\n    circuit.append(cirq.measure(q0, q1, q2))\n    \n    return circuit",
+  "finish_reason": "length",
+  "framework": "cirq",
+  "generation_status": "ok",
+  "input_tokens": 186,
+  "latency_seconds": 24.9815,
+  "messages_sha256": "3b20aceca26e6cdf826903e9f00b3a20392523c54cd730a05b7849dee837f31a",
+  "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 384,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "64e5a06f273488fe0a9070e252172a18a9bfc3545f543a6d43a776cbbccbe488",
+  "prompt_text": "import cirq\n\ndef generate_quantum_state_qubit3() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare (|110⟩ − |001⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-90Y92duv2cKT5JCJ5PHgGMsB14PmGaHD",
+  "provider_snapshot": {
+    "license": "qwen-research",
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nimport cirq\n\ndef generate_quantum_state_qubit3() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare (|110⟩ − |001⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n    q0, q1, q2 = cirq.LineQubit.range(3)\n    \n    # Create a Hadamard gate\n    hadamard = cirq.H(q0)\n    \n    # Apply Hadamard to q0 and q2\n    circuit = cirq.Circuit(hadamard, hadamard.on(q2))\n    \n    # Apply CNOT gates to create the superposition\n    circuit.append(cirq.CNOT(q0, q1))\n    circuit.append(cirq.CNOT(q2, q1))\n    \n    # Apply a phase gate to the q2 qubit\n    circuit.append(cirq.Z(q2))\n    \n    # Measure all qubits\n    circuit.append(cirq.measure(q0, q1, q2))\n    \n    return circuit\n```\n\nThis code defines a function `generate_quantum_state_qubit3` that uses Cirq to prepare the specified quantum state on three qubits. The state is `(|110⟩ − |001⟩)/√2`, and the circuit includes a Hadamard gate to create a superposition, CNOT gates to ent",
+  "run_id": "local-multiframework-3b",
+  "sample_index": 1,
+  "seed": 243,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "import cirq\n\ndef generate_quantum_state_qubit3() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare (|110⟩ − |001⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "seed": 243,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "02",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

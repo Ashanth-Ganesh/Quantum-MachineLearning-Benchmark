@@ -1,0 +1,10 @@
+{
+  "diagnostic": "No module named 'qiskit.quantum_gate'",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "qiskit",
+    "27",
+    4
+  ],
+  "task_id": "27"
+}

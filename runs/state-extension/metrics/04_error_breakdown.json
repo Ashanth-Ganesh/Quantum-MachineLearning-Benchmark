@@ -1,0 +1,11 @@
+[
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "unclassified",
+    "count": 14,
+    "error_category": "unclassified",
+    "framework": "qiskit",
+    "model": "gpt-4.1",
+    "n_samples": 30
+  }
+]

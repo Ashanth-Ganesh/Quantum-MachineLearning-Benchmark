@@ -1,0 +1,24 @@
+[
+  {
+    "agent_api_estimated_cost_usd": 0.0,
+    "container_seconds_sum": 79.173,
+    "evaluation_seconds_sum": 39.502,
+    "framework": "qiskit",
+    "generation_latency_seconds_sum": null,
+    "model": "handwritten fixture",
+    "n_completed": 17,
+    "n_excluded_noncomparable": 0,
+    "n_invalid": 13,
+    "n_samples": 30,
+    "n_samples_with_provider_cost": 0,
+    "n_skipped": 0,
+    "n_tasks": 6,
+    "n_timeouts": 0,
+    "status_counts": {
+      "passed": 12,
+      "runtime_error": 7,
+      "syntax_error": 6,
+      "test_failure": 5
+    }
+  }
+]

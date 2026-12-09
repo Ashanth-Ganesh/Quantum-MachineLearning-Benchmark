@@ -1,0 +1,67 @@
+{
+  "benchmark_prompt_sha256": "fcecbd8f30b6098e509b8b9e9fc84dd751cc4b4e3f924fc5ee625bdf3a9a40a9",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister\n\ndef Bell_State() ->QuantumCircuit: \n    \"\"\"\n        Implement a quantum circuit with Bell State, return the QuantumCircuit after measure all qubits.\n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:17:45+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "import pennylane as qml\n\ndef Bell_State() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Prepare the Bell state (|00⟩ + |11⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 2\n    with qml.tape.QuantumScript() as tape:\n        qml.Hadamard(wires=0)\n        qml.CNOT(wires=[0, 1])\n        qml.probs(wires=list(range(n)))\n\n    return tape",
+  "finish_reason": "stop",
+  "framework": "pennylane",
+  "generation_status": "ok",
+  "input_tokens": 177,
+  "latency_seconds": 18.1873,
+  "messages_sha256": "a19e0e9311ebc5e545aa4c9560a79e04dc831973921696907c46434da0b52848",
+  "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 276,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "7efff2b335a59837553297dc9237eb22a7a64550ab48ee9daf3f2dffdc3c6bc8",
+  "prompt_text": "import pennylane as qml\n\ndef Bell_State() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Prepare the Bell state (|00⟩ + |11⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-nDDwm1Wkoz8zJ5gKaocl10Dse7Jsk9sC",
+  "provider_snapshot": {
+    "license": "qwen-research",
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nimport pennylane as qml\n\ndef Bell_State() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Prepare the Bell state (|00⟩ + |11⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 2\n    with qml.tape.QuantumScript() as tape:\n        qml.Hadamard(wires=0)\n        qml.CNOT(wires=[0, 1])\n        qml.probs(wires=list(range(n)))\n\n    return tape\n```\n\nThis function prepares a Bell state using PennyLane, which is a quantum computing framework. The Bell state is a maximally entangled state of two qubits, and the function uses a Hadamard gate to create superposition and a CNOT gate to entangle the qubits. The final measurement returns the probability amplitudes of the Bell state.",
+  "run_id": "local-multiframework-3b",
+  "sample_index": 0,
+  "seed": 1642,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "import pennylane as qml\n\ndef Bell_State() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Prepare the Bell state (|00⟩ + |11⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "seed": 1642,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "16",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

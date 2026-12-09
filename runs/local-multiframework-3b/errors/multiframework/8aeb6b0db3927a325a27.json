@@ -1,0 +1,10 @@
+{
+  "diagnostic": "Disallowed native gates: {'cx': 1}",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "qiskit",
+    "27",
+    2
+  ],
+  "task_id": "27"
+}

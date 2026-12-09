@@ -1,0 +1,66 @@
+{
+  "benchmark_prompt_sha256": "d9dd29d7c232abb80232bbdeceb5b1f69b1921917537bc7d382492764b9df217",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit\nimport numpy as np\ndef U_gate_decompose(theta, phi, lam) -> QuantumCircuit:\n    \"\"\"\n    Decompose U gate into a sequence of RZ and SX gates, ignore the goble phase, return the quantum circuit without measure.\n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:08:25+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "from qiskit import QuantumCircuit\nfrom qiskit.quantum gates import RZ, X\n\ndef U_gate_decompose(theta, phi, lam) -> QuantumCircuit:\n    \"\"\"\n    Implement U(theta, phi, lam), with θ the polar rotation and φ and λ the phase angles in radians. Its matrix is [[cos(θ/2), -exp(iλ) sin(θ/2)], [exp(iφ) sin(θ/2), exp(i(φ+λ)) cos(θ/2)]]. Global phase is arbitrary. Use only RZ and positive square-root-of-X gates. Return the unmeasured operation.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Include no measurements.\n    \"\"\"\n    qc = QuantumCircuit(1, 1)\n    \n    # Polar rotation\n    qc.RZ(theta / 2, 0)\n    \n    # Phase shift\n    qc.X(0)\n    qc.RZ(lam, 0)\n    qc.X(0)\n    \n    # Polar rotation\n    qc.RZ(theta / 2, 0)\n    \n    return qc",
+  "finish_reason": "stop",
+  "framework": "qiskit",
+  "generation_status": "ok",
+  "input_tokens": 225,
+  "latency_seconds": 9.5058,
+  "messages_sha256": "60b2a2846dafccaab059ce065dae79fb49fce732f0451752e4605f468349181b",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 269,
+  "parser_warning": "entry_missing_or_invalid_in_code_fence",
+  "prompt_sha256": "3d556e1a545925240c94dc914d0b3d1e4cd64d9db5ab6007e9dc9eefef237394",
+  "prompt_text": "from qiskit import QuantumCircuit\n\ndef U_gate_decompose(theta, phi, lam) -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 1 qubits.\n    Implement U(theta, phi, lam), with θ the polar rotation and φ and λ the phase angles in radians. Its matrix is [[cos(θ/2), -exp(iλ) sin(θ/2)], [exp(iφ) sin(θ/2), exp(i(φ+λ)) cos(θ/2)]]. Global phase is arbitrary. Use only RZ and positive square-root-of-X gates. Return the unmeasured operation.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Include no measurements.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-WSYAj1TTNwRen4coT71j3ltqwPLUsVGe",
+  "provider_snapshot": {
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nfrom qiskit import QuantumCircuit\nfrom qiskit.quantum gates import RZ, X\n\ndef U_gate_decompose(theta, phi, lam) -> QuantumCircuit:\n    \"\"\"\n    Implement U(theta, phi, lam), with θ the polar rotation and φ and λ the phase angles in radians. Its matrix is [[cos(θ/2), -exp(iλ) sin(θ/2)], [exp(iφ) sin(θ/2), exp(i(φ+λ)) cos(θ/2)]]. Global phase is arbitrary. Use only RZ and positive square-root-of-X gates. Return the unmeasured operation.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Include no measurements.\n    \"\"\"\n    qc = QuantumCircuit(1, 1)\n    \n    # Polar rotation\n    qc.RZ(theta / 2, 0)\n    \n    # Phase shift\n    qc.X(0)\n    qc.RZ(lam, 0)\n    qc.X(0)\n    \n    # Polar rotation\n    qc.RZ(theta / 2, 0)\n    \n    return qc\n```",
+  "run_id": "local-multiframework",
+  "sample_index": 2,
+  "seed": 4244,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "from qiskit import QuantumCircuit\n\ndef U_gate_decompose(theta, phi, lam) -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 1 qubits.\n    Implement U(theta, phi, lam), with θ the polar rotation and φ and λ the phase angles in radians. Its matrix is [[cos(θ/2), -exp(iλ) sin(θ/2)], [exp(iφ) sin(θ/2), exp(i(φ+λ)) cos(θ/2)]]. Global phase is arbitrary. Use only RZ and positive square-root-of-X gates. Return the unmeasured operation.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Include no measurements.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "seed": 4244,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "42",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

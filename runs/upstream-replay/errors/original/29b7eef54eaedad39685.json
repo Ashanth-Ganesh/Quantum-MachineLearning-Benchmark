@@ -1,0 +1,11 @@
+{
+  "diagnostic": "Traceback (most recent call last):\n  File \"/opt/quanbench/Quanbench_eval/execution.py\", line 101, in unsafe_execute\n    exec(check_program, mod.__dict__)\n  File \"<string>\", line 165, in <module>\nAssertionError: [(<__quanbench_eval__.TestKLDivergence testMethod=test_functional_equality>, 'Traceback (most recent call last):\\n  File \"<string>\", line 150, in setUp\\n  File \"<string>\", line 118, in HHL_4x4\\nTypeError: QuantumCircuit.mcx() got an unexpected keyword argument \\'ctrl_state\\'\\n'), (<__quanbench_eval__.TestKLDivergence testMethod=test_statical_assert>, 'Traceback (most recent call last):\\n  File \"<string>\", line 150, in setUp\\n  File \"<string>\", line 118, in HHL_4x4\\nTypeError: QuantumCircuit.mcx() got an unexpected keyword argument \\'ctrl_state\\'\\n')]\n",
+  "identity": [
+    "gpt-4.1",
+    "qiskit",
+    "10",
+    3
+  ],
+  "process_detail": "TypeError: QuantumCircuit.mcx() got an unexpected keyword argument 'ctrl_state'",
+  "task_id": "10"
+}

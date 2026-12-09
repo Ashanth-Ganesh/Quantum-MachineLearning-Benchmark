@@ -1,0 +1,10 @@
+model,framework,original_pass_group,n_samples,n_valid,mean,pass_metric,n_excluded,median,q25,q75,status_counts
+canonical references,cirq,all,9,3,0.9999999999999999,matched_semantic_pass,6,1.0,0.9999999999999998,1.0,"{""ok"": 3, ""state_only_task"": 6}"
+canonical references,cirq,pass,9,3,0.9999999999999999,matched_semantic_pass,6,1.0,0.9999999999999998,1.0,"{""ok"": 3, ""state_only_task"": 6}"
+canonical references,cirq,fail,0,0,,matched_semantic_pass,0,,,,{}
+canonical references,pennylane,all,9,3,0.9999999999999997,matched_semantic_pass,6,0.9999999999999996,0.9999999999999994,0.9999999999999998,"{""ok"": 3, ""state_only_task"": 6}"
+canonical references,pennylane,pass,9,3,0.9999999999999997,matched_semantic_pass,6,0.9999999999999996,0.9999999999999994,0.9999999999999998,"{""ok"": 3, ""state_only_task"": 6}"
+canonical references,pennylane,fail,0,0,,matched_semantic_pass,0,,,,{}
+canonical references,qiskit,all,9,3,0.9999999999999997,matched_semantic_pass,6,0.9999999999999996,0.9999999999999996,0.9999999999999998,"{""ok"": 3, ""state_only_task"": 6}"
+canonical references,qiskit,pass,9,3,0.9999999999999997,matched_semantic_pass,6,0.9999999999999996,0.9999999999999996,0.9999999999999998,"{""ok"": 3, ""state_only_task"": 6}"
+canonical references,qiskit,fail,0,0,,matched_semantic_pass,0,,,,{}

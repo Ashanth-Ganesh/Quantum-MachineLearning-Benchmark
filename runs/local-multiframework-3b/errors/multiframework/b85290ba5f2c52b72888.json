@@ -1,0 +1,10 @@
+{
+  "diagnostic": "module 'pennylane' has no attribute 'Norm'",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "pennylane",
+    "24",
+    2
+  ],
+  "task_id": "24"
+}

@@ -1,0 +1,28 @@
+{
+  "task_ids": ["02", "16", "17", "19", "24", "27", "36", "42", "43"],
+  "unitary_tasks": {
+    "27": {
+      "num_qubits": 2,
+      "target_gate": "cx",
+      "allowed_gates": ["h", "cz"],
+      "cases": [[]],
+      "goal": "Implement controlled-NOT with control q0 and target q1 using only Hadamard and controlled-Z gates. Return the unmeasured operation."
+    },
+    "42": {
+      "num_qubits": 1,
+      "target_gate": "u",
+      "allowed_gates": ["rz", "sx"],
+      "signature": "theta, phi, lam",
+      "cases": [[0.4, 0.8, 1.2], [1.1, -0.6, 0.25], [2.7, 0.15, -1.0]],
+      "goal": "Implement U(theta, phi, lam), with θ the polar rotation and φ and λ the phase angles in radians. Its matrix is [[cos(θ/2), -exp(iλ) sin(θ/2)], [exp(iφ) sin(θ/2), exp(i(φ+λ)) cos(θ/2)]]. Global phase is arbitrary. Use only RZ and positive square-root-of-X gates. Return the unmeasured operation."
+    },
+    "43": {
+      "num_qubits": 3,
+      "target_gate": "ccx",
+      "allowed_gates": ["rz", "sx", "cx"],
+      "cases": [[]],
+      "goal": "Implement Toffoli with controls q0 and q1 and target q2 using only RZ, positive square-root-of-X and controlled-NOT gates. Global phase is arbitrary. Return the unmeasured operation."
+    }
+  },
+  "selection": "Six direct state preparation or uncomputation tasks and three small unitary decompositions. Task 27 follows its original unmeasured prompt. Task 28 has an ancilla measurement mismatch, task 37 has a measured output contract, and task 44 invokes ECR with a less portable native gate contract."
+}

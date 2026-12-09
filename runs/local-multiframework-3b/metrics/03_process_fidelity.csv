@@ -1,0 +1,10 @@
+model,framework,original_pass_group,n_samples,n_valid,mean,pass_metric,n_excluded,median,q25,q75,status_counts
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,cirq,all,45,5,0.13750000000000007,matched_semantic_pass,40,0.06250000000000003,0.06250000000000003,0.2500000000000001,"{""extraction_failure"": 9, ""not_evaluated"": 20, ""ok"": 5, ""state_only_task"": 11}"
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,cirq,pass,3,0,,matched_semantic_pass,3,,,,"{""state_only_task"": 3}"
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,cirq,fail,42,5,0.13750000000000007,matched_semantic_pass,37,0.06250000000000003,0.06250000000000003,0.2500000000000001,"{""extraction_failure"": 9, ""not_evaluated"": 20, ""ok"": 5, ""state_only_task"": 8}"
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,pennylane,all,45,0,,matched_semantic_pass,45,,,,"{""extraction_failure"": 13, ""not_evaluated"": 30, ""state_only_task"": 2}"
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,pennylane,pass,0,0,,matched_semantic_pass,0,,,,{}
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,pennylane,fail,45,0,,matched_semantic_pass,45,,,,"{""extraction_failure"": 13, ""not_evaluated"": 30, ""state_only_task"": 2}"
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,qiskit,all,45,4,0.24889391856933663,matched_semantic_pass,41,0.2499999999999999,0.19140624999999992,0.30748766856933657,"{""extraction_failure"": 6, ""not_evaluated"": 24, ""not_quantum_circuit"": 2, ""ok"": 4, ""state_only_task"": 9}"
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,qiskit,pass,3,0,,matched_semantic_pass,3,,,,"{""state_only_task"": 3}"
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,qiskit,fail,42,4,0.24889391856933663,matched_semantic_pass,38,0.2499999999999999,0.19140624999999992,0.30748766856933657,"{""extraction_failure"": 6, ""not_evaluated"": 24, ""not_quantum_circuit"": 2, ""ok"": 4, ""state_only_task"": 6}"

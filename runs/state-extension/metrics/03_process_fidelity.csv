@@ -1,0 +1,4 @@
+model,framework,original_pass_group,n_samples,n_valid,mean,pass_metric,n_excluded,median,q25,q75,status_counts
+gpt-4.1,qiskit,all,30,29,0.5240594605820958,original_functional_pass,1,0.9999999999999996,0.015624999999999993,0.9999999999999996,"{""ok_unitary_core"": 29, ""process_extraction_failure"": 1}"
+gpt-4.1,qiskit,pass,16,16,0.9384765624999996,original_functional_pass,0,0.9999999999999996,0.9999999999999996,0.9999999999999996,"{""ok_unitary_core"": 16}"
+gpt-4.1,qiskit,fail,14,13,0.014007642836983263,original_functional_pass,1,0.015624999999999993,0.01562499999999999,0.015624999999999993,"{""ok_unitary_core"": 13, ""process_extraction_failure"": 1}"

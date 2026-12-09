@@ -1,0 +1,10 @@
+{
+  "diagnostic": "invalid syntax (<candidate>, line 1)",
+  "identity": [
+    "handwritten fixture",
+    "qiskit",
+    "42",
+    2
+  ],
+  "task_id": "42"
+}

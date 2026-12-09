@@ -1,0 +1,10 @@
+{
+  "diagnostic": "Traceback (most recent call last):\n  File \"/opt/quanbench/Quanbench_eval/execution.py\", line 101, in unsafe_execute\n    exec(check_program, mod.__dict__)\n  File \"<string>\", line 55, in <module>\nAssertionError: [(<__quanbench_eval__.TestKLDivergence testMethod=test_statical_assert>, 'Traceback (most recent call last):\\n  File \"<string>\", line 43, in test_statical_assert\\nAssertionError: False is not true\\n'), (<__quanbench_eval__.TestKLDivergence testMethod=test_functional_equality>, 'Traceback (most recent call last):\\n  File \"<string>\", line 38, in test_functional_equality\\n  File \"/opt/quanbench/Quanbench_eval/test_matrix.py\", line 29, in compute_KL\\n    counts2 = run_circuit(circuit2, shots)\\n  File \"/opt/quanbench/Quanbench_eval/test_matrix.py\", line 24, in run_circuit\\n    return result.get_counts()\\n  File \"/usr/local/lib/python3.10/site-packages/qiskit/result/result.py\", line 289, in get_counts\\n    raise QiskitError(f\\'No counts for experiment \"{repr(key)}\"\\')\\nqiskit.exceptions.QiskitError: \\'No counts for experiment \"0\"\\'\\n')]\n",
+  "identity": [
+    "gpt-4.1",
+    "qiskit",
+    "44",
+    1
+  ],
+  "task_id": "44"
+}

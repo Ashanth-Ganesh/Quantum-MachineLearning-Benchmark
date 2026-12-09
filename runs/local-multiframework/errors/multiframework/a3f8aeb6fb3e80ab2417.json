@@ -1,0 +1,10 @@
+{
+  "diagnostic": "qnode() missing 1 required positional argument: 'device'",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "pennylane",
+    "19",
+    0
+  ],
+  "task_id": "19"
+}

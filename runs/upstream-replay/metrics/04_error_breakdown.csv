@@ -1,0 +1,7 @@
+model,framework,category,error_category,confidence,count,n_samples
+gpt-4.1,qiskit,gate_decomposition,unclassified,unclassified,15,25
+gpt-4.1,qiskit,quantum_algorithm,deprecated_api,heuristic,4,160
+gpt-4.1,qiskit,quantum_algorithm,structural_circuit,heuristic,6,160
+gpt-4.1,qiskit,quantum_algorithm,unclassified,unclassified,91,160
+gpt-4.1,qiskit,quantum_machine_learning,unclassified,unclassified,5,5
+gpt-4.1,qiskit,quantum_state_preparation,unclassified,unclassified,14,30

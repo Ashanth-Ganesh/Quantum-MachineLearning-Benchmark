@@ -1,0 +1,66 @@
+{
+  "benchmark_prompt_sha256": "8d75df09bc23d385db4f28c99b566b870ae89ccf41eb4ee3d82ac65a909badc8",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit\ndef reverse_state_preparation_bell() -> QuantumCircuit:\n    \"\"\"\n        Build a circuit to uncompute the Bell state back to |00>. Return the QuantumCircuit after measurement.\n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:07:42+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "import pennylane as qml\n\ndef reverse_state_preparation_bell() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Uncompute a supplied Bell state (|00⟩ + |11⟩)/√2 to |00⟩. The evaluator supplies the initial state.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n\n    # Define a Bell state\n    @qml.qnode(qml.device('default.qubit', wires=[0, 1]))\n    def bell_state(wires):\n        qml.Hadamard(wires=0)\n        qml.CNOT(wires=[0, 1])\n        return qml.probs(wires=wires)\n\n    # Define the reverse process\n    @qml.qnode(qml.device('default.qubit', wires=[0, 1]))\n    def reverse_process(wires, initial_state):\n        # Apply the inverse of the Bell state preparation\n        qml.Hadamard(wires=0)\n        qml.CNOT(wires=[0, 1])\n\n        # Apply the inverse of the state preparation\n        qml.Hadamard(wires=0)\n        qml.CNOT(wires=[0, 1])\n\n        # Apply the state preparation\n        qml.Hadamard(wires=0)\n        qml.CNOT(wires=[0, 1])\n\n        # Apply the inverse of the state preparation\n        qml.Hadamard(wires=0)\n        q",
+  "finish_reason": "length",
+  "framework": "pennylane",
+  "generation_status": "ok",
+  "input_tokens": 189,
+  "latency_seconds": 14.2474,
+  "messages_sha256": "74ec0c5ebe91bb88de51271b261ddc8044b498d3316fbbb70c2279cb94f881a3",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 384,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "589451ad5ea3d3c57badb7d964df99ef5bf58c303fe03291e114c8b7956cf475",
+  "prompt_text": "import pennylane as qml\n\ndef reverse_state_preparation_bell() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Uncompute a supplied Bell state (|00⟩ + |11⟩)/√2 to |00⟩. The evaluator supplies the initial state.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-AncIKuxrtND2unC1P1HiNC3LH8Rldo9c",
+  "provider_snapshot": {
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nimport pennylane as qml\n\ndef reverse_state_preparation_bell() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Uncompute a supplied Bell state (|00⟩ + |11⟩)/√2 to |00⟩. The evaluator supplies the initial state.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n\n    # Define a Bell state\n    @qml.qnode(qml.device('default.qubit', wires=[0, 1]))\n    def bell_state(wires):\n        qml.Hadamard(wires=0)\n        qml.CNOT(wires=[0, 1])\n        return qml.probs(wires=wires)\n\n    # Define the reverse process\n    @qml.qnode(qml.device('default.qubit', wires=[0, 1]))\n    def reverse_process(wires, initial_state):\n        # Apply the inverse of the Bell state preparation\n        qml.Hadamard(wires=0)\n        qml.CNOT(wires=[0, 1])\n\n        # Apply the inverse of the state preparation\n        qml.Hadamard(wires=0)\n        qml.CNOT(wires=[0, 1])\n\n        # Apply the state preparation\n        qml.Hadamard(wires=0)\n        qml.CNOT(wires=[0, 1])\n\n        # Apply the inverse of the state preparation\n        qml.Hadamard(wires=0)\n        q",
+  "run_id": "local-multiframework",
+  "sample_index": 1,
+  "seed": 3643,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "import pennylane as qml\n\ndef reverse_state_preparation_bell() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 2 qubits.\n    Uncompute a supplied Bell state (|00⟩ + |11⟩)/√2 to |00⟩. The evaluator supplies the initial state.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "seed": 3643,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "36",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

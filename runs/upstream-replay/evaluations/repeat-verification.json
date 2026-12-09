@@ -1,0 +1,7 @@
+{
+  "audited_evaluation_sha256": "7ff6da95122ee8fe090daac147ea0c52d62574372cdd8dc03f8c1259a8225ba7",
+  "earlier_evaluation_sha256": "c84accf0133f27f9cb93cc224e232f67a69867d9633a03cdbc5a1bfd00774a9a",
+  "n_matching_original_outcomes": 220,
+  "n_samples": 220,
+  "purpose": "Same raw code and configured seeds, with and without Aer observation logging."
+}

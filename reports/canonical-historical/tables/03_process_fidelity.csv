@@ -1,0 +1,4 @@
+model,framework,original_pass_group,n_samples,n_valid,mean,pass_metric,n_excluded,median,q25,q75,status_counts
+canonical,qiskit,all,44,36,0.999999999999997,original_functional_pass,8,0.9999999999999996,0.9999999999999987,1.0,"{""max_exact_qubits"": 3, ""not_quantum_circuit"": 2, ""ok_unitary"": 5, ""ok_unitary_core"": 31, ""pennylane_ml_callable"": 1, ""reset_or_channel"": 2}"
+canonical,qiskit,pass,36,31,0.9999999999999966,original_functional_pass,5,0.9999999999999996,0.9999999999999987,1.0,"{""max_exact_qubits"": 3, ""ok_unitary"": 4, ""ok_unitary_core"": 27, ""reset_or_channel"": 2}"
+canonical,qiskit,fail,8,5,0.9999999999999993,original_functional_pass,3,0.9999999999999996,0.9999999999999989,1.0,"{""not_quantum_circuit"": 2, ""ok_unitary"": 1, ""ok_unitary_core"": 4, ""pennylane_ml_callable"": 1}"

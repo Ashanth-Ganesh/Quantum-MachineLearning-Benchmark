@@ -1,0 +1,66 @@
+{
+  "benchmark_prompt_sha256": "04b5e5cff81abbf198d9df9d2f42b0edb5e12233f81e9332f80689f1e0ee4f77",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister\n\ndef GHZ() ->QuantumCircuit: \n    \"\"\"\n        Implement a 3 qubits GHZ state quantum circuit, return the QuantumCircuit after measure all qubits. \n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:06:01+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "import cirq\n\ndef GHZ() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare the three-qubit GHZ state (|000⟩ + |111⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n    # Prepare the three-qubit GHZ state\n    circuit = cirq.Circuit()\n    circuit.append(cirq.H(cirq.LineQubit(0)))\n    circuit.append(cirq.CX(cirq.LineQubit(0), cirq.LineQubit(1)))\n    circuit.append(cirq.H(cirq.LineQubit(1)))\n    circuit.append(cirq.CX(cirq.LineQubit(0), cirq.LineQubit(1)))\n    circuit.append(cirq.H(cirq.LineQubit(2)))\n    return circuit",
+  "finish_reason": "stop",
+  "framework": "cirq",
+  "generation_status": "ok",
+  "input_tokens": 179,
+  "latency_seconds": 5.1874,
+  "messages_sha256": "34b74ecd34c1a4e45cb94a9749283d281e3b573b9692cd174272ffa74f0a21af",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 258,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "1414dc10d713e4128ce7d787f444db10ddf33373090877aa93a0b5370a0302a6",
+  "prompt_text": "import cirq\n\ndef GHZ() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare the three-qubit GHZ state (|000⟩ + |111⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-fEP3nLC4FL95tpKogiNAoIKDBdCh9apa",
+  "provider_snapshot": {
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nimport cirq\n\ndef GHZ() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare the three-qubit GHZ state (|000⟩ + |111⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n    # Prepare the three-qubit GHZ state\n    circuit = cirq.Circuit()\n    circuit.append(cirq.H(cirq.LineQubit(0)))\n    circuit.append(cirq.CX(cirq.LineQubit(0), cirq.LineQubit(1)))\n    circuit.append(cirq.H(cirq.LineQubit(1)))\n    circuit.append(cirq.CX(cirq.LineQubit(0), cirq.LineQubit(1)))\n    circuit.append(cirq.H(cirq.LineQubit(2)))\n    return circuit\n```",
+  "run_id": "local-multiframework",
+  "sample_index": 3,
+  "seed": 1745,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "import cirq\n\ndef GHZ() -> cirq.Circuit:\n    \"\"\"\n    Use Cirq 1.5 with n = 3 qubits.\n    Prepare the three-qubit GHZ state (|000⟩ + |111⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native cirq.Circuit. Use one terminal cirq.measure(*q) operation over q = cirq.LineQubit.range(n), in that order. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "seed": 1745,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "17",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "framework": "qiskit",
+    "mean": 0.999999999999997,
+    "median": 0.9999999999999996,
+    "model": "canonical",
+    "n_excluded": 8,
+    "n_samples": 44,
+    "n_valid": 36,
+    "original_pass_group": "all",
+    "pass_metric": "original_functional_pass",
+    "q25": 0.9999999999999987,
+    "q75": 1.0,
+    "status_counts": {
+      "max_exact_qubits": 3,
+      "not_quantum_circuit": 2,
+      "ok_unitary": 5,
+      "ok_unitary_core": 31,
+      "pennylane_ml_callable": 1,
+      "reset_or_channel": 2
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.9999999999999966,
+    "median": 0.9999999999999996,
+    "model": "canonical",
+    "n_excluded": 5,
+    "n_samples": 36,
+    "n_valid": 31,
+    "original_pass_group": "pass",
+    "pass_metric": "original_functional_pass",
+    "q25": 0.9999999999999987,
+    "q75": 1.0,
+    "status_counts": {
+      "max_exact_qubits": 3,
+      "ok_unitary": 4,
+      "ok_unitary_core": 27,
+      "reset_or_channel": 2
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.9999999999999993,
+    "median": 0.9999999999999996,
+    "model": "canonical",
+    "n_excluded": 3,
+    "n_samples": 8,
+    "n_valid": 5,
+    "original_pass_group": "fail",
+    "pass_metric": "original_functional_pass",
+    "q25": 0.9999999999999989,
+    "q75": 1.0,
+    "status_counts": {
+      "not_quantum_circuit": 2,
+      "ok_unitary": 1,
+      "ok_unitary_core": 4,
+      "pennylane_ml_callable": 1
+    }
+  }
+]

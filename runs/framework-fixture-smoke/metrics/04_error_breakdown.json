@@ -1,0 +1,164 @@
+[
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 3,
+    "error_category": "api_or_syntax",
+    "framework": "cirq",
+    "model": "handwritten fixture",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 5,
+    "error_category": "incorrect_semantics",
+    "framework": "cirq",
+    "model": "handwritten fixture",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "heuristic",
+    "count": 3,
+    "error_category": "runtime_error",
+    "framework": "cirq",
+    "model": "handwritten fixture",
+    "n_samples": 15
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 6,
+    "error_category": "api_or_syntax",
+    "framework": "cirq",
+    "model": "handwritten fixture",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 8,
+    "error_category": "incorrect_semantics",
+    "framework": "cirq",
+    "model": "handwritten fixture",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "heuristic",
+    "count": 6,
+    "error_category": "runtime_error",
+    "framework": "cirq",
+    "model": "handwritten fixture",
+    "n_samples": 30
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 3,
+    "error_category": "api_or_syntax",
+    "framework": "pennylane",
+    "model": "handwritten fixture",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 5,
+    "error_category": "incorrect_semantics",
+    "framework": "pennylane",
+    "model": "handwritten fixture",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "heuristic",
+    "count": 3,
+    "error_category": "runtime_error",
+    "framework": "pennylane",
+    "model": "handwritten fixture",
+    "n_samples": 15
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 6,
+    "error_category": "api_or_syntax",
+    "framework": "pennylane",
+    "model": "handwritten fixture",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 8,
+    "error_category": "incorrect_semantics",
+    "framework": "pennylane",
+    "model": "handwritten fixture",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "heuristic",
+    "count": 6,
+    "error_category": "runtime_error",
+    "framework": "pennylane",
+    "model": "handwritten fixture",
+    "n_samples": 30
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 3,
+    "error_category": "api_or_syntax",
+    "framework": "qiskit",
+    "model": "handwritten fixture",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 5,
+    "error_category": "incorrect_semantics",
+    "framework": "qiskit",
+    "model": "handwritten fixture",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "heuristic",
+    "count": 3,
+    "error_category": "runtime_error",
+    "framework": "qiskit",
+    "model": "handwritten fixture",
+    "n_samples": 15
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 6,
+    "error_category": "api_or_syntax",
+    "framework": "qiskit",
+    "model": "handwritten fixture",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 8,
+    "error_category": "incorrect_semantics",
+    "framework": "qiskit",
+    "model": "handwritten fixture",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "heuristic",
+    "count": 6,
+    "error_category": "runtime_error",
+    "framework": "qiskit",
+    "model": "handwritten fixture",
+    "n_samples": 30
+  }
+]

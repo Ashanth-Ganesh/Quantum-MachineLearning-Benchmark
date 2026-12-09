@@ -1,0 +1,59 @@
+[
+  {
+    "agent_api_estimated_cost_usd": 0.0,
+    "container_seconds_sum": 81.543,
+    "evaluation_seconds_sum": 55.872,
+    "framework": "cirq",
+    "generation_latency_seconds_sum": null,
+    "model": "canonical references",
+    "n_completed": 9,
+    "n_excluded_noncomparable": 0,
+    "n_invalid": 0,
+    "n_samples": 9,
+    "n_samples_with_provider_cost": 0,
+    "n_skipped": 0,
+    "n_tasks": 9,
+    "n_timeouts": 0,
+    "status_counts": {
+      "passed": 9
+    }
+  },
+  {
+    "agent_api_estimated_cost_usd": 0.0,
+    "container_seconds_sum": 99.211,
+    "evaluation_seconds_sum": 72.088,
+    "framework": "pennylane",
+    "generation_latency_seconds_sum": null,
+    "model": "canonical references",
+    "n_completed": 9,
+    "n_excluded_noncomparable": 0,
+    "n_invalid": 0,
+    "n_samples": 9,
+    "n_samples_with_provider_cost": 0,
+    "n_skipped": 0,
+    "n_tasks": 9,
+    "n_timeouts": 0,
+    "status_counts": {
+      "passed": 9
+    }
+  },
+  {
+    "agent_api_estimated_cost_usd": 0.0,
+    "container_seconds_sum": 46.5,
+    "evaluation_seconds_sum": 25.48,
+    "framework": "qiskit",
+    "generation_latency_seconds_sum": null,
+    "model": "canonical references",
+    "n_completed": 9,
+    "n_excluded_noncomparable": 0,
+    "n_invalid": 0,
+    "n_samples": 9,
+    "n_samples_with_provider_cost": 0,
+    "n_skipped": 0,
+    "n_tasks": 9,
+    "n_timeouts": 0,
+    "status_counts": {
+      "passed": 9
+    }
+  }
+]

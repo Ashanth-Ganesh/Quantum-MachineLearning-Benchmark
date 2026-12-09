@@ -1,0 +1,162 @@
+[
+  {
+    "framework": "cirq",
+    "mean": 0.13750000000000007,
+    "median": 0.06250000000000003,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 40,
+    "n_samples": 45,
+    "n_valid": 5,
+    "original_pass_group": "all",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.06250000000000003,
+    "q75": 0.2500000000000001,
+    "status_counts": {
+      "extraction_failure": 9,
+      "not_evaluated": 20,
+      "ok": 5,
+      "state_only_task": 11
+    }
+  },
+  {
+    "framework": "cirq",
+    "mean": null,
+    "median": null,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 3,
+    "n_samples": 3,
+    "n_valid": 0,
+    "original_pass_group": "pass",
+    "pass_metric": "matched_semantic_pass",
+    "q25": null,
+    "q75": null,
+    "status_counts": {
+      "state_only_task": 3
+    }
+  },
+  {
+    "framework": "cirq",
+    "mean": 0.13750000000000007,
+    "median": 0.06250000000000003,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 37,
+    "n_samples": 42,
+    "n_valid": 5,
+    "original_pass_group": "fail",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.06250000000000003,
+    "q75": 0.2500000000000001,
+    "status_counts": {
+      "extraction_failure": 9,
+      "not_evaluated": 20,
+      "ok": 5,
+      "state_only_task": 8
+    }
+  },
+  {
+    "framework": "pennylane",
+    "mean": null,
+    "median": null,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 45,
+    "n_samples": 45,
+    "n_valid": 0,
+    "original_pass_group": "all",
+    "pass_metric": "matched_semantic_pass",
+    "q25": null,
+    "q75": null,
+    "status_counts": {
+      "extraction_failure": 13,
+      "not_evaluated": 30,
+      "state_only_task": 2
+    }
+  },
+  {
+    "framework": "pennylane",
+    "mean": null,
+    "median": null,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 0,
+    "n_samples": 0,
+    "n_valid": 0,
+    "original_pass_group": "pass",
+    "pass_metric": "matched_semantic_pass",
+    "q25": null,
+    "q75": null,
+    "status_counts": {}
+  },
+  {
+    "framework": "pennylane",
+    "mean": null,
+    "median": null,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 45,
+    "n_samples": 45,
+    "n_valid": 0,
+    "original_pass_group": "fail",
+    "pass_metric": "matched_semantic_pass",
+    "q25": null,
+    "q75": null,
+    "status_counts": {
+      "extraction_failure": 13,
+      "not_evaluated": 30,
+      "state_only_task": 2
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.24889391856933663,
+    "median": 0.2499999999999999,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 41,
+    "n_samples": 45,
+    "n_valid": 4,
+    "original_pass_group": "all",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.19140624999999992,
+    "q75": 0.30748766856933657,
+    "status_counts": {
+      "extraction_failure": 6,
+      "not_evaluated": 24,
+      "not_quantum_circuit": 2,
+      "ok": 4,
+      "state_only_task": 9
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": null,
+    "median": null,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 3,
+    "n_samples": 3,
+    "n_valid": 0,
+    "original_pass_group": "pass",
+    "pass_metric": "matched_semantic_pass",
+    "q25": null,
+    "q75": null,
+    "status_counts": {
+      "state_only_task": 3
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.24889391856933663,
+    "median": 0.2499999999999999,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_excluded": 38,
+    "n_samples": 42,
+    "n_valid": 4,
+    "original_pass_group": "fail",
+    "pass_metric": "matched_semantic_pass",
+    "q25": 0.19140624999999992,
+    "q75": 0.30748766856933657,
+    "status_counts": {
+      "extraction_failure": 6,
+      "not_evaluated": 24,
+      "not_quantum_circuit": 2,
+      "ok": 4,
+      "state_only_task": 6
+    }
+  }
+]

@@ -1,0 +1,10 @@
+arm,run_id,model,framework,n_samples,n_tasks,n_completed,n_timeouts,n_invalid,n_excluded_noncomparable,n_skipped,status_counts,agent_api_estimated_cost_usd,n_samples_with_provider_cost,generation_latency_seconds_sum,evaluation_seconds_sum,container_seconds_sum
+baseline,upstream-replay,gpt-4.1,qiskit,220,44,184,0,36,0,0,"{""passed"": 85, ""runtime_error"": 36, ""test_failure"": 99}",0.0,0,,1302.325,1940.443
+state,state-extension,gpt-4.1,qiskit,30,6,30,0,0,0,0,"{""passed"": 16, ""test_failure"": 14}",0.0,0,,37.158,83.901
+framework,paired-models,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,cirq,45,9,17,0,28,0,0,"{""runtime_error"": 21, ""syntax_error"": 7, ""test_failure"": 17}",0.0,45,414.26,144.769,229.841
+framework,paired-models,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,pennylane,45,9,11,0,34,0,0,"{""runtime_error"": 30, ""syntax_error"": 4, ""test_failure"": 11}",0.0,45,441.25260000000003,212.128,304.632
+framework,paired-models,Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m,qiskit,45,9,17,0,28,0,0,"{""runtime_error"": 24, ""syntax_error"": 4, ""test_failure"": 17}",0.0,45,417.5958,63.999,136.158
+framework,paired-models,Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,cirq,45,9,25,0,20,0,0,"{""passed"": 3, ""runtime_error"": 17, ""syntax_error"": 3, ""test_failure"": 22}",0.0,45,953.0504,134.377,204.845
+framework,paired-models,Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,pennylane,45,9,5,0,40,0,0,"{""runtime_error"": 33, ""syntax_error"": 7, ""test_failure"": 5}",0.0,45,953.1517,158.078,230.823
+framework,paired-models,Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,qiskit,45,9,20,0,25,0,0,"{""passed"": 3, ""runtime_error"": 17, ""syntax_error"": 8, ""test_failure"": 17}",0.0,45,1022.1468,48.668,104.899
+historical,historical-replay,gpt-4.1,qiskit,220,44,173,0,47,40,0,"{""passed"": 76, ""runtime_error"": 47, ""test_failure"": 97}",0.0,0,,1296.678,1924.596

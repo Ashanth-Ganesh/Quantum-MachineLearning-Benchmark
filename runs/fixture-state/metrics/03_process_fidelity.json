@@ -1,0 +1,55 @@
+[
+  {
+    "framework": "qiskit",
+    "mean": 0.8541666666666665,
+    "median": 0.9999999999999996,
+    "model": "handwritten fixture",
+    "n_excluded": 18,
+    "n_samples": 30,
+    "n_valid": 12,
+    "original_pass_group": "all",
+    "pass_metric": "original_functional_pass",
+    "q25": 0.9999999999999996,
+    "q75": 0.9999999999999998,
+    "status_counts": {
+      "not_evaluated": 6,
+      "ok_unitary_core": 12,
+      "process_extraction_failure": 6,
+      "qubit_count_mismatch": 6
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.8541666666666665,
+    "median": 0.9999999999999996,
+    "model": "handwritten fixture",
+    "n_excluded": 0,
+    "n_samples": 12,
+    "n_valid": 12,
+    "original_pass_group": "pass",
+    "pass_metric": "original_functional_pass",
+    "q25": 0.9999999999999996,
+    "q75": 0.9999999999999998,
+    "status_counts": {
+      "ok_unitary_core": 12
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": null,
+    "median": null,
+    "model": "handwritten fixture",
+    "n_excluded": 18,
+    "n_samples": 18,
+    "n_valid": 0,
+    "original_pass_group": "fail",
+    "pass_metric": "original_functional_pass",
+    "q25": null,
+    "q75": null,
+    "status_counts": {
+      "not_evaluated": 6,
+      "process_extraction_failure": 6,
+      "qubit_count_mismatch": 6
+    }
+  }
+]

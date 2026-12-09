@@ -1,0 +1,10 @@
+{
+  "diagnostic": "'Index 0 out of range for size 0.'",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "qiskit",
+    "24",
+    0
+  ],
+  "task_id": "24"
+}

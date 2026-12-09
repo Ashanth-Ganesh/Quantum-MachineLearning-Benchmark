@@ -1,0 +1,10 @@
+model,framework,original_pass_group,n_samples,n_valid,mean,pass_metric,n_excluded,median,q25,q75,status_counts
+handwritten fixture,cirq,all,45,9,0.6976844520314865,matched_semantic_pass,36,0.5625,0.5625,1.0,"{""extraction_failure"": 3, ""not_evaluated"": 15, ""ok"": 9, ""state_only_task"": 18}"
+handwritten fixture,cirq,pass,14,4,1.0,matched_semantic_pass,10,1.0,1.0,1.0,"{""ok"": 4, ""state_only_task"": 10}"
+handwritten fixture,cirq,fail,31,5,0.4558320136566758,matched_semantic_pass,26,0.5625,0.3416600682833793,0.5625,"{""extraction_failure"": 3, ""not_evaluated"": 15, ""ok"": 5, ""state_only_task"": 8}"
+handwritten fixture,pennylane,all,45,9,0.628240007587042,matched_semantic_pass,36,0.5625,0.25,0.9999999999999993,"{""extraction_failure"": 3, ""not_evaluated"": 15, ""ok"": 9, ""state_only_task"": 18}"
+handwritten fixture,pennylane,pass,14,4,0.9999999999999996,matched_semantic_pass,10,0.9999999999999997,0.9999999999999993,1.0,"{""ok"": 4, ""state_only_task"": 10}"
+handwritten fixture,pennylane,fail,31,5,0.33083201365667586,matched_semantic_pass,26,0.25,0.25,0.3416600682833793,"{""extraction_failure"": 3, ""not_evaluated"": 15, ""ok"": 5, ""state_only_task"": 8}"
+handwritten fixture,qiskit,all,45,9,0.6486089116500151,matched_semantic_pass,36,0.5625,0.3416600682833793,0.9999999999999996,"{""extraction_failure"": 3, ""not_evaluated"": 15, ""ok"": 9, ""state_only_task"": 18}"
+handwritten fixture,qiskit,pass,14,4,0.9999999999999996,matched_semantic_pass,10,0.9999999999999996,0.9999999999999996,0.9999999999999996,"{""ok"": 4, ""state_only_task"": 10}"
+handwritten fixture,qiskit,fail,31,5,0.3674960409700275,matched_semantic_pass,26,0.3416600682833793,0.3416600682833793,0.3416600682833793,"{""extraction_failure"": 3, ""not_evaluated"": 15, ""ok"": 5, ""state_only_task"": 8}"

@@ -1,0 +1,24 @@
+# Frozen from the verified Linux Python 3.10 container.
+dill==0.4.1
+docplex==2.32.264
+mpmath==1.4.1
+networkx==3.4.2
+numpy==1.26.4
+ply==3.11
+psutil==7.2.2
+python-dateutil==3.0.0
+qiskit==0.46.0
+qiskit-aer==0.14.0.1
+qiskit-algorithms==0.3.1
+qiskit-optimization==0.6.1
+qiskit-terra==0.46.0
+rustworkx==0.14.2
+scipy==1.12.0
+six==1.17.0
+stevedore==5.8.0
+symengine==0.14.1
+sympy==1.12
+tqdm==4.66.2
+tweedledum==1.1.1
+typing_extensions==4.16.0
+tzdata==2026.6

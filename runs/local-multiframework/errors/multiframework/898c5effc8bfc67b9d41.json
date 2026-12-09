@@ -1,0 +1,10 @@
+{
+  "diagnostic": "cannot import name 'RZ' from 'qiskit' (/usr/local/lib/python3.10/site-packages/qiskit/__init__.py)",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "qiskit",
+    "42",
+    1
+  ],
+  "task_id": "42"
+}

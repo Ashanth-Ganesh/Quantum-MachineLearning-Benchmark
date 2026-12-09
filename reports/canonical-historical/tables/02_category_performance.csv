@@ -1,0 +1,5 @@
+model,framework,category,pass_at_1,pass_at_5,n_tasks_expected,n_tasks_attempted,n_tasks_complete,n_samples_attempted,n_samples_scored,n_samples_excluded,n_samples_planned,n_tasks_solved_within_five,n_tasks_at_1,pass_at_1_ci_low,pass_at_1_ci_high,n_tasks_at_5,pass_at_5_ci_low,pass_at_5_ci_high
+canonical,qiskit,gate_decomposition,0.6,,5,5,5,5,5,0,5,0,5,0.2,1.0,0,,
+canonical,qiskit,quantum_algorithm,0.84375,,32,32,32,32,32,0,32,0,32,0.71875,0.96875,0,,
+canonical,qiskit,quantum_machine_learning,0.0,,1,1,1,1,1,0,1,0,1,0.0,0.0,0,,
+canonical,qiskit,quantum_state_preparation,1.0,,6,6,6,6,6,0,6,0,6,1.0,1.0,0,,

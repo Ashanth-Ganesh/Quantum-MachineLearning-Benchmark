@@ -1,0 +1,11 @@
+{
+  "diagnostic": "Traceback (most recent call last):\n  File \"<string>\", line 22, in setUp\n  File \"<string>\", line 15, in generate_quantum_state_qubit3\nValueError: fixture error\n\nTraceback (most recent call last):\n  File \"<string>\", line 22, in setUp\n  File \"<string>\", line 15, in generate_quantum_state_qubit3\nValueError: fixture error\n",
+  "identity": [
+    "handwritten fixture",
+    "qiskit",
+    "02",
+    3
+  ],
+  "process_detail": "ValueError: fixture error",
+  "task_id": "02"
+}

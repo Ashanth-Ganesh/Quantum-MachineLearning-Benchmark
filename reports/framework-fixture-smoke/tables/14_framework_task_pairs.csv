@@ -1,0 +1,10 @@
+task_id,model,cirq_n_scored,cirq_n_correct,cirq_pass_at_1,cirq_pass_at_5,cirq_solved_within_five,pennylane_n_scored,pennylane_n_correct,pennylane_pass_at_1,pennylane_pass_at_5,pennylane_solved_within_five,qiskit_n_scored,qiskit_n_correct,qiskit_pass_at_1,qiskit_pass_at_5,qiskit_solved_within_five
+02,handwritten fixture,5,2,0.3999999999999999,1.0,True,5,2,0.3999999999999999,1.0,True,5,0,0.0,0.0,False
+16,handwritten fixture,5,2,0.3999999999999999,1.0,True,5,2,0.3999999999999999,1.0,True,5,2,0.3999999999999999,1.0,True
+17,handwritten fixture,5,2,0.3999999999999999,1.0,True,5,2,0.3999999999999999,1.0,True,5,2,0.3999999999999999,1.0,True
+19,handwritten fixture,5,0,0.0,0.0,False,5,2,0.3999999999999999,1.0,True,5,2,0.3999999999999999,1.0,True
+24,handwritten fixture,5,2,0.3999999999999999,1.0,True,5,0,0.0,0.0,False,5,2,0.3999999999999999,1.0,True
+27,handwritten fixture,5,2,0.3999999999999999,1.0,True,5,0,0.0,0.0,False,5,2,0.3999999999999999,1.0,True
+36,handwritten fixture,5,2,0.3999999999999999,1.0,True,5,2,0.3999999999999999,1.0,True,5,2,0.3999999999999999,1.0,True
+42,handwritten fixture,5,2,0.3999999999999999,1.0,True,5,2,0.3999999999999999,1.0,True,5,0,0.0,0.0,False
+43,handwritten fixture,5,0,0.0,0.0,False,5,2,0.3999999999999999,1.0,True,5,2,0.3999999999999999,1.0,True

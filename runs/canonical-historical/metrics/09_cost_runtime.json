@@ -1,0 +1,23 @@
+[
+  {
+    "agent_api_estimated_cost_usd": 0.0,
+    "container_seconds_sum": 288.966,
+    "evaluation_seconds_sum": 216.503,
+    "framework": "qiskit",
+    "generation_latency_seconds_sum": null,
+    "model": "canonical",
+    "n_completed": 38,
+    "n_excluded_noncomparable": 0,
+    "n_invalid": 6,
+    "n_samples": 44,
+    "n_samples_with_provider_cost": 0,
+    "n_skipped": 0,
+    "n_tasks": 44,
+    "n_timeouts": 0,
+    "status_counts": {
+      "passed": 36,
+      "runtime_error": 6,
+      "test_failure": 2
+    }
+  }
+]

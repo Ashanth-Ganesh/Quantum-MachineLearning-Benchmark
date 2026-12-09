@@ -1,0 +1,86 @@
+[
+  {
+    "comparison_note": "Paper dataset and model snapshot identity unverified",
+    "measured": null,
+    "measured_denominator": 0,
+    "measured_denominator_kind": "tasks",
+    "measured_minus_paper": null,
+    "metric": "pass_at_1",
+    "model": "gpt-4.1",
+    "paper_location": "Table IV, T=0.8",
+    "paper_n_tasks": 44,
+    "paper_reported": 0.35
+  },
+  {
+    "comparison_note": "Paper dataset and model snapshot identity unverified",
+    "measured": null,
+    "measured_denominator": 0,
+    "measured_denominator_kind": "tasks",
+    "measured_minus_paper": null,
+    "metric": "pass_at_5",
+    "model": "gpt-4.1",
+    "paper_location": "Table V, T=0.8",
+    "paper_n_tasks": 44,
+    "paper_reported": 0.38
+  },
+  {
+    "comparison_note": "Adjusted ideal-circuit eligibility",
+    "measured": null,
+    "measured_denominator": 0,
+    "measured_denominator_kind": "valid_samples",
+    "measured_minus_paper": null,
+    "metric": "process_mean",
+    "model": "gpt-4.1",
+    "paper_location": "Table III",
+    "paper_n_tasks": 44,
+    "paper_reported": 0.47
+  },
+  {
+    "comparison_note": "Paper dataset and model snapshot identity unverified",
+    "measured": null,
+    "measured_denominator": 0,
+    "measured_denominator_kind": "tasks",
+    "measured_minus_paper": null,
+    "metric": "pass_at_1",
+    "model": "deepseek-r1",
+    "paper_location": "Section V-A",
+    "paper_n_tasks": 44,
+    "paper_reported": 0.38
+  },
+  {
+    "comparison_note": "Paper dataset and model snapshot identity unverified",
+    "measured": null,
+    "measured_denominator": 0,
+    "measured_denominator_kind": "tasks",
+    "measured_minus_paper": null,
+    "metric": "pass_at_5",
+    "model": "deepseek-r1",
+    "paper_location": "Section V-A, 22/44",
+    "paper_n_tasks": 44,
+    "paper_reported": 0.5
+  },
+  {
+    "comparison_note": "Paper dataset and model snapshot identity unverified",
+    "measured": null,
+    "measured_denominator": 0,
+    "measured_denominator_kind": "tasks",
+    "measured_minus_paper": null,
+    "metric": "pass_at_1",
+    "model": "gemini-2.5-flash",
+    "paper_location": "Table IV, T=0.8",
+    "paper_n_tasks": 44,
+    "paper_reported": 0.38
+  },
+  {
+    "comparison_note": "Paper dataset and model snapshot identity unverified",
+    "measured": null,
+    "measured_denominator": 0,
+    "measured_denominator_kind": "tasks",
+    "measured_minus_paper": null,
+    "metric": "pass_at_5",
+    "model": "gemini-2.5-flash",
+    "paper_location": "Section V-A, 22/44",
+    "paper_n_tasks": 44,
+    "paper_reported": 0.5
+  }
+]

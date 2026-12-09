@@ -1,0 +1,10 @@
+{
+  "diagnostic": "'Circuit' object has no attribute 'inversed'",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "cirq",
+    "36",
+    0
+  ],
+  "task_id": "36"
+}

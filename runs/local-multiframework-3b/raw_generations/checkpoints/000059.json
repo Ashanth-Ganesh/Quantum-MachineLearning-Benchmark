@@ -1,0 +1,67 @@
+{
+  "benchmark_prompt_sha256": "531ea5dbbadcf3b635ecc5d2e6ccb3fb6def43a2947b07f12c3081837f77a00b",
+  "benchmark_prompt_text": "from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit\ndef generate_quantum_state_qubit5() ->QuantumCircuit: \n\n        \"\"\"\n                implementation a quantum circuit to create the state ψ = √(1/2)(|00110⟩ + |00101⟩) using qiskit, return the QuantumCircuit after measure all qubits.\n        \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:21:28+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "import pennylane as qml\nfrom pennylane import numpy as np\n\ndef generate_quantum_state_qubit5() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 5 qubits.\n    Prepare (|00110⟩ + |00101⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 5\n    qc = qml.tape.QuantumScript()\n    \n    # Apply Hadamard gates to all qubits to prepare the initial superposition\n    for i in range(n):\n        qc.append(qml.Hadamard(i))\n    \n    # Apply CZ gates to entangle the desired qubits\n    qc.append(qml.CZ(0, 1))\n    qc.append(qml.CZ(0, 3))\n    \n    # Apply a rotation to the first qubit to align it with the desired state\n    qc.append(qml.RZ(np.pi/2, 0))\n    \n    # Measure the qubits\n    qc.append(qml.probs(wires=list(range(n)))\n    \n    return qc",
+  "finish_reason": "stop",
+  "framework": "pennylane",
+  "generation_status": "ok",
+  "input_tokens": 194,
+  "latency_seconds": 21.0644,
+  "messages_sha256": "fea83ce51c77c7a52d697f1766397e3094f2d148bb83913ed9a31904975f3aca",
+  "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 325,
+  "parser_warning": "entry_missing_or_invalid_in_code_fence",
+  "prompt_sha256": "fc4b0370b0eabc1d1345c2afd28d9da1481e725f5f5b2adb5bfde5548e948d04",
+  "prompt_text": "import pennylane as qml\n\ndef generate_quantum_state_qubit5() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 5 qubits.\n    Prepare (|00110⟩ + |00101⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-oB0zkywa1kfEVDEvyYc4JbC1JnS60tTG",
+  "provider_snapshot": {
+    "license": "qwen-research",
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nimport pennylane as qml\nfrom pennylane import numpy as np\n\ndef generate_quantum_state_qubit5() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 5 qubits.\n    Prepare (|00110⟩ + |00101⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n    n = 5\n    qc = qml.tape.QuantumScript()\n    \n    # Apply Hadamard gates to all qubits to prepare the initial superposition\n    for i in range(n):\n        qc.append(qml.Hadamard(i))\n    \n    # Apply CZ gates to entangle the desired qubits\n    qc.append(qml.CZ(0, 1))\n    qc.append(qml.CZ(0, 3))\n    \n    # Apply a rotation to the first qubit to align it with the desired state\n    qc.append(qml.RZ(np.pi/2, 0))\n    \n    # Measure the qubits\n    qc.append(qml.probs(wires=list(range(n)))\n    \n    return qc\n```",
+  "run_id": "local-multiframework-3b",
+  "sample_index": 4,
+  "seed": 1946,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "import pennylane as qml\n\ndef generate_quantum_state_qubit5() -> qml.tape.QuantumScript:\n    \"\"\"\n    Use PennyLane 0.42 with n = 5 qubits.\n    Prepare (|00110⟩ + |00101⟩)/√2, in the declared q0-first logical basis. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native qml.tape.QuantumScript. Return exactly one terminal qml.probs(wires=list(range(n))) measurement. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "seed": 1946,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "19",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

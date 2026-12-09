@@ -1,0 +1,8 @@
+model,metric,paper_reported,measured,measured_denominator,paper_location,paper_n_tasks,measured_denominator_kind,measured_minus_paper,comparison_note
+gpt-4.1,pass_at_1,0.35,0.38636363636363635,44,"Table IV, T=0.8",44,tasks,0.036363636363636376,Paper dataset and model snapshot identity unverified
+gpt-4.1,pass_at_5,0.38,0.4772727272727273,44,"Table V, T=0.8",44,tasks,0.09727272727272729,Paper dataset and model snapshot identity unverified
+gpt-4.1,process_mean,0.47,0.42098308916050997,144,Table III,44,valid_samples,,Adjusted ideal-circuit eligibility
+deepseek-r1,pass_at_1,0.38,,0,Section V-A,44,tasks,,Paper dataset and model snapshot identity unverified
+deepseek-r1,pass_at_5,0.5,,0,"Section V-A, 22/44",44,tasks,,Paper dataset and model snapshot identity unverified
+gemini-2.5-flash,pass_at_1,0.38,,0,"Table IV, T=0.8",44,tasks,,Paper dataset and model snapshot identity unverified
+gemini-2.5-flash,pass_at_5,0.5,,0,"Section V-A, 22/44",44,tasks,,Paper dataset and model snapshot identity unverified

@@ -1,0 +1,10 @@
+{
+  "diagnostic": "measure() got an unexpected keyword argument 'circuit'",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "cirq",
+    "16",
+    2
+  ],
+  "task_id": "16"
+}

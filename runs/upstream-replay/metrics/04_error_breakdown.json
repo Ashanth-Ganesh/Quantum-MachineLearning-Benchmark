@@ -1,0 +1,56 @@
+[
+  {
+    "category": "gate_decomposition",
+    "confidence": "unclassified",
+    "count": 15,
+    "error_category": "unclassified",
+    "framework": "qiskit",
+    "model": "gpt-4.1",
+    "n_samples": 25
+  },
+  {
+    "category": "quantum_algorithm",
+    "confidence": "heuristic",
+    "count": 4,
+    "error_category": "deprecated_api",
+    "framework": "qiskit",
+    "model": "gpt-4.1",
+    "n_samples": 160
+  },
+  {
+    "category": "quantum_algorithm",
+    "confidence": "heuristic",
+    "count": 6,
+    "error_category": "structural_circuit",
+    "framework": "qiskit",
+    "model": "gpt-4.1",
+    "n_samples": 160
+  },
+  {
+    "category": "quantum_algorithm",
+    "confidence": "unclassified",
+    "count": 91,
+    "error_category": "unclassified",
+    "framework": "qiskit",
+    "model": "gpt-4.1",
+    "n_samples": 160
+  },
+  {
+    "category": "quantum_machine_learning",
+    "confidence": "unclassified",
+    "count": 5,
+    "error_category": "unclassified",
+    "framework": "qiskit",
+    "model": "gpt-4.1",
+    "n_samples": 5
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "unclassified",
+    "count": 14,
+    "error_category": "unclassified",
+    "framework": "qiskit",
+    "model": "gpt-4.1",
+    "n_samples": 30
+  }
+]

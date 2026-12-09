@@ -1,0 +1,65 @@
+[
+  {
+    "agent_api_estimated_cost_usd": 0.0,
+    "container_seconds_sum": 229.841,
+    "evaluation_seconds_sum": 144.769,
+    "framework": "cirq",
+    "generation_latency_seconds_sum": 414.26,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_completed": 17,
+    "n_excluded_noncomparable": 0,
+    "n_invalid": 28,
+    "n_samples": 45,
+    "n_samples_with_provider_cost": 45,
+    "n_skipped": 0,
+    "n_tasks": 9,
+    "n_timeouts": 0,
+    "status_counts": {
+      "runtime_error": 21,
+      "syntax_error": 7,
+      "test_failure": 17
+    }
+  },
+  {
+    "agent_api_estimated_cost_usd": 0.0,
+    "container_seconds_sum": 304.632,
+    "evaluation_seconds_sum": 212.128,
+    "framework": "pennylane",
+    "generation_latency_seconds_sum": 441.25260000000003,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_completed": 11,
+    "n_excluded_noncomparable": 0,
+    "n_invalid": 34,
+    "n_samples": 45,
+    "n_samples_with_provider_cost": 45,
+    "n_skipped": 0,
+    "n_tasks": 9,
+    "n_timeouts": 0,
+    "status_counts": {
+      "runtime_error": 30,
+      "syntax_error": 4,
+      "test_failure": 11
+    }
+  },
+  {
+    "agent_api_estimated_cost_usd": 0.0,
+    "container_seconds_sum": 136.158,
+    "evaluation_seconds_sum": 63.999,
+    "framework": "qiskit",
+    "generation_latency_seconds_sum": 417.5958,
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_completed": 17,
+    "n_excluded_noncomparable": 0,
+    "n_invalid": 28,
+    "n_samples": 45,
+    "n_samples_with_provider_cost": 45,
+    "n_skipped": 0,
+    "n_tasks": 9,
+    "n_timeouts": 0,
+    "status_counts": {
+      "runtime_error": 24,
+      "syntax_error": 4,
+      "test_failure": 17
+    }
+  }
+]

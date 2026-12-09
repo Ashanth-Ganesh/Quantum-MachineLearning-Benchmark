@@ -1,0 +1,12 @@
+extends: paper_baseline.yaml
+generation:
+  max_api_spend_usd: 10
+  max_output_tokens: 2048
+  max_parallel_generations: 2
+  models:
+    - id: gpt-4.1-2025-04-14
+      provider: openai
+      enabled: false
+      # Set verified rates before enabling this model.
+      input_usd_per_million: null
+      output_usd_per_million: null

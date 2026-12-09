@@ -1,0 +1,53 @@
+[
+  {
+    "framework": "cirq",
+    "input_tokens_sum": 8250,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_attempted": 45,
+    "n_errors": 0,
+    "n_output_limit": 14,
+    "n_responses": 45,
+    "n_with_usage": 45,
+    "output_tokens_sum": 14861,
+    "provider_models": [
+      "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m"
+    ],
+    "source": [
+      "local_llm"
+    ]
+  },
+  {
+    "framework": "pennylane",
+    "input_tokens_sum": 8445,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_attempted": 45,
+    "n_errors": 0,
+    "n_output_limit": 14,
+    "n_responses": 45,
+    "n_with_usage": 45,
+    "output_tokens_sum": 14875,
+    "provider_models": [
+      "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m"
+    ],
+    "source": [
+      "local_llm"
+    ]
+  },
+  {
+    "framework": "qiskit",
+    "input_tokens_sum": 8205,
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "n_attempted": 45,
+    "n_errors": 0,
+    "n_output_limit": 27,
+    "n_responses": 45,
+    "n_with_usage": 45,
+    "output_tokens_sum": 15899,
+    "provider_models": [
+      "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m"
+    ],
+    "source": [
+      "local_llm"
+    ]
+  }
+]

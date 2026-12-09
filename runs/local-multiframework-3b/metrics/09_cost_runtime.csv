@@ -1,0 +1,4 @@
+model,framework,n_samples,n_completed,evaluation_seconds_sum,n_tasks,n_timeouts,n_invalid,n_excluded_noncomparable,n_skipped,status_counts,agent_api_estimated_cost_usd,n_samples_with_provider_cost,generation_latency_seconds_sum,container_seconds_sum
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,cirq,45,25,134.377,9,0,20,0,0,"{""passed"": 3, ""runtime_error"": 17, ""syntax_error"": 3, ""test_failure"": 22}",0.0,45,953.0504,204.845
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,pennylane,45,5,158.078,9,0,40,0,0,"{""runtime_error"": 33, ""syntax_error"": 7, ""test_failure"": 5}",0.0,45,953.1517,230.823
+Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m,qiskit,45,20,48.668,9,0,25,0,0,"{""passed"": 3, ""runtime_error"": 17, ""syntax_error"": 8, ""test_failure"": 17}",0.0,45,1022.1468,104.899

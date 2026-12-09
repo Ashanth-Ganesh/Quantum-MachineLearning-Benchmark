@@ -1,0 +1,200 @@
+[
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 3,
+    "error_category": "api_or_syntax",
+    "framework": "cirq",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "heuristic",
+    "count": 7,
+    "error_category": "api_or_syntax",
+    "framework": "cirq",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 4,
+    "error_category": "incorrect_semantics",
+    "framework": "cirq",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "heuristic",
+    "count": 1,
+    "error_category": "runtime_error",
+    "framework": "cirq",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 15
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 4,
+    "error_category": "api_or_syntax",
+    "framework": "cirq",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "heuristic",
+    "count": 13,
+    "error_category": "api_or_syntax",
+    "framework": "cirq",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 6,
+    "error_category": "incorrect_semantics",
+    "framework": "cirq",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 7,
+    "error_category": "invalid_circuit",
+    "framework": "cirq",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 2,
+    "error_category": "api_or_syntax",
+    "framework": "pennylane",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "heuristic",
+    "count": 11,
+    "error_category": "api_or_syntax",
+    "framework": "pennylane",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 2,
+    "error_category": "invalid_circuit",
+    "framework": "pennylane",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 15
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 2,
+    "error_category": "api_or_syntax",
+    "framework": "pennylane",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "heuristic",
+    "count": 19,
+    "error_category": "api_or_syntax",
+    "framework": "pennylane",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 9,
+    "error_category": "invalid_circuit",
+    "framework": "pennylane",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 2,
+    "error_category": "api_or_syntax",
+    "framework": "qiskit",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "heuristic",
+    "count": 11,
+    "error_category": "api_or_syntax",
+    "framework": "qiskit",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 15
+  },
+  {
+    "category": "gate_decomposition",
+    "confidence": "direct",
+    "count": 2,
+    "error_category": "incorrect_semantics",
+    "framework": "qiskit",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 15
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 2,
+    "error_category": "api_or_syntax",
+    "framework": "qiskit",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "heuristic",
+    "count": 9,
+    "error_category": "api_or_syntax",
+    "framework": "qiskit",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 2,
+    "error_category": "incorrect_semantics",
+    "framework": "qiskit",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "direct",
+    "count": 13,
+    "error_category": "invalid_circuit",
+    "framework": "qiskit",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  },
+  {
+    "category": "quantum_state_preparation",
+    "confidence": "heuristic",
+    "count": 4,
+    "error_category": "runtime_error",
+    "framework": "qiskit",
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "n_samples": 30
+  }
+]

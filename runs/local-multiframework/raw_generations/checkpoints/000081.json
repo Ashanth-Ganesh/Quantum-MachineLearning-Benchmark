@@ -1,0 +1,66 @@
+{
+  "benchmark_prompt_sha256": "381496c9d7054288b5bdafcb0d126cb9e3247b86e738aed49c04f42499e960c7",
+  "benchmark_prompt_text": "from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit\ndef decompose_CNOT() ->QuantumCircuit: \n    \n    \"\"\"\n        Decompose CNOT gate use Hadmard gate and CZ gate. Return the QuantumCircuit without measure.\n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:07:05+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "from qiskit import QuantumCircuit, H, CZ\n\ndef decompose_CNOT() -> QuantumCircuit:\n    circuit = QuantumCircuit(2, 2)\n    # Apply Hadamard to control qubit\n    circuit.h(0)\n    # Apply controlled-Z to target qubit using controlled-H and controlled-Z\n    circuit.cz(0, 1)\n    # Apply Hadamard to control qubit\n    circuit.h(0)\n    return circuit",
+  "finish_reason": "stop",
+  "framework": "qiskit",
+  "generation_status": "ok",
+  "input_tokens": 155,
+  "latency_seconds": 4.5753,
+  "messages_sha256": "6da8e18afac1a8e373b1383802a2b4ebf3de4a6b2014877e1611f7bfca6ec1fd",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 105,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "f484c7a837c05e01d82bdcf7be6ee3ffabb17746a1c0acfdab9d49ee886006fe",
+  "prompt_text": "from qiskit import QuantumCircuit\n\ndef decompose_CNOT() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 2 qubits.\n    Implement controlled-NOT with control q0 and target q1 using only Hadamard and controlled-Z gates. Return the unmeasured operation.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Include no measurements.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-DQcs4ZoYtvcweIgqeItQt8dvB1wXiCGQ",
+  "provider_snapshot": {
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nfrom qiskit import QuantumCircuit, H, CZ\n\ndef decompose_CNOT() -> QuantumCircuit:\n    circuit = QuantumCircuit(2, 2)\n    # Apply Hadamard to control qubit\n    circuit.h(0)\n    # Apply controlled-Z to target qubit using controlled-H and controlled-Z\n    circuit.cz(0, 1)\n    # Apply Hadamard to control qubit\n    circuit.h(0)\n    return circuit\n```",
+  "run_id": "local-multiframework",
+  "sample_index": 2,
+  "seed": 2744,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "from qiskit import QuantumCircuit\n\ndef decompose_CNOT() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 2 qubits.\n    Implement controlled-NOT with control q0 and target q1 using only Hadamard and controlled-Z gates. Return the unmeasured operation.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Include no measurements.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "seed": 2744,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "27",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

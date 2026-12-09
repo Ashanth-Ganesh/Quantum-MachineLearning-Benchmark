@@ -1,0 +1,67 @@
+{
+  "benchmark_prompt_sha256": "fcecbd8f30b6098e509b8b9e9fc84dd751cc4b4e3f924fc5ee625bdf3a9a40a9",
+  "benchmark_prompt_text": "from qiskit import QuantumCircuit, ClassicalRegister, QuantumRegister\n\ndef Bell_State() ->QuantumCircuit: \n    \"\"\"\n        Implement a quantum circuit with Bell State, return the QuantumCircuit after measure all qubits.\n    \"\"\"",
+  "budget_reservation_usd": 0.0,
+  "created_utc": "2026-12-02T18:18:04+00:00",
+  "dataset_version": "current_corrected",
+  "estimated_cost_usd": 0.0,
+  "extracted_code": "from qiskit import QuantumCircuit, Aer, execute\nfrom qiskit.visualization import plot_histogram\nfrom qiskit.providers.aer import AerError\nimport numpy as np\n\ndef Bell_State() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 2 qubits.\n    Prepare the Bell state (|00⟩ + |11⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n    qc = QuantumCircuit(2)\n    qc.h(0)  # Apply Hadamard gate to qubit 0\n    qc.cx(0, 1)  # Apply CNOT gate with qubit 0 as control and qubit 1 as target\n    return qc\n\n# Example usage:\nqc = Bell_State()\naer_simulator = Aer.get_backend('qasm_simulator')\njob = execute(qc, aer_simulator, shots=1024)\nresult = job.result()\ncounts = result.get_counts(qc)\nprint(\"Bell State Measurement Results:\")\nprint(counts)\n\n# Plotting the results\nplot_histogram(counts).show()",
+  "finish_reason": "length",
+  "framework": "qiskit",
+  "generation_status": "ok",
+  "input_tokens": 173,
+  "latency_seconds": 24.6246,
+  "messages_sha256": "36521e97bae8c33c4283b70bad70c23b908795e12054b7c181b61965c6d0ff62",
+  "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "output_tokens": 384,
+  "parser_warning": "code_fence_extracted",
+  "prompt_sha256": "3977fa1c73b415caacb65c652c6302851674e369dda07e90d75119c5dbf12f7f",
+  "prompt_text": "from qiskit import QuantumCircuit\n\ndef Bell_State() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 2 qubits.\n    Prepare the Bell state (|00⟩ + |11⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+  "provider": "local",
+  "provider_model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+  "provider_response_id": "chatcmpl-tv35ttuieSzqsVsYso8KryBP6pzH0s1N",
+  "provider_snapshot": {
+    "license": "qwen-research",
+    "quantization": "Q4_K_M",
+    "repository": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+    "runtime": "llama.cpp b12927",
+    "runtime_commit": "76500211950d5337bc5750df4dd98e8584ed1384",
+    "server_settings": {
+      "context_size": 8192,
+      "device": "Vulkan0",
+      "gpu_layers": 99,
+      "parallel_slots": 4,
+      "threads": 8
+    },
+    "sha256": "724fb256bec1ff062b2f65e4569e871ad2e95ab2a3989723d1769c54294730b7",
+    "windows_vulkan_zip_sha256": "c46118e5519f1b5f3718f6326cf3fb68bfc1b7e0dfd103ee70ace4a95f086ad8"
+  },
+  "provider_system_fingerprint": "b12927-765002119",
+  "raw_response": "```python\nfrom qiskit import QuantumCircuit, Aer, execute\nfrom qiskit.visualization import plot_histogram\nfrom qiskit.providers.aer import AerError\nimport numpy as np\n\ndef Bell_State() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 2 qubits.\n    Prepare the Bell state (|00⟩ + |11⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n    qc = QuantumCircuit(2)\n    qc.h(0)  # Apply Hadamard gate to qubit 0\n    qc.cx(0, 1)  # Apply CNOT gate with qubit 0 as control and qubit 1 as target\n    return qc\n\n# Example usage:\nqc = Bell_State()\naer_simulator = Aer.get_backend('qasm_simulator')\njob = execute(qc, aer_simulator, shots=1024)\nresult = job.result()\ncounts = result.get_counts(qc)\nprint(\"Bell State Measurement Results:\")\nprint(counts)\n\n# Plotting the results\nplot_histogram(counts).show()\n```\n\nThis code defines a function `Bell_State` that prepares a Bell state using Qiskit. It allocates two qubits and applies a Hadamard gate to the first qubit and a CNOT gate with the first qubit as the control and the second qubit as the target. The function returns the circuit, which can be executed and measured to verify the state",
+  "run_id": "local-multiframework-3b",
+  "sample_index": 2,
+  "seed": 1644,
+  "settings": {
+    "max_tokens": 384,
+    "messages": [
+      {
+        "content": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+        "role": "system"
+      },
+      {
+        "content": "from qiskit import QuantumCircuit\n\ndef Bell_State() -> QuantumCircuit:\n    \"\"\"\n    Use Qiskit 0.46 with n = 2 qubits.\n    Prepare the Bell state (|00⟩ + |11⟩)/√2. Inputs start at all zeros.\n    Wire labels are integers 0 to n−1. The displayed logical basis orders them q0, q1, …, with q0 the most significant position.\n    Return a native QuantumCircuit. Allocate n classical bits and measure q[i] into c[i] at the end for all i. Use only unitary quantum operations before measurement.\n    \"\"\"\n",
+        "role": "user"
+      }
+    ],
+    "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF:q4_k_m",
+    "seed": 1644,
+    "temperature": 0.8
+  },
+  "source": "local_llm",
+  "system_prompt": "Complete the Python programming task. Return one complete Python module containing the requested function and any necessary imports. Provide code only.",
+  "task_id": "16",
+  "temperature_effective": 0.8,
+  "temperature_evidence": "requested_and_accepted",
+  "temperature_requested": 0.8
+}

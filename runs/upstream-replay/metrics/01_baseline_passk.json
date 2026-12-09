@@ -1,0 +1,22 @@
+[
+  {
+    "framework": "qiskit",
+    "model": "gpt-4.1",
+    "n_samples_attempted": 220,
+    "n_samples_excluded": 0,
+    "n_samples_planned": 220,
+    "n_samples_scored": 220,
+    "n_tasks_at_1": 44,
+    "n_tasks_at_5": 44,
+    "n_tasks_attempted": 44,
+    "n_tasks_complete": 44,
+    "n_tasks_expected": 44,
+    "n_tasks_solved_within_five": 21,
+    "pass_at_1": 0.38636363636363635,
+    "pass_at_1_ci_high": 0.5227272727272727,
+    "pass_at_1_ci_low": 0.2590909090909091,
+    "pass_at_5": 0.4772727272727273,
+    "pass_at_5_ci_high": 0.6363636363636364,
+    "pass_at_5_ci_low": 0.34034090909090925
+  }
+]

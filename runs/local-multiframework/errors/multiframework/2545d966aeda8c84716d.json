@@ -1,0 +1,10 @@
+{
+  "diagnostic": "QNode.__init__() got an unexpected keyword argument 'wires'",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "pennylane",
+    "19",
+    2
+  ],
+  "task_id": "19"
+}

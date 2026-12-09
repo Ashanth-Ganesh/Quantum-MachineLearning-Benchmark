@@ -1,0 +1,71 @@
+[
+  {
+    "framework": "qiskit",
+    "mean": 0.4214466392840605,
+    "median": 0.151280945552179,
+    "model": "gpt-4.1",
+    "n_excluded": 76,
+    "n_samples": 220,
+    "n_valid": 144,
+    "original_pass_group": "all",
+    "pass_metric": "original_functional_pass",
+    "q25": 0.01562499999999999,
+    "q75": 0.9999999999999996,
+    "status_counts": {
+      "max_exact_qubits": 16,
+      "nonunitary_operator": 1,
+      "not_quantum_circuit": 10,
+      "ok_unitary": 20,
+      "ok_unitary_core": 124,
+      "pennylane_ml_callable": 5,
+      "process_extraction_failure": 21,
+      "qubit_count_mismatch": 11,
+      "reset_or_channel": 12
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.6834304558676776,
+    "median": 0.999999999999999,
+    "model": "gpt-4.1",
+    "n_excluded": 14,
+    "n_samples": 76,
+    "n_valid": 62,
+    "original_pass_group": "pass",
+    "pass_metric": "original_functional_pass",
+    "q25": 0.07555551862623369,
+    "q75": 0.9999999999999996,
+    "status_counts": {
+      "max_exact_qubits": 4,
+      "ok_unitary": 10,
+      "ok_unitary_core": 52,
+      "process_extraction_failure": 5,
+      "qubit_count_mismatch": 4,
+      "reset_or_channel": 1
+    }
+  },
+  {
+    "framework": "qiskit",
+    "mean": 0.22336131455010613,
+    "median": 0.052651252432815765,
+    "model": "gpt-4.1",
+    "n_excluded": 62,
+    "n_samples": 144,
+    "n_valid": 82,
+    "original_pass_group": "fail",
+    "pass_metric": "original_functional_pass",
+    "q25": 0.014419460959018339,
+    "q75": 0.24999999999999967,
+    "status_counts": {
+      "max_exact_qubits": 12,
+      "nonunitary_operator": 1,
+      "not_quantum_circuit": 10,
+      "ok_unitary": 10,
+      "ok_unitary_core": 72,
+      "pennylane_ml_callable": 5,
+      "process_extraction_failure": 16,
+      "qubit_count_mismatch": 7,
+      "reset_or_channel": 11
+    }
+  }
+]

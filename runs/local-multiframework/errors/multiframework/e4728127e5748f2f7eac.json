@@ -1,0 +1,10 @@
+{
+  "diagnostic": "Wrong number of qubits for <cirq.CNOT>. Expected 2 qubits but got <()>.",
+  "identity": [
+    "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF:q4_k_m",
+    "cirq",
+    "43",
+    0
+  ],
+  "task_id": "43"
+}

@@ -1,0 +1,260 @@
+{
+  "baseline": [
+    {
+      "framework": "qiskit",
+      "model": "gpt-4.1",
+      "n_samples_attempted": 220,
+      "n_samples_excluded": 0,
+      "n_samples_planned": 220,
+      "n_samples_scored": 220,
+      "n_tasks_at_1": 44,
+      "n_tasks_at_5": 44,
+      "n_tasks_attempted": 44,
+      "n_tasks_complete": 44,
+      "n_tasks_expected": 44,
+      "n_tasks_solved_within_five": 21,
+      "pass_at_1": 0.38636363636363635,
+      "pass_at_1_ci_high": 0.5227272727272727,
+      "pass_at_1_ci_low": 0.2590909090909091,
+      "pass_at_5": 0.4772727272727273,
+      "pass_at_5_ci_high": 0.6363636363636364,
+      "pass_at_5_ci_low": 0.34034090909090925
+    }
+  ],
+  "consistency": [],
+  "console": [
+    "Run ID upstream-replay · current_corrected · 220 evaluation rows. Dataset SHA-256 2f7e3d7a8232d91bdccedafdc7440e8fb4c8e00e46a3b7d97019c7ce04ef911e.",
+    "gpt-4.1 qiskit · Pass@1 0.3864 (44 tasks), Pass@5 0.4773 (44 tasks).",
+    "gpt-4.1 qiskit · 36 invalid, 0 timeouts, 0 noncomparable, 0 unattempted. Evaluation 1302.33s total worker time. New API USD 0.00."
+  ],
+  "dataset_sha256": "2f7e3d7a8232d91bdccedafdc7440e8fb4c8e00e46a3b7d97019c7ce04ef911e",
+  "dataset_variant": "current_corrected",
+  "evaluated_models": [
+    "gpt-4.1"
+  ],
+  "figures": [
+    "01_pass_at_k.png",
+    "02_task_coverage_heatmap.png",
+    "03_error_types_stacked.png",
+    "04_process_fidelity_by_model.png",
+    "10_reproduction_deviation.png"
+  ],
+  "framework": [],
+  "generations": [
+    {
+      "framework": "qiskit",
+      "input_tokens_sum": null,
+      "model": "gpt-4.1",
+      "n_attempted": 220,
+      "n_errors": 0,
+      "n_output_limit": 0,
+      "n_responses": 220,
+      "n_with_usage": 0,
+      "output_tokens_sum": null,
+      "provider_models": [],
+      "source": [
+        "author_release"
+      ]
+    }
+  ],
+  "ghz": null,
+  "mode": "upstream-replay",
+  "n_rows": 220,
+  "paper": [
+    {
+      "comparison_note": "Paper dataset and model snapshot identity unverified",
+      "measured": 0.38636363636363635,
+      "measured_denominator": 44,
+      "measured_denominator_kind": "tasks",
+      "measured_minus_paper": 0.036363636363636376,
+      "metric": "pass_at_1",
+      "model": "gpt-4.1",
+      "paper_location": "Table IV, T=0.8",
+      "paper_n_tasks": 44,
+      "paper_reported": 0.35
+    },
+    {
+      "comparison_note": "Paper dataset and model snapshot identity unverified",
+      "measured": 0.4772727272727273,
+      "measured_denominator": 44,
+      "measured_denominator_kind": "tasks",
+      "measured_minus_paper": 0.09727272727272729,
+      "metric": "pass_at_5",
+      "model": "gpt-4.1",
+      "paper_location": "Table V, T=0.8",
+      "paper_n_tasks": 44,
+      "paper_reported": 0.38
+    },
+    {
+      "comparison_note": "Adjusted ideal-circuit eligibility",
+      "measured": 0.42098308916050997,
+      "measured_denominator": 144,
+      "measured_denominator_kind": "valid_samples",
+      "measured_minus_paper": null,
+      "metric": "process_mean",
+      "model": "gpt-4.1",
+      "paper_location": "Table III",
+      "paper_n_tasks": 44,
+      "paper_reported": 0.47
+    },
+    {
+      "comparison_note": "Paper dataset and model snapshot identity unverified",
+      "measured": null,
+      "measured_denominator": 0,
+      "measured_denominator_kind": "tasks",
+      "measured_minus_paper": null,
+      "metric": "pass_at_1",
+      "model": "deepseek-r1",
+      "paper_location": "Section V-A",
+      "paper_n_tasks": 44,
+      "paper_reported": 0.38
+    },
+    {
+      "comparison_note": "Paper dataset and model snapshot identity unverified",
+      "measured": null,
+      "measured_denominator": 0,
+      "measured_denominator_kind": "tasks",
+      "measured_minus_paper": null,
+      "metric": "pass_at_5",
+      "model": "deepseek-r1",
+      "paper_location": "Section V-A, 22/44",
+      "paper_n_tasks": 44,
+      "paper_reported": 0.5
+    },
+    {
+      "comparison_note": "Paper dataset and model snapshot identity unverified",
+      "measured": null,
+      "measured_denominator": 0,
+      "measured_denominator_kind": "tasks",
+      "measured_minus_paper": null,
+      "metric": "pass_at_1",
+      "model": "gemini-2.5-flash",
+      "paper_location": "Table IV, T=0.8",
+      "paper_n_tasks": 44,
+      "paper_reported": 0.38
+    },
+    {
+      "comparison_note": "Paper dataset and model snapshot identity unverified",
+      "measured": null,
+      "measured_denominator": 0,
+      "measured_denominator_kind": "tasks",
+      "measured_minus_paper": null,
+      "metric": "pass_at_5",
+      "model": "gemini-2.5-flash",
+      "paper_location": "Section V-A, 22/44",
+      "paper_n_tasks": 44,
+      "paper_reported": 0.5
+    }
+  ],
+  "process": [
+    {
+      "framework": "qiskit",
+      "mean": 0.42098308916050997,
+      "median": 0.13712026725091836,
+      "model": "gpt-4.1",
+      "n_excluded": 76,
+      "n_samples": 220,
+      "n_valid": 144,
+      "original_pass_group": "all",
+      "pass_metric": "original_functional_pass",
+      "q25": 0.01562499999999999,
+      "q75": 0.9999999999999996,
+      "status_counts": {
+        "max_exact_qubits": 18,
+        "nonunitary_operator": 1,
+        "ok_unitary": 20,
+        "ok_unitary_core": 124,
+        "pennylane_ml_callable": 5,
+        "process_extraction_failure": 24,
+        "qubit_count_mismatch": 16,
+        "reset_or_channel": 12
+      }
+    },
+    {
+      "framework": "qiskit",
+      "mean": 0.7070550487133732,
+      "median": 0.9999999999999991,
+      "model": "gpt-4.1",
+      "n_excluded": 18,
+      "n_samples": 85,
+      "n_valid": 67,
+      "original_pass_group": "pass",
+      "pass_metric": "original_functional_pass",
+      "q25": 0.25,
+      "q75": 0.9999999999999996,
+      "status_counts": {
+        "max_exact_qubits": 4,
+        "ok_unitary": 10,
+        "ok_unitary_core": 57,
+        "process_extraction_failure": 5,
+        "qubit_count_mismatch": 8,
+        "reset_or_channel": 1
+      }
+    },
+    {
+      "framework": "qiskit",
+      "mean": 0.17206333214697947,
+      "median": 0.05195541795355191,
+      "model": "gpt-4.1",
+      "n_excluded": 58,
+      "n_samples": 135,
+      "n_valid": 77,
+      "original_pass_group": "fail",
+      "pass_metric": "original_functional_pass",
+      "q25": 0.010723304703363112,
+      "q75": 0.24999999999999928,
+      "status_counts": {
+        "max_exact_qubits": 14,
+        "nonunitary_operator": 1,
+        "ok_unitary": 10,
+        "ok_unitary_core": 67,
+        "pennylane_ml_callable": 5,
+        "process_extraction_failure": 19,
+        "qubit_count_mismatch": 8,
+        "reset_or_channel": 11
+      }
+    }
+  ],
+  "report": "reports/upstream-replay/report.md",
+  "run_id": "upstream-replay",
+  "runtime": [
+    {
+      "agent_api_estimated_cost_usd": 0.0,
+      "container_seconds_sum": 1940.443,
+      "evaluation_seconds_sum": 1302.325,
+      "framework": "qiskit",
+      "generation_latency_seconds_sum": null,
+      "model": "gpt-4.1",
+      "n_completed": 184,
+      "n_excluded_noncomparable": 0,
+      "n_invalid": 36,
+      "n_samples": 220,
+      "n_samples_with_provider_cost": 0,
+      "n_skipped": 0,
+      "n_tasks": 44,
+      "n_timeouts": 0,
+      "status_counts": {
+        "passed": 85,
+        "runtime_error": 36,
+        "test_failure": 99
+      }
+    }
+  ],
+  "state": [],
+  "tables": {
+    "baseline": "tables/01_baseline_passk.csv",
+    "category": "tables/02_category_performance.csv",
+    "consistency": "tables/07_cross_framework_consistency.csv",
+    "coverage": "tables/12_task_coverage.csv",
+    "errors": "tables/04_error_breakdown.csv",
+    "framework": "tables/06_framework_comparison.csv",
+    "generations": "tables/15_generation_metadata.csv",
+    "manifest": "tables/10_task_manifest.csv",
+    "paired": "tables/14_framework_task_pairs.csv",
+    "paper": "tables/08_paper_vs_replication.csv",
+    "process": "tables/03_process_fidelity.csv",
+    "runtime": "tables/09_cost_runtime.csv",
+    "state": "tables/05_state_fidelity.csv",
+    "state_samples": "tables/13_state_fidelity_samples.csv"
+  }
+}
